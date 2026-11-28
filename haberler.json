@@ -1,9 +1,25 @@
 {
-  "uretim_zamani": "2026-11-28T19:10:53.891352+00:00",
+  "uretim_zamani": "2026-11-28T20:16:46.925616+00:00",
   "haberler": [
     {
-      "baslik": "Üçüncü Göz Çakrası Açıldığında Zihnindeki Şüphe Sisi Nasıl Dağılır?",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Sakral çakran tıkandığında hayatındaki yaratıcı ateş neden söner?",
+      "url": "tr.wikipedia.org/wiki/%C3%87akra",
+      "kaynak": "gemini-fallback",
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Solar pleksus çakrası dengeden şıktığında içindeki o tükenmişlik hissi",
+      "url": "tr.wikipedia.org/wiki/%C3%87akra",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Boğaz çakrası düğümlendiğinde yuttuğun o söylenmemiş kelimelerin ağırlığı",
+      "url": "tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

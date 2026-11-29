@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-11-29T20:10:53.319257+00:00",
+  "uretim_zamani": "2026-11-29T21:11:07.610166+00:00",
   "haberler": [
     {
-      "baslik": "Aynalama etkisi: Başkasında öfkelendiğin kusur aslında sende saklıdır",
-      "url": "tr.wikipedia.org/wiki/Psikolojik_savunma_mekanizmaları",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Yansıtma tuzağı: Kendi suçluluk duygunu başkalarını suçlayarak örtbas edersin",
-      "url": "tr.wikipedia.org/wiki/Savunma_mekanizmaları",
+      "baslik": "Sebepsiz yere karşına çıkan o isim: İçsel dünyanın dışarıya akışı",
+      "url": "https://tr.wikipedia.org/wiki/Kuantum_fizigi",
       "kaynak": "gemini-fallback",
       "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Bilişsel çelişki: İnançlarınla eylemlerin çatıştığında zihnin yarattığı savunma",
-      "url": "tr.wikipedia.org/wiki/Bilişsel_çelişki",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-11-29T17:12:59.360675+00:00",
+  "uretim_zamani": "2026-11-29T19:15:43.953574+00:00",
   "haberler": [
     {
-      "baslik": "Anlamlı tesadüfler niçin sadece dikkatini yönelttiğinde çoğalır?",
-      "url": "tr.wikipedia.org/wiki/Anlam",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Gözüne sürekli çarpan aynı rakamlar ruhun sana ne fısıldar?",
-      "url": "tr.wikipedia.org/wiki/Anlam_bilimi",
+      "baslik": "Tao Te Ching'in 11. Bölümü: Tekerleği döndüren ortasındaki o boşluktur",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Kader dediğin şey dışarıdan yazılan değil, içeride fark ettiğindir",
-      "url": "tr.wikipedia.org/wiki/Kader",
+      "baslik": "Niyâzî-i Mısrî'ye göre aradığın o gizli derman aslında derdinin tam içindedir",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Aynı anda aynı kişiyi düşünmek: Zihnin mekânsız ağlarla kurduğu o gizli bağ",
+      "url": "https://tr.wikipedia.org/wiki/Telepati",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

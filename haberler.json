@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-11-29T19:15:43.953574+00:00",
+  "uretim_zamani": "2026-11-29T20:10:53.319257+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Ching'in 11. Bölümü: Tekerleği döndüren ortasındaki o boşluktur",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Aynalama etkisi: Başkasında öfkelendiğin kusur aslında sende saklıdır",
+      "url": "tr.wikipedia.org/wiki/Psikolojik_savunma_mekanizmaları",
+      "kaynak": "gemini-fallback",
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Yansıtma tuzağı: Kendi suçluluk duygunu başkalarını suçlayarak örtbas edersin",
+      "url": "tr.wikipedia.org/wiki/Savunma_mekanizmaları",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Niyâzî-i Mısrî'ye göre aradığın o gizli derman aslında derdinin tam içindedir",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
+      "baslik": "Bilişsel çelişki: İnançlarınla eylemlerin çatıştığında zihnin yarattığı savunma",
+      "url": "tr.wikipedia.org/wiki/Bilişsel_çelişki",
       "kaynak": "gemini-fallback",
       "skor": 998,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Aynı anda aynı kişiyi düşünmek: Zihnin mekânsız ağlarla kurduğu o gizli bağ",
-      "url": "https://tr.wikipedia.org/wiki/Telepati",
-      "kaynak": "gemini-fallback",
-      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

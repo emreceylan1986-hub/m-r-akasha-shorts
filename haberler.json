@@ -1,25 +1,25 @@
 {
-  "uretim_zamani": "2026-11-28T20:16:46.925616+00:00",
+  "uretim_zamani": "2026-11-29T17:12:59.360675+00:00",
   "haberler": [
     {
-      "baslik": "Sakral çakran tıkandığında hayatındaki yaratıcı ateş neden söner?",
-      "url": "tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Anlamlı tesadüfler niçin sadece dikkatini yönelttiğinde çoğalır?",
+      "url": "tr.wikipedia.org/wiki/Anlam",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Solar pleksus çakrası dengeden şıktığında içindeki o tükenmişlik hissi",
-      "url": "tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Gözüne sürekli çarpan aynı rakamlar ruhun sana ne fısıldar?",
+      "url": "tr.wikipedia.org/wiki/Anlam_bilimi",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Boğaz çakrası düğümlendiğinde yuttuğun o söylenmemiş kelimelerin ağırlığı",
-      "url": "tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Kader dediğin şey dışarıdan yazılan değil, içeride fark ettiğindir",
+      "url": "tr.wikipedia.org/wiki/Kader",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

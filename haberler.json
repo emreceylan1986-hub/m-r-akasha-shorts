@@ -1,25 +1,25 @@
 {
-  "uretim_zamani": "2026-11-30T20:14:04.731820+00:00",
+  "uretim_zamani": "2026-11-30T21:11:07.634511+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 11. Bölüm: Boşluk olmadan hiçbir şey gerçek anlamda işe yaramaz",
-      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "baslik": "Gestalt etkisine göre yarım kalan her anı zihnini neden sürekli meşgul eder",
+      "url": "https://tr.wikipedia.org/wiki/Gestalt_etkisi",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu 50. Ders: Affetmek geçmişin zincirini bugünün elleriyle kırmaktır",
-      "url": "tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "baslik": "Baader-Meinhof Fenomeni: Zihninin odaklandığı şeyi dünyada çoğaltma gücü",
+      "url": "https://tr.wikipedia.org/wiki/Baader-Meinhof_fenomeni",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Yunus Emre'ye göre dervişlik gönül yapmaktır, yıkmak değil",
-      "url": "tr.wikipedia.org/wiki/Yunus_Emre",
+      "baslik": "Halo Efekti: İlk izlenimin zihninde yarattığı o görünmez önyargı perdesi",
+      "url": "https://tr.wikipedia.org/wiki/Hale_etkisi",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

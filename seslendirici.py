@@ -570,16 +570,47 @@ async def _seslendir_dialog_async(metin: str, mp3_yolu: Path, ass_yolu: Path):
     print(f"   ↳ Dialog MP3 yazıldı, {len(tum_cues)} cue")
 
 
-async def _edge_cue_al(metin: str) -> tuple[list, int]:
-    """edge-tts'ten SADECE kelime cue'larını al (ses atılır). (cues, toplam_ms)."""
-    iletisim = edge_tts.Communicate(text=metin, voice=SES, rate="+0%",
-                                    pitch="+0Hz", volume=SES_SEVIYESI)
-    cues: list[tuple[int, int, str]] = []
-    async for chunk in iletisim.stream():
-        if chunk["type"] in ("WordBoundary", "SentenceBoundary"):
-            cues.append((chunk["offset"], chunk["duration"], chunk["text"]))
-    toplam = (cues[-1][0] + cues[-1][1]) if cues else 0
-    return cues, toplam
+async def _edge_cue_al(metin: str, denemeler: int = 3) -> tuple[list, int]:
+    """
+    edge-tts'ten SADECE kelime cue'larını al (ses atılır). (cues, toplam_tick).
+
+    🔴 30 Kas — BU FONKSİYON ARTIK HATA FIRLATMAZ.
+    Emre: "son akasha paylaşımı çok dijital ses olmuş, robotik olmuş."
+    run 46470255246 (30 Kas 17:10): Leda sesi BAŞARIYLA üretilmişti; patlayan
+    şey bu cue çağrısıydı — edge-tts 'The service closed the connection before
+    sending any audio (close code 1006)' döndürdü (Microsoft tarafı geçici
+    kapatma / IP kısıtı; hata metni edge-tts 7.4.1'de de var, sürüm regresyonu
+    DEĞİL). İstisna _gemini_tts_dene'nin geniş except'ine düşüyordu → fonksiyon
+    False dönüyor → hazır LEDA MP3'ü Emel sesiyle EZİLİYORDU. Üstelik
+    gemini_tts hiç başarısız olmadığı için .ses_yedege_dustu bayrağı da
+    yazılmıyordu: uyarı issue'su açılmadı, kusuru Emre kulakla yakaladı.
+    Ölçüm: yayın yapan son 18 koşunun 17'si Leda, yalnız bu biri Emel
+    (MP3 209 KB; Leda koşuları 450-890 KB).
+    Altyazı zamanlaması SESİN KALİTESİNDEN SONRA gelir: cue alınamazsa
+    çağıran taraf süreyi kelimelere böler, ses Leda kalır.
+    """
+    import asyncio as _aio
+    son_hata = None
+    for deneme in range(denemeler):
+        try:
+            iletisim = edge_tts.Communicate(text=metin, voice=SES, rate="+0%",
+                                            pitch="+0Hz", volume=SES_SEVIYESI)
+            cues: list[tuple[int, int, str]] = []
+            async for chunk in iletisim.stream():
+                if chunk["type"] in ("WordBoundary", "SentenceBoundary"):
+                    cues.append((chunk["offset"], chunk["duration"], chunk["text"]))
+            toplam = (cues[-1][0] + cues[-1][1]) if cues else 0
+            if cues:
+                return cues, toplam
+            son_hata = RuntimeError("cue listesi boş döndü")
+        except Exception as h:
+            son_hata = h
+        if deneme + 1 < denemeler:
+            await _aio.sleep(2 ** deneme)       # 1s, 2s
+    print(f"[seslendirici] ⚠️ edge cue alınamadı "
+          f"({type(son_hata).__name__}: {str(son_hata)[:90]}) → süre kelimelere "
+          f"bölünecek, LEDA sesi KORUNUYOR", flush=True)
+    return [], 0
 
 
 # Türkçe TTS telaffuz düzeltmesi — yabancı isimler doğru SESLENDİRİLSİN ama
@@ -624,15 +655,26 @@ async def _gemini_tts_dene(metin: str, mp3_yolu: Path, ass_yolu: Path) -> bool:
             kelimeler = metin.split()
             if not kelimeler:
                 return False
-            adim = gemini_tick / len(kelimeler)
-            cues = [(int(i * adim), int(adim), k) for i, k in enumerate(kelimeler)]
+            # 30 Kas: eşit bölme yerine HARF SAYISINA göre ağırlıklı — "bilinçdışı"
+            # ile "o" aynı süreyi almasın. Cue alınamadığında tek dayanağımız bu.
+            agirlik = [max(len(k), 1) for k in kelimeler]
+            toplam_ag = sum(agirlik)
+            cues, imlec = [], 0
+            for k, a in zip(kelimeler, agirlik):
+                sure = int(gemini_tick * a / toplam_ag)
+                cues.append((imlec, sure, k))
+                imlec += sure
+            cue_kaynak = "harf ağırlıklı — edge cue YOK"
         else:
             # 3) Gemini ses süresine lineer ölçekle (tick → tick, oran boyutsuz)
             o = gemini_tick / edge_tick
             cues = [(int(of * o), int(du * o), te) for (of, du, te) in cues]
+            cue_kaynak = "edge'den ölçekli"
         ass_yolu.write_text(_karaoke_ass(cues), encoding="utf-8")
+        # 30 Kas: kaynağı DOĞRU yaz. Eskiden cue harf-ağırlıklı üretilse de
+        # "edge'den ölçekli" diyordu; yanıltıcı log teşhisi geciktiriyor.
         print(f"[seslendirici] Gemini TTS (Leda) ✓ — {sure_sn:.1f}sn, "
-              f"{len(cues)} cue (edge'den ölçekli)", flush=True)
+              f"{len(cues)} cue ({cue_kaynak})", flush=True)
         return True
     except Exception as h:
         print(f"[seslendirici] Gemini TTS hata: {str(h)[:140]} → edge-tts", flush=True)
@@ -653,6 +695,25 @@ async def _seslendir_async(metin: str, mp3_yolu: Path, ass_yolu: Path) -> None:
     # kelime cue'larını al, Gemini süresine lineer ölçekle (aynı metin/sıra).
     if await _gemini_tts_dene(metin, mp3_yolu, ass_yolu):
         return
+
+    # 🔊 30 Kas — SESSİZ SES DEĞİŞİMİ YASAK. Bayrağı şimdiye kadar yalnız
+    # gemini_tts kendi 6 denemesi de tükenince yazıyordu; Leda üretildiği HALDE
+    # yedeğe düşen yol (cue hatası) bayraksızdı → run 46470255246'da uyarı
+    # issue'su açılmadı. Artık yedeğe DÜŞÜLDÜYSE sebep ne olursa olsun yazılır.
+    try:
+        _bayrak = Path(__file__).parent / ".ses_yedege_dustu"
+        if not _bayrak.exists():
+            _bayrak.write_text(
+                f"Video Akasha'nın onaylı sesiyle (Leda / Gemini TTS) DEĞİL, "
+                f"acil yedek sesle ({SES}) yayınlandı.\n\n"
+                "Gemini TTS'in kendi hata bayrağı yoksa sebep Leda değil, "
+                "edge-tts cue çağrısı ya da seslendirme zinciridir — adım "
+                "logunda 'Gemini TTS hata:' satırına bakın.\n\n"
+                "Akasha'nın onaylı sesi LEDA'dır; Emel yalnızca acil yedektir "
+                "(1 Ağu'da Emel sesli İkarus kopyaları bu yüzden gizlenmişti).\n",
+                encoding="utf-8")
+    except Exception:
+        pass
 
     import asyncio as _aio
     son_hata: Exception | None = None

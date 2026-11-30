@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-11-30T17:16:12.032909+00:00",
+  "uretim_zamani": "2026-11-30T19:12:07.319564+00:00",
   "haberler": [
     {
-      "baslik": "Carl Jung'a göre senin onay bekleyen o küskün iç çocuğun",
-      "url": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_ocuk",
+      "baslik": "Mucizeler Kursu 50. Ders: Sevgi senin savunmaya ihtiyacı olmayan gerçekliğindir",
+      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
       "kaynak": "gemini-fallback",
       "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Mesnevi'ye göre içindeki o kesintisiz huzursuzluğun gizli sebebi",
+      "url": "https://tr.wikipedia.org/wiki/Mesnevi",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Carl Jung'a göre bireyleşme: Kendi karanlığınla yüzleşmeden tamamlanamazsın",
+      "url": "https://tr.wikipedia.org/wiki/Bireyle%C5%9Fme",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

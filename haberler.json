@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-01T19:12:59.118578+00:00",
+  "uretim_zamani": "2026-12-01T20:11:03.677579+00:00",
   "haberler": [
     {
-      "baslik": "Beyazıd-ı Bestâmî'ye göre nefs dağını aşmanın o sarp yolu",
-      "url": "https://tr.wikipedia.org/wiki/Beyaz%C4%B1d-%C4%B1_Best%C3%A2m%C3%e",
+      "baslik": "Gazâlî'ye göre dünyayı suçlarken kendi içindeki körlüğü fark etmek",
+      "url": "https://tr.wikipedia.org/wiki/Ebu_Hâmid_el-Gazâlî",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Niyâzî-i Mısrî'ye göre deryada balık olup deryayı bilmeyenler",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%ee-i_M%C4%B1sr%C3%ee",
+      "baslik": "İbn Arabî'ye göre her an yeniden yaratılan evrende aynı yüzde kalmamak",
+      "url": "https://tr.wikipedia.org/wiki/Vahdet-i_Vücud",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Eşrefoğlu Rûmî'ye göre kalbin aynasını paslandıran o gizli heves",
-      "url": "https://tr.wikipedia.org/wiki/E%C5%9Frefo%C4%9flu_R%C3%fbm%C3%ee",
+      "baslik": "Sühreverdî'nin İşrâkîlik felsefesinde bilginin aydınlanma ile doğuşu",
+      "url": "https://tr.wikipedia.org/wiki/%C5%ehâbeddin_Yahy%C3%A2_s%C3%Bchreverd%C3%AE",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

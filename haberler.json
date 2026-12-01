@@ -1,17 +1,9 @@
 {
-  "uretim_zamani": "2026-12-01T07:23:05.850970+00:00",
+  "uretim_zamani": "2026-12-01T17:15:09.149538+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 50. Ders: Sevgi beni yaratan kudretin tek gerçekliğidir",
-      "url": "https://tr.wikipedia.org/wiki/Sevgi",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mevlânâ'ya göre ham ruhların pişmesi için gereken o derin yalnızlık fırını",
-      "url": "https://tr.wikipedia.org/wiki/S%C3%BBf%C3%AElik",
+      "baslik": "Feridüddin Attâr'ın Mantıku't-Tayr eserinde yedi vadi ve nefsin yolculuğu",
+      "url": "https://tr.wikipedia.org/wiki/Ferid%C3%BCddin_Att%C3%A2r",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,

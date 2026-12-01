@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-01T20:11:03.677579+00:00",
+  "uretim_zamani": "2026-12-01T21:17:09.777573+00:00",
   "haberler": [
     {
-      "baslik": "Gazâlî'ye göre dünyayı suçlarken kendi içindeki körlüğü fark etmek",
-      "url": "https://tr.wikipedia.org/wiki/Ebu_Hâmid_el-Gazâlî",
+      "baslik": "Niyâzî-i Mısrî'ye göre kalpteki aynanın pasını silen o sessiz gözyaşı",
+      "url": "tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "İbn Arabî'ye göre her an yeniden yaratılan evrende aynı yüzde kalmamak",
-      "url": "https://tr.wikipedia.org/wiki/Vahdet-i_Vücud",
+      "baslik": "Hakîm Tirmizî'ye göre nefslerin evreleri ve kalbin katmanları",
+      "url": "tr.wikipedia.org/wiki/Hakim_Tirmizi",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Sühreverdî'nin İşrâkîlik felsefesinde bilginin aydınlanma ile doğuşu",
-      "url": "https://tr.wikipedia.org/wiki/%C5%ehâbeddin_Yahy%C3%A2_s%C3%Bchreverd%C3%AE",
+      "baslik": "Attâr'ın Mantıku't-Tayr'ında anlatılan yedinci vadi: Yok oluşun sessizliği",
+      "url": "tr.wikipedia.org/wiki/Ferid%C3%BCddin_Att%C3%A2r",
       "kaynak": "gemini-fallback",
-      "skor": 997,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

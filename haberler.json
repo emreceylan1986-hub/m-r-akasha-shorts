@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-01T17:15:09.149538+00:00",
+  "uretim_zamani": "2026-12-01T19:12:59.118578+00:00",
   "haberler": [
     {
-      "baslik": "Feridüddin Attâr'ın Mantıku't-Tayr eserinde yedi vadi ve nefsin yolculuğu",
-      "url": "https://tr.wikipedia.org/wiki/Ferid%C3%BCddin_Att%C3%A2r",
+      "baslik": "Beyazıd-ı Bestâmî'ye göre nefs dağını aşmanın o sarp yolu",
+      "url": "https://tr.wikipedia.org/wiki/Beyaz%C4%B1d-%C4%B1_Best%C3%A2m%C3%e",
+      "kaynak": "gemini-fallback",
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Niyâzî-i Mısrî'ye göre deryada balık olup deryayı bilmeyenler",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%ee-i_M%C4%B1sr%C3%ee",
       "kaynak": "gemini-fallback",
       "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Eşrefoğlu Rûmî'ye göre kalbin aynasını paslandıran o gizli heves",
+      "url": "https://tr.wikipedia.org/wiki/E%C5%9Frefo%C4%9flu_R%C3%fbm%C3%ee",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

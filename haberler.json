@@ -1,27 +1,19 @@
 {
-  "uretim_zamani": "2026-11-30T21:11:07.634511+00:00",
+  "uretim_zamani": "2026-12-01T07:23:05.850970+00:00",
   "haberler": [
     {
-      "baslik": "Gestalt etkisine göre yarım kalan her anı zihnini neden sürekli meşgul eder",
-      "url": "https://tr.wikipedia.org/wiki/Gestalt_etkisi",
+      "baslik": "Mucizeler Kursu 50. Ders: Sevgi beni yaratan kudretin tek gerçekliğidir",
+      "url": "https://tr.wikipedia.org/wiki/Sevgi",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Baader-Meinhof Fenomeni: Zihninin odaklandığı şeyi dünyada çoğaltma gücü",
-      "url": "https://tr.wikipedia.org/wiki/Baader-Meinhof_fenomeni",
+      "baslik": "Mevlânâ'ya göre ham ruhların pişmesi için gereken o derin yalnızlık fırını",
+      "url": "https://tr.wikipedia.org/wiki/S%C3%BBf%C3%AElik",
       "kaynak": "gemini-fallback",
       "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Halo Efekti: İlk izlenimin zihninde yarattığı o görünmez önyargı perdesi",
-      "url": "https://tr.wikipedia.org/wiki/Hale_etkisi",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

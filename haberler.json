@@ -1,27 +1,30 @@
 {
-  "uretim_zamani": "2026-12-01T21:17:09.777573+00:00",
+  "uretim_zamani": "2026-12-02T14:28:32.325880+00:00",
   "haberler": [
     {
-      "baslik": "Niyâzî-i Mısrî'ye göre kalpteki aynanın pasını silen o sessiz gözyaşı",
-      "url": "tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
+      "baslik": "Yalnızlık ile yalnız olmak aynı şey değildir",
+      "url": "https://tr.wikipedia.org/wiki/Yaln%C4%B1zl%C4%B1k",
+      "ozet": "Kendinle huzur kur",
+      "kaynak": "evergreen",
+      "skor": 900,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Hakîm Tirmizî'ye göre nefslerin evreleri ve kalbin katmanları",
-      "url": "tr.wikipedia.org/wiki/Hakim_Tirmizi",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
+      "baslik": "Boşluk, dolmayı bekleyen sonsuz olanaktır",
+      "url": "https://tr.wikipedia.org/wiki/Zen",
+      "ozet": "Boş fincan öğretisi",
+      "kaynak": "evergreen",
+      "skor": 900,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Attâr'ın Mantıku't-Tayr'ında anlatılan yedinci vadi: Yok oluşun sessizliği",
-      "url": "tr.wikipedia.org/wiki/Ferid%C3%BCddin_Att%C3%A2r",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
+      "baslik": "Korku, geçmediğin kapının ardındaki hayalettir",
+      "url": "https://tr.wikipedia.org/wiki/Korku",
+      "ozet": "Üstüne yürüdüğünde kaybolur",
+      "kaynak": "evergreen",
+      "skor": 900,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

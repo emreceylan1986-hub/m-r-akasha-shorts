@@ -1,17 +1,9 @@
 {
-  "uretim_zamani": "2026-12-02T17:11:49.634874+00:00",
+  "uretim_zamani": "2026-12-02T19:13:06.082177+00:00",
   "haberler": [
     {
-      "baslik": "Sühreverdî'ye göre gece yarısı aniden uyanmanın ruhsal nedeni",
-      "url": "https://tr.wikipedia.org/wiki/Şihabeddin_Yahya_Sühreverdî",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Stoacı Hierokles'in Çemberleri: Yabancıları öz kardeşin gibi hissetmenin sırrı",
-      "url": "https://en.wikipedia.org/wiki/Hierocles_(Stoic)",
+      "baslik": "Mevlânâ'ya göre içindeki hamlık ancak sabır ateşinde pişerek olgunlaşır",
+      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

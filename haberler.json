@@ -1,8 +1,8 @@
 {
-  "uretim_zamani": "2026-12-03T20:11:24.731174+00:00",
+  "uretim_zamani": "2026-12-03T21:11:22.335380+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 16. Bölüm: Boşluğun merkezinde kalıp dünyayı izlemek",
+      "baslik": "Tao Te Jing 17. Bölüm: Halkın adını bile bilmediği o görünmez lider kimdir?",
       "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 1000,
@@ -10,16 +10,16 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu 53. Ders: Zihnindeki zincirleri çözmenin tek yolu",
-      "url": "tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "baslik": "Tao Te Jing 18. Bölüm: Büyük erdemler kaybolduğunda ahlak ve kurallar neden başlar?",
+      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing 22. Bölüm: Eğrilen bükülen ve sonunda bütüne varan ruh",
-      "url": "tr.wikipedia.org/wiki/Lao_Tzu",
+      "baslik": "Tao Te Jing 19. Bölüm: Bilgeliği ve zekayı bir kenara bırakmanın özgürleştirici gücü",
+      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

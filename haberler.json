@@ -1,9 +1,25 @@
 {
-  "uretim_zamani": "2026-12-02T20:11:24.147470+00:00",
+  "uretim_zamani": "2026-12-03T17:15:40.079588+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 52. Ders: Zihnimin arkasında sakladığım o kusursuz masumiyet",
-      "url": "tr.wikipedia.org/wiki/Zihin_felsefesi",
+      "baslik": "Tao Te Jing Bölüm 9: Aşırı dolan bardak taşmaya mahkumdur, zihni de böyle yorarsın",
+      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "kaynak": "gemini-fallback",
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing Bölüm 16: Zihni mutlak boşluğa ulaştırmak ve içsel sükuneti bulmak",
+      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing Bölüm 22: Eğilen bükülmez, alçalan yükselir — ruhun esneklik yasası",
+      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

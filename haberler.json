@@ -1,8 +1,8 @@
 {
-  "uretim_zamani": "2026-12-03T19:16:40.954515+00:00",
+  "uretim_zamani": "2026-12-03T20:11:24.731174+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing'in 29. bölümü: Dünyayı düzeltmeye çalışarak bozanlar",
+      "baslik": "Tao Te Jing 16. Bölüm: Boşluğun merkezinde kalıp dünyayı izlemek",
       "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 1000,
@@ -10,16 +10,16 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing'in 33. bölümü: Başkalarını bilen akıllıdır, kendini bilen aydınlanmıştır",
-      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "baslik": "Mucizeler Kursu 53. Ders: Zihnindeki zincirleri çözmenin tek yolu",
+      "url": "tr.wikipedia.org/wiki/Mucizeler_Kursu",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu 53. Dersi: Zihninin yarattığı zincirleri kırmanın vakti",
-      "url": "tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "baslik": "Tao Te Jing 22. Bölüm: Eğrilen bükülen ve sonunda bütüne varan ruh",
+      "url": "tr.wikipedia.org/wiki/Lao_Tzu",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

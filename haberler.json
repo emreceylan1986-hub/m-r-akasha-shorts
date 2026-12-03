@@ -1,8 +1,8 @@
 {
-  "uretim_zamani": "2026-12-03T17:15:40.079588+00:00",
+  "uretim_zamani": "2026-12-03T19:16:40.954515+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing Bölüm 9: Aşırı dolan bardak taşmaya mahkumdur, zihni de böyle yorarsın",
+      "baslik": "Tao Te Jing'in 29. bölümü: Dünyayı düzeltmeye çalışarak bozanlar",
       "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 1000,
@@ -10,7 +10,7 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing Bölüm 16: Zihni mutlak boşluğa ulaştırmak ve içsel sükuneti bulmak",
+      "baslik": "Tao Te Jing'in 33. bölümü: Başkalarını bilen akıllıdır, kendini bilen aydınlanmıştır",
       "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
       "skor": 999,
@@ -18,8 +18,8 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing Bölüm 22: Eğilen bükülmez, alçalan yükselir — ruhun esneklik yasası",
-      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "baslik": "Mucizeler Kursu 53. Dersi: Zihninin yarattığı zincirleri kırmanın vakti",
+      "url": "tr.wikipedia.org/wiki/Mucizeler_Kursu",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

@@ -1,11 +1,19 @@
 {
-  "uretim_zamani": "2026-12-04T09:51:04.023440+00:00",
+  "uretim_zamani": "2026-12-04T17:11:11.774242+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 53. Ders: Bağışlama zihnindeki tüm yanılsamaları siler",
-      "url": "https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1%C5%9Flamak",
+      "baslik": "Tao Te Jing 1. Bölüm: Adı konabilen yol gerçek yol değildir",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "gemini-fallback",
       "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Hallâc-ı Mansûr'a göre benliğini yok etmeden hakikate ulaşamazsın",
+      "url": "https://tr.wikipedia.org/wiki/Hall%C3%A2c-ı_Mans%C3%BBr",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

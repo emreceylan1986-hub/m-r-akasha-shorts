@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-03T21:11:22.335380+00:00",
+  "uretim_zamani": "2026-12-04T09:51:04.023440+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 17. Bölüm: Halkın adını bile bilmediği o görünmez lider kimdir?",
-      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "baslik": "Mucizeler Kursu 53. Ders: Bağışlama zihnindeki tüm yanılsamaları siler",
+      "url": "https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1%C5%9Flamak",
       "kaynak": "gemini-fallback",
       "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 18. Bölüm: Büyük erdemler kaybolduğunda ahlak ve kurallar neden başlar?",
-      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 19. Bölüm: Bilgeliği ve zekayı bir kenara bırakmanın özgürleştirici gücü",
-      "url": "tr.wikipedia.org/wiki/Tao_Te_Jing",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

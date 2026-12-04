@@ -1,17 +1,25 @@
 {
-  "uretim_zamani": "2026-12-04T17:11:11.774242+00:00",
+  "uretim_zamani": "2026-12-04T19:11:54.372856+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 1. Bölüm: Adı konabilen yol gerçek yol değildir",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Mucizeler Kursu 54. Dersi: Zihnindeki tüm yargıları sildiğinde geriye kalan tek gerçeklik",
+      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Hallâc-ı Mansûr'a göre benliğini yok etmeden hakikate ulaşamazsın",
-      "url": "https://tr.wikipedia.org/wiki/Hall%C3%A2c-ı_Mans%C3%BBr",
+      "baslik": "Carl Jung'a göre rüyanda seni kovalayan o gölge figür aslında kabul etmediğin gücündür",
+      "url": "https://tr.wikipedia.org/wiki/G%C3%B6lge_(psikoloji)",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Yunus Emre'ye göre ham ruhun çilesi pişmeden lezzet vermeyen meyve gibidir",
+      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

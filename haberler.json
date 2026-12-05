@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-05T19:10:47.395513+00:00",
+  "uretim_zamani": "2026-12-05T20:11:03.698796+00:00",
   "haberler": [
     {
-      "baslik": "Kök çakranın kapalı olduğunu gösteren 3 gizli zihin tepkisi",
-      "url": "https://tr.wikipedia.org/wiki/Müladhara",
+      "baslik": "Kök çakra dengesizleştiğinde zihnin sürekli hayatta kalma modunda çalışır",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Solar pleksus çakrası tıkandığında başkalarının onayına bağımlı hale gelirsin",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing Bölüm 17: En iyi yönetici varlığı hissettirilmeyendir",
+      "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

@@ -1,8 +1,8 @@
 {
-  "uretim_zamani": "2026-12-05T20:11:03.698796+00:00",
+  "uretim_zamani": "2026-12-05T21:17:09.829770+00:00",
   "haberler": [
     {
-      "baslik": "Kök çakra dengesizleştiğinde zihnin sürekli hayatta kalma modunda çalışır",
+      "baslik": "Solar pleksus çakran tıkandığında özgüvenin arkasındaki o tükenmişlik hissi",
       "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 1000,
@@ -10,18 +10,18 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Solar pleksus çakrası tıkandığında başkalarının onayına bağımlı hale gelirsin",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Mucizeler Kursu 55. Ders: zihnindeki tüm savunmaları indirdiğinde beliren o sarsılmaz koruma",
+      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing Bölüm 17: En iyi yönetici varlığı hissettirilmeyendir",
-      "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Tao Te Jing 17. Bölüm'e göre halkın varlığını bile unutacağı kadar doğal liderlik",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Jing",
       "kaynak": "gemini-fallback",
-      "skor": 997,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

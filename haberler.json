@@ -1,25 +1,9 @@
 {
-  "uretim_zamani": "2026-12-04T20:11:15.066696+00:00",
+  "uretim_zamani": "2026-12-05T17:13:21.192077+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 17. Bölüm: Gerçek rehberlik kendini geri çekmektir",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Carl Jung'a göre rüyada yüksekten düşmek kontrol illüzyonunun kırılmasıdır",
-      "url": "https://tr.wikipedia.org/wiki/R%C3%BCya_tabiri",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Rüyanda sürekli geç kaldığını görüyorsan ruhun hangi treni kaçırmaktan korkuyor?",
-      "url": "https://tr.wikipedia.org/wiki/Bilin%C3%A7d%C4%B1%C5%9F%C4%B1",
+      "baslik": "Boğaz çakrası tıkandığında kendi gerçeğin sesinde boğulmaya başlar",
+      "url": "https://tr.wikipedia.org/wiki/Nadi_(yoga)",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

@@ -1,11 +1,19 @@
 {
-  "uretim_zamani": "2026-12-06T17:11:09.195163+00:00",
+  "uretim_zamani": "2026-12-06T19:11:23.919389+00:00",
   "haberler": [
     {
-      "baslik": "İbnü'l-Arabi'ye göre eşzamanlılık ve âlemdeki ilahi düzen",
-      "url": "https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-%C3%82rab%C3%AE",
+      "baslik": "Ruhunda yankılanan o anlamlı tesadüfler sıradan bir rastlantı mı",
+      "url": "https://tr.wikipedia.org/wiki/Rastlantı",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Hayatın akışında karşına çıkan işaretler aslında ne anlatır",
+      "url": "https://tr.wikipedia.org/wiki/İşaret",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

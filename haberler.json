@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-06T20:11:00.483851+00:00",
+  "uretim_zamani": "2026-12-06T21:11:11.568228+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 17. Bölüm: Gerçek rehberlik kendi gücünü fark ettirmektir",
-      "url": "https://tr.wikipedia.org/wiki/Taoizmin_kutsal_metinleri",
+      "baslik": "Gottfried Wilhelm Leibniz'in monadları ve evrenin ruhsal aynası",
+      "url": "https://tr.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
       "kaynak": "gemini-fallback",
-      "skor": 1000,
+      "skor": 997,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Jean-Paul Sartre'a göre seçme özgürlüğünün getirdiği o ağır yük",
+      "url": "https://tr.wikipedia.org/wiki/Jean-Paul_Sartre",
+      "kaynak": "gemini-fallback",
+      "skor": 996,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Albert Camus'ye göre absürt karşısında insanın bulduğu isyankar anlam",
+      "url": "https://tr.wikipedia.org/wiki/Albert_Camus",
+      "kaynak": "gemini-fallback",
+      "skor": 995,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

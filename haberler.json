@@ -1,25 +1,9 @@
 {
-  "uretim_zamani": "2026-12-05T21:17:09.829770+00:00",
+  "uretim_zamani": "2026-12-06T17:11:09.195163+00:00",
   "haberler": [
     {
-      "baslik": "Solar pleksus çakran tıkandığında özgüvenin arkasındaki o tükenmişlik hissi",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mucizeler Kursu 55. Ders: zihnindeki tüm savunmaları indirdiğinde beliren o sarsılmaz koruma",
-      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 17. Bölüm'e göre halkın varlığını bile unutacağı kadar doğal liderlik",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Jing",
+      "baslik": "İbnü'l-Arabi'ye göre eşzamanlılık ve âlemdeki ilahi düzen",
+      "url": "https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-%C3%82rab%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

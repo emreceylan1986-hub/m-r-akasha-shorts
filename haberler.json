@@ -1,19 +1,19 @@
 {
-  "uretim_zamani": "2026-12-07T17:11:05.569181+00:00",
+  "uretim_zamani": "2026-12-07T19:11:07.728281+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 55. Ders: Korktuğun her şey zihnindeki bir yanılsamadır",
-      "url": "https://tr.wikipedia.org/wiki/Psikoloji",
+      "baslik": "Aşk sandığın heyecan sadece bilinçaltındaki o tanıdık yaranın tetiklenmesidir",
+      "url": "https://tr.wikipedia.org/wiki/Duygusal_ba%C4%9Flanma",
       "kaynak": "gemini-fallback",
-      "skor": 1000,
+      "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Carl Jung'a göre Persona: Sosyal maskelerin altında gerçek benliğini kaybettin mi?",
-      "url": "https://tr.wikipedia.org/wiki/Sosyal_psikoloji",
+      "baslik": "Mevlânâ'ya göre göğsündeki o daralma ruhunun kanat açma isteğidir",
+      "url": "https://tr.wikipedia.org/wiki/Mevlevi_felsefesi",
       "kaynak": "gemini-fallback",
-      "skor": 999,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

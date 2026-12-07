@@ -1,23 +1,23 @@
 # 📊 Aydınlanmanın Doruk Noktası — Haftalık Rapor
-_2026-11-30T03:05+00:00_
+_2026-12-07T02:58+00:00_
 
 ## Özet
-- **Abone:** 89 (+1 bu hafta)
-- **Toplam view:** 73,011 (+4,929 bu hafta)
-- **Toplam video:** 560
-- **Son 7 gün:** 29 video, 3,034 izl, ort 104/video
-- **<50 izl video sayısı:** 15/29 (kalite_temizleyici aday)
+- **Abone:** 95 (+6 bu hafta)
+- **Toplam view:** 78,509 (+5,498 bu hafta)
+- **Toplam video:** 582
+- **Son 7 gün:** 28 video, 5,467 izl, ort 195/video
+- **<50 izl video sayısı:** 11/28 (kalite_temizleyici aday)
 
 ## 🚀 Top 3 (son 7 gün)
-- **1,027v** · 6👍 · 1💬 — Lao Tzu'ya göre gerçek liderlik varlığını bile hissettirmeyen akıştır
-- **317v** · 1👍 · 1💬 — Carl Jung'a göre rüyadaki o yabancı reddettiğin potansiyelindir
-- **219v** · 3👍 · 1💬 — Yunus Emre'ye göre ölmeden önce ölmek nefsin sahte benliğini bitirmektir
+- **1,015v** · 4👍 · 3💬 — Gazâlî'ye göre başkasını suçlamak nefsindeki kuyuyu gizlemektir
+- **998v** · 3👍 · 1💬 — Mevlânâ'ya göre ruhun hamlığını gideren ve özü çıkaran sabır ateşi
+- **606v** · 3👍 · 3💬 — Lao Tzu'ya göre en büyük liderin iz bırakmayan rehberliği
 
 ## 🪦 Alt 3 (son 7 gün)
-- **0v** · 0👍 · 0💬 — Sustuğun her dürüst kelime boğazında biriken bir düğümdür
-- **1v** · 1👍 · 1💬 — Tantalos'un İşkencesi: Hiç Bitmeyen Arzuların Doyumsuzluğu ve Ruhun Açlığı
-- **17v** · 1👍 · 1💬 — Mevlânâ'ya göre neyin iniltisi kamışlığa duyulan o derin hasrettir
+- **0v** · 0👍 · 0💬 — Kök çakra kapandığında zihnin gösterdiği üç gizli tepki
+- **0v** · 0👍 · 0💬 — Mucizeler Kursu 54. Ders ile tüm yargıları silmenin getirdiği huzur
+- **0v** · 0👍 · 0💬 — Mucizeler Kursu 53. Dersi ve affetmenin zihni özgürleştiren gücü
 
 ## Karar verileri
-- Faz 1 hedef: 500+ abone + günde 1000+ ort view → şu an: **89 abone / 104 ort**
+- Faz 1 hedef: 500+ abone + günde 1000+ ort view → şu an: **95 abone / 195 ort**
 - Aşıldı mı: ❌ Henüz aşılmadı

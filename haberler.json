@@ -1,19 +1,11 @@
 {
-  "uretim_zamani": "2026-12-07T20:11:33.909201+00:00",
+  "uretim_zamani": "2026-12-07T21:13:40.826178+00:00",
   "haberler": [
     {
-      "baslik": "Carl Jung'a göre persona masken gerçek benliğinle arandaki tek engeldir",
-      "url": "https://tr.wikipedia.org/wiki/Persona_(psikoloji)",
+      "baslik": "Carl Jung'a göre bastırdığın arzu rüyanda bir canavar olarak belirir",
+      "url": "https://tr.wikipedia.org/wiki/Kompleks_(psikoloji)",
       "kaynak": "gemini-fallback",
       "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Carl Jung'a göre bireyleşme süreci toplumun beklentilerini terk etmektir",
-      "url": "https://tr.wikipedia.org/wiki/Bireyle%C5%9Fme",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

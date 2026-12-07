@@ -1,27 +1,19 @@
 {
-  "uretim_zamani": "2026-12-06T21:11:11.568228+00:00",
+  "uretim_zamani": "2026-12-07T17:11:05.569181+00:00",
   "haberler": [
     {
-      "baslik": "Gottfried Wilhelm Leibniz'in monadları ve evrenin ruhsal aynası",
-      "url": "https://tr.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+      "baslik": "Mucizeler Kursu 55. Ders: Korktuğun her şey zihnindeki bir yanılsamadır",
+      "url": "https://tr.wikipedia.org/wiki/Psikoloji",
       "kaynak": "gemini-fallback",
-      "skor": 997,
+      "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Jean-Paul Sartre'a göre seçme özgürlüğünün getirdiği o ağır yük",
-      "url": "https://tr.wikipedia.org/wiki/Jean-Paul_Sartre",
+      "baslik": "Carl Jung'a göre Persona: Sosyal maskelerin altında gerçek benliğini kaybettin mi?",
+      "url": "https://tr.wikipedia.org/wiki/Sosyal_psikoloji",
       "kaynak": "gemini-fallback",
-      "skor": 996,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Albert Camus'ye göre absürt karşısında insanın bulduğu isyankar anlam",
-      "url": "https://tr.wikipedia.org/wiki/Albert_Camus",
-      "kaynak": "gemini-fallback",
-      "skor": 995,
+      "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

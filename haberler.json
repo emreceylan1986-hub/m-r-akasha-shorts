@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-08T19:11:26.315963+00:00",
+  "uretim_zamani": "2026-12-08T20:12:20.441547+00:00",
   "haberler": [
     {
-      "baslik": "Mevlânâ'ya göre seni kıran insan aslında zihnindeki hamlığı pişiren ateştir",
-      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%een-i_R%C3%bbm%C3%ee",
+      "baslik": "Yunus Emre 700 yıl önce ego'yu tarif etti: 'Benim' dediğin her şey zincirindir",
+      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
       "kaynak": "gemini-fallback",
       "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing — Bölüm 17: İş bittiğinde halkın 'bunu biz yaptık' demesi",
+      "url": "https://tr.wikipedia.org/wiki/Laozi",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Mevlânâ'ya göre 'Kalbin Yarıldığı Yer': Işığın içeri girdiği o ilk çatlak",
+      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

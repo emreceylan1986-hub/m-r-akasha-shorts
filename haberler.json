@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-09T19:11:29.284192+00:00",
+  "uretim_zamani": "2026-12-09T20:11:01.297355+00:00",
   "haberler": [
     {
-      "baslik": "Aşk sandığın o hırslı tutku sadece beynin adrenalin tuzağı olabilir",
-      "url": "https://tr.wikipedia.org/wiki/Duygu",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Niyâzî-i Mısrî'ye göre derdin kendisi dermanın saklandığı yerdir",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C3%B1sr%C3%AE",
+      "baslik": "Patañjali'nin Yoga Sutraları'na göre zihnin beş dalgası yatıştığında özün belirir",
+      "url": "https://tr.wikipedia.org/wiki/Patanjali",
       "kaynak": "gemini-fallback",
       "skor": 998,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mucizeler Kursu'na göre birini bağışlamak onu değil kendi zihnini özgürleştirir",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
-      "kaynak": "gemini-fallback",
-      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

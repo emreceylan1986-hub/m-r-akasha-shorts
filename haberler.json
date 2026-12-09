@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-08T20:12:20.441547+00:00",
+  "uretim_zamani": "2026-12-09T02:13:13.132192+00:00",
   "haberler": [
     {
-      "baslik": "Yunus Emre 700 yıl önce ego'yu tarif etti: 'Benim' dediğin her şey zincirindir",
-      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing — Bölüm 17: İş bittiğinde halkın 'bunu biz yaptık' demesi",
-      "url": "https://tr.wikipedia.org/wiki/Laozi",
+      "baslik": "Stoacı Marcus Aurelius'a göre zihnini kontrol etmek neden dünyayı yönetmekten daha büyüktür?",
+      "url": "https://tr.wikipedia.org/wiki/Marcus_Aurelius",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mevlânâ'ya göre 'Kalbin Yarıldığı Yer': Işığın içeri girdiği o ilk çatlak",
-      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
+      "baslik": "Niyâzî-i Mısrî'ye göre dert sanıp kaçtığın şey aslında dermanının ta kendisidir",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C3%B1sr%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Neden zihnin huzursuzluğu tutkuyla, sakin bir ruhu ise sıkıcılıkla karıştırır?",
+      "url": "https://tr.wikipedia.org/wiki/Ba%C4%9Flanma_kuram%C4%B1",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

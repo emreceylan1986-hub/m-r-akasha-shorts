@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-10T17:20:09.426785+00:00",
+  "uretim_zamani": "2026-12-10T18:10:56.983452+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 43. Bölüm: Dünyadaki en yumuşak şeyin en serti yenmesi",
-      "url": "https://tr.wikipedia.org/wiki/Laozi",
+      "baslik": "Şah-ı Nakşibend'e göre 'halvet der encümen': Kalabalıkta yalnız kalabilmenin gücü",
+      "url": "https://tr.wikipedia.org/wiki/Baha%C3%BCddin_Nak%C5%9Fibend",
       "kaynak": "gemini-fallback",
       "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 76. Bölüm: Sert olan kırılır ama esnek olan hayatta kalır",
-      "url": "https://tr.wikipedia.org/wiki/Taoizm",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 22. Bölüm: Eğilen ağacın rüzgarda kırılmadan ayakta kalması",
-      "url": "https://tr.wikipedia.org/wiki/Wu_wei",
-      "kaynak": "gemini-fallback",
-      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

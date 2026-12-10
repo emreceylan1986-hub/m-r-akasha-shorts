@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-10T19:13:53.822418+00:00",
+  "uretim_zamani": "2026-12-10T20:11:04.076570+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 22. Bölüm: Eğilen ağaç fırtınada ayakta kalır",
-      "url": "https://tr.wikipedia.org/wiki/Wu_wei",
+      "baslik": "İbrahim Hakkı Erzurumî'ye göre her hezimetin ardındaki ilahi düzen",
+      "url": "https://tr.wikipedia.org/wiki/Erzurumlu_İbrahim_Hakkı",
       "kaynak": "gemini-fallback",
-      "skor": 998,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki tüm yanılsamaların tek bir kökü var",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
-      "kaynak": "gemini-fallback",
-      "skor": 997,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Stoacı Hierokles'in benlik halkaları: Yabancıları kendine yaklaştırmanın yolu",
-      "url": "https://tr.wikipedia.org/wiki/Stoac%C4%B1l%C4%B1k",
-      "kaynak": "gemini-fallback",
-      "skor": 996,
+      "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

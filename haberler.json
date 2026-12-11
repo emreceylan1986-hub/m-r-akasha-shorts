@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-11T08:16:48.042925+00:00",
+  "uretim_zamani": "2026-12-11T17:12:02.556239+00:00",
   "haberler": [
     {
-      "baslik": "Kule arketipi rüyana girdiğinde zihnindeki hangi eski yapı yıkılıyor?",
-      "url": "https://tr.wikipedia.org/wiki/Arketipsel_ele%C5%9Ftiri",
+      "baslik": "Rüyandaki o yabancı aslında Carl Jung'un tanımladığı Anima veya Animus'tur",
+      "url": "https://tr.wikipedia.org/wiki/Anima_ve_animus",
       "kaynak": "gemini-fallback",
-      "skor": 999,
+      "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing 76. Bölüm: Sert olan kırılır, esnek olan hayatta kalır",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Carl Jung'a göre rüyada düşme hissi egonun kontrolden çıkma korkusudur",
+      "url": "https://tr.wikipedia.org/wiki/Carl_Jung",
+      "kaynak": "gemini-fallback",
+      "skor": 996,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

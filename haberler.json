@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-12T08:30:03.780632+00:00",
+  "uretim_zamani": "2026-12-12T17:11:40.166191+00:00",
   "haberler": [
     {
-      "baslik": "İbn Arabi'ye göre bedendeki daralma zihnin hakikate direnişidir",
-      "url": "https://tr.wikipedia.org/wiki/İbn_el-Arab%C3%AE",
+      "baslik": "Tao Te Jing 28. Bölüm: Eril gücü bilip dişil yumuşaklığı korumanın sırrı",
+      "url": "https://tr.wikipedia.org/wiki/Tao Te Jing",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Stoacı Hierocles'in eşmerkezli halkaları: Sevgiyi merkeze ve bedene yaymak",
+      "url": "https://tr.wikipedia.org/wiki/Hierokles_(Stoacı)",
       "kaynak": "gemini-fallback",
       "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Mucizeler Kursu 56. Ders: Tanrı'nın sevgisi benim sığınağımdır ve bedenimi şifalandırır",
+      "url": "https://en.wikipedia.org/wiki/A_Course_in_Miracles",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

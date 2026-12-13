@@ -1,25 +1,25 @@
 {
-  "uretim_zamani": "2026-12-13T20:11:04.347118+00:00",
+  "uretim_zamani": "2026-12-13T21:11:25.917769+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 56. Bölüm: Bilen konuşmaz, konuşan bilmez",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki tüm anlamlar senin yüklediğin kadardır",
+      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Sufi bilgeliğine göre karşına çıkan her insan zihnindeki kapalı bir kapının anahtarıdır",
-      "url": "https://tr.wikipedia.org/wiki/Tasavvuf",
+      "baslik": "İbn-i Arabî'ye göre karşına çıkan her insan zihnindeki bir dualiteyi çözmeye gelir",
+      "url": "https://tr.wikipedia.org/wiki/İbn_Arabi",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "İbnü’l-Arabî'ye göre ruhun aradığı şeytesadüf kılığında karşına çıkar",
-      "url": "https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-%C4%B0%C5%9F%C3%A2r%C3%AE",
+      "baslik": "Stoacı Hierokles'in adalet çemberi: İnsan kendini merkeze koydukça dünyadan uzaklaşır",
+      "url": "https://tr.wikipedia.org/wiki/Hierokles_(Stoacı)",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-12T20:11:01.070017+00:00",
+  "uretim_zamani": "2026-12-13T06:43:19.004428+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki tüm yanılsamalardan vazgeçtiğinde beliren sarsılmaz huzur",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
+      "baslik": "Anlamlı tesadüfler sandığından daha fazlası mı? Evrenin seninle konuşma biçimi",
+      "url": "https://tr.wikipedia.org/wiki/Sinkronisite",
       "kaynak": "gemini-fallback",
       "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Üçüncü göz çakran dengesizleştiğinde zihnin sezgiyle kuruntuyu birbirine karıştırır",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Kalp çakrasındaki aşırı yüklenme seni başkalarının duygusal çöplüğüne dönüştürür",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

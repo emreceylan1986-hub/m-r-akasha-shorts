@@ -1,11 +1,27 @@
 {
-  "uretim_zamani": "2026-12-13T06:43:19.004428+00:00",
+  "uretim_zamani": "2026-12-13T17:27:34.431223+00:00",
   "haberler": [
     {
-      "baslik": "Anlamlı tesadüfler sandığından daha fazlası mı? Evrenin seninle konuşma biçimi",
-      "url": "https://tr.wikipedia.org/wiki/Sinkronisite",
+      "baslik": "Albert Bandura'ya göre öz-yeterlilik inancı kaderini nasıl şekillendirir?",
+      "url": "https://tr.wikipedia.org/wiki/%C3%96z-yeterlilik",
       "kaynak": "gemini-fallback",
       "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Solomon Asch deneyinin gösterdiği gibi yalnız kalmamak için gerçeği nasıl örtbas ediyorsun?",
+      "url": "https://tr.wikipedia.org/wiki/Asch_deneyi",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Leon Festinger'ın bilişsel çelişki kuramı hatalı seçimlerini nasıl haklı çıkarır?",
+      "url": "https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_%C3%A7eli%C5%9Fki",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

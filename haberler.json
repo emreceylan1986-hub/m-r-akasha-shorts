@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-14T06:52:57.574548+00:00",
+  "uretim_zamani": "2026-12-14T17:17:19.433053+00:00",
   "haberler": [
     {
-      "baslik": "Carl Jung'a göre başkasına duyduğun öfke senin kabul etmediğin gölgendir",
-      "url": "https://tr.wikipedia.org/wiki/G%C3%B6lge_(psikoloji)",
+      "baslik": "Hakim Tirmizi'nin kalp evini temizleyen o ince farkındalık çeşmesi",
+      "url": "https://tr.wikipedia.org/wiki/Hakim_Tirmizi",
       "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Yunus Emre'ye göre zihnindeki benlik iddiası hakikatle arandaki tek perdedir",
-      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Carl Jung'a göre bireyleşme süreci toplumun beklentilerinden özgürleşmektir",
-      "url": "https://tr.wikipedia.org/wiki/Bireyle%C5%9Fme",
-      "kaynak": "gemini-fallback",
-      "skor": 995,
+      "skor": 988,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

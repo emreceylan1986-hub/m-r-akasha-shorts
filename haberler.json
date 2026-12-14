@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-13T21:11:25.917769+00:00",
+  "uretim_zamani": "2026-12-14T06:52:57.574548+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki tüm anlamlar senin yüklediğin kadardır",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "İbn-i Arabî'ye göre karşına çıkan her insan zihnindeki bir dualiteyi çözmeye gelir",
-      "url": "https://tr.wikipedia.org/wiki/İbn_Arabi",
+      "baslik": "Carl Jung'a göre başkasına duyduğun öfke senin kabul etmediğin gölgendir",
+      "url": "https://tr.wikipedia.org/wiki/G%C3%B6lge_(psikoloji)",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Stoacı Hierokles'in adalet çemberi: İnsan kendini merkeze koydukça dünyadan uzaklaşır",
-      "url": "https://tr.wikipedia.org/wiki/Hierokles_(Stoacı)",
+      "baslik": "Yunus Emre'ye göre zihnindeki benlik iddiası hakikatle arandaki tek perdedir",
+      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
       "kaynak": "gemini-fallback",
       "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Carl Jung'a göre bireyleşme süreci toplumun beklentilerinden özgürleşmektir",
+      "url": "https://tr.wikipedia.org/wiki/Bireyle%C5%9Fme",
+      "kaynak": "gemini-fallback",
+      "skor": 995,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

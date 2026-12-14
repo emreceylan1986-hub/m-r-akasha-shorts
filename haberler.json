@@ -1,19 +1,27 @@
 {
-  "uretim_zamani": "2026-12-14T19:11:04.202237+00:00",
+  "uretim_zamani": "2026-12-14T20:12:46.279074+00:00",
   "haberler": [
     {
-      "baslik": "Gestalt etkisine göre zihnin yarım kalan her şeyi tamamlama tuzağı",
-      "url": "https://tr.wikipedia.org/wiki/Gestalt_terapisi",
+      "baslik": "Mucizeler Kursu 56. Ders: Zihnin kurduğu sahte savunmalar senin en büyük hapishanendir",
+      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Plasebo etkisinin beden üzerindeki sessiz ve dönüştürücü gücü",
-      "url": "https://tr.wikipedia.org/wiki/Plasebo_etkisi",
+      "baslik": "Carl Jung'a göre bireyleşme süreci: Kendin olabilmek için toplumun beklentilerini feda etmek",
+      "url": "https://tr.wikipedia.org/wiki/Bireyle%C5%9Fme",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Niyazi-i Mısrî'ye göre derman aradığın o dert senin tek şifandır",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
+      "kaynak": "gemini-fallback",
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

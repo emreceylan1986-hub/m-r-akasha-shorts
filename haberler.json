@@ -1,11 +1,19 @@
 {
-  "uretim_zamani": "2026-12-14T17:17:19.433053+00:00",
+  "uretim_zamani": "2026-12-14T19:11:04.202237+00:00",
   "haberler": [
     {
-      "baslik": "Hakim Tirmizi'nin kalp evini temizleyen o ince farkındalık çeşmesi",
-      "url": "https://tr.wikipedia.org/wiki/Hakim_Tirmizi",
+      "baslik": "Gestalt etkisine göre zihnin yarım kalan her şeyi tamamlama tuzağı",
+      "url": "https://tr.wikipedia.org/wiki/Gestalt_terapisi",
       "kaynak": "gemini-fallback",
-      "skor": 988,
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Plasebo etkisinin beden üzerindeki sessiz ve dönüştürücü gücü",
+      "url": "https://tr.wikipedia.org/wiki/Plasebo_etkisi",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

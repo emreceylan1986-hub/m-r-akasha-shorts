@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-14T20:12:46.279074+00:00",
+  "uretim_zamani": "2026-12-15T13:05:42.531500+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 56. Ders: Zihnin kurduğu sahte savunmalar senin en büyük hapishanendir",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Carl Jung'a göre bireyleşme süreci: Kendin olabilmek için toplumun beklentilerini feda etmek",
-      "url": "https://tr.wikipedia.org/wiki/Bireyle%C5%9Fme",
+      "baslik": "Yunus Emre'ye göre hamlık: Zihnin aradığını sanıp kalbin sustuğu o kör nokta",
+      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Niyazi-i Mısrî'ye göre derman aradığın o dert senin tek şifandır",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
+      "baslik": "Mevlânâ'ya göre hamuşluk: Neden susmak zihnin en yüksek idrakidir?",
+      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEni_R%C3%BBm%C3%AE",
       "kaynak": "gemini-fallback",
-      "skor": 997,
+      "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Niyâzî-i Mısrî'ye göre derman aradığın o acı aslında ilacın kendisidir",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C3%B1sr%C3%AE",
+      "kaynak": "gemini-fallback",
+      "skor": 996,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

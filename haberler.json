@@ -1,11 +1,19 @@
 {
-  "uretim_zamani": "2026-12-15T19:12:13.663792+00:00",
+  "uretim_zamani": "2026-12-15T20:11:00.994268+00:00",
   "haberler": [
     {
-      "baslik": "Mevlânâ'ya göre ham ruhlar hamam kurnasına benzer",
-      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEne-i_R%C3%BBm%C3%AE",
+      "baslik": "Kalbini daraltan o gizli kibir ruhun gömülü sarayıdır",
+      "url": "https://tr.wikipedia.org/wiki/Kibir",
       "kaynak": "gemini-fallback",
       "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Dünyayı kalbinde büyüten o hırs ruhun derin sessizliğini bozar",
+      "url": "https://tr.wikipedia.org/wiki/Zühd",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

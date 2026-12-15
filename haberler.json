@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-15T17:14:03.481736+00:00",
+  "uretim_zamani": "2026-12-15T19:12:13.663792+00:00",
   "haberler": [
     {
-      "baslik": "Mevlânâ'ya göre ham bir kalp neden acı çekmeden pişmez?",
-      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
-      "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Yunus Emre'ye göre ölmeden önce ölmek zihni nasıl özgürleştirir?",
-      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
+      "baslik": "Mevlânâ'ya göre ham ruhlar hamam kurnasına benzer",
+      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEne-i_R%C3%BBm%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Niyâzî-i Mısrî'ye göre derman aradığın o dert aslında ilacın kendisidir",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

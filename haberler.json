@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-16T07:49:31.334640+00:00",
+  "uretim_zamani": "2026-12-16T17:11:16.412170+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 61. Ders: Zihnin sürekli haklı çıkma çabasının ruhunu yoran bedeli",
-      "url": "https://tr.wikipedia.org/wiki/Hakikat",
+      "baslik": "Mevlânâ'ya göre aradığın o huzur aslında kaçındığın kederin tam içindedir",
+      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
       "kaynak": "gemini-fallback",
-      "skor": 995,
+      "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu 62. Ders: Kontrol etme arzusunun arkasındaki derin güvensizlik hissi",
-      "url": "https://tr.wikipedia.org/wiki_Kontrol",
+      "baslik": "Tao Te Jing 11. Bölüm: Boşluğun gücü ve zihnini doldurmayı bıraktığında doğan netlik",
+      "url": "https://tr.wikipedia.org/wiki/Laozi",
       "kaynak": "gemini-fallback",
-      "skor": 994,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu 65. Ders: Savunma yapmayı bıraktığında beliren o savunmasız güç",
-      "url": "https://tr.wikipedia.org/wiki/G%C3%BC%C3%A7",
+      "baslik": "Üçüncü göz çakrası tıkandığında zihin mantıkla sezgiyi boğmaya başlar",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
-      "skor": 991,
+      "skor": 996,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

@@ -1,19 +1,27 @@
 {
-  "uretim_zamani": "2026-12-15T20:11:00.994268+00:00",
+  "uretim_zamani": "2026-12-16T07:49:31.334640+00:00",
   "haberler": [
     {
-      "baslik": "Kalbini daraltan o gizli kibir ruhun gömülü sarayıdır",
-      "url": "https://tr.wikipedia.org/wiki/Kibir",
+      "baslik": "Mucizeler Kursu 61. Ders: Zihnin sürekli haklı çıkma çabasının ruhunu yoran bedeli",
+      "url": "https://tr.wikipedia.org/wiki/Hakikat",
       "kaynak": "gemini-fallback",
-      "skor": 999,
+      "skor": 995,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Dünyayı kalbinde büyüten o hırs ruhun derin sessizliğini bozar",
-      "url": "https://tr.wikipedia.org/wiki/Zühd",
+      "baslik": "Mucizeler Kursu 62. Ders: Kontrol etme arzusunun arkasındaki derin güvensizlik hissi",
+      "url": "https://tr.wikipedia.org/wiki_Kontrol",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 994,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Mucizeler Kursu 65. Ders: Savunma yapmayı bıraktığında beliren o savunmasız güç",
+      "url": "https://tr.wikipedia.org/wiki/G%C3%BC%C3%A7",
+      "kaynak": "gemini-fallback",
+      "skor": 991,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

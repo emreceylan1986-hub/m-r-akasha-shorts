@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-16T19:11:53.567981+00:00",
+  "uretim_zamani": "2026-12-16T20:13:58.408989+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 59. Ders ve ego savunmalarından vazgeçmenin gücü",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
+      "baslik": "Mucizeler Kursu'na göre haklı çıkma arzusu egonun en büyük tuzağıdır",
+      "url": "https://tr.wikipedia.org/wiki/Ego",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Mucizeler Kursu'na göre affetmek karşı tarafı değil kendi zihnini serbest bırakmaktır",
+      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Mucizeler Kursu'na göre zihnin sana oynadığı en büyük oyun suçluluk hissidir",
+      "url": "https://tr.wikipedia.org/wiki/Vicdan_azabı",
       "kaynak": "gemini-fallback",
       "skor": 997,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mucizeler Kursu'na göre kontrol çabası ego'nun gizli tuzağıdır",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
-      "kaynak": "gemini-fallback",
-      "skor": 995,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mucizeler Kursu'na göre kurban rolü zihnin huzurunu çalan bağdır",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
-      "kaynak": "gemini-fallback",
-      "skor": 994,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

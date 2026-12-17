@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-17T20:17:09.973271+00:00",
+  "uretim_zamani": "2026-12-17T21:15:21.459184+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 15. Bölüm: Berraklaşmak için bulanıklığın çökelmesini beklemek",
-      "url": "https://tr.wikipedia.org/wiki/Laozi",
+      "baslik": "Tao Te Jing 15. Bölüm: Berraklaşmak için çamurun çökelmesini bekle",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu 70. Ders: Kurtuluşun kendi affediciliğinde saklıdır",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
+      "baslik": "Tao Te Jing 11. Bölüm: Tekerleği döndüren şey ortasındaki boşluktur",
+      "url": "https://tr.wikipedia.org/wiki/Taoism",
       "kaynak": "gemini-fallback",
-      "skor": 999,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Sühreverdi'ye göre kalbin basireti açıldığında görünür olanın ötesi belirir",
-      "url": "https://tr.wikipedia.org/wiki/S%C3%BChreverdi",
+      "baslik": "Tao Te Jing 33. Bölüm: Başkalarını yenen güçlüdür, kendini yenen bilge",
+      "url": "https://tr.wikipedia.org/wiki/Laozi",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 996,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

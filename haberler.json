@@ -1,8 +1,8 @@
 {
-  "uretim_zamani": "2026-12-17T17:12:23.549133+00:00",
+  "uretim_zamani": "2026-12-17T19:14:55.570200+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 56. Bölüm: Susmayı başaran zihin evrenin sırrını çözer",
+      "baslik": "Tao Te Jing 15. Bölüm: Berraklaşmak için çamurlu suyun durulmasını bekle",
       "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "gemini-fallback",
       "skor": 1000,
@@ -10,18 +10,10 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing 15. Bölüm: Çamurlu suyun durulması için beklemeyi öğrenmek",
-      "url": "https://tr.wikipedia.org/wiki/Wu_wei",
+      "baslik": "Mevlânâ'ya göre susuz insan suyu arar ama su da susuzu arar",
+      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%Aen-i_R%C3%BBm%C3%AE",
       "kaynak": "gemini-fallback",
       "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 44. Bölüm: Şöhret mi daha değerli yoksa kendi canın mı?",
-      "url": "https://tr.wikipedia.org/wiki/Taoizm",
-      "kaynak": "gemini-fallback",
-      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

@@ -1,25 +1,25 @@
 {
-  "uretim_zamani": "2026-12-16T20:13:58.408989+00:00",
+  "uretim_zamani": "2026-12-17T17:12:23.549133+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu'na göre haklı çıkma arzusu egonun en büyük tuzağıdır",
-      "url": "https://tr.wikipedia.org/wiki/Ego",
+      "baslik": "Tao Te Jing 56. Bölüm: Susmayı başaran zihin evrenin sırrını çözer",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "kaynak": "gemini-fallback",
+      "skor": 1000,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing 15. Bölüm: Çamurlu suyun durulması için beklemeyi öğrenmek",
+      "url": "https://tr.wikipedia.org/wiki/Wu_wei",
       "kaynak": "gemini-fallback",
       "skor": 999,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mucizeler Kursu'na göre affetmek karşı tarafı değil kendi zihnini serbest bırakmaktır",
-      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Mucizeler Kursu'na göre zihnin sana oynadığı en büyük oyun suçluluk hissidir",
-      "url": "https://tr.wikipedia.org/wiki/Vicdan_azabı",
+      "baslik": "Tao Te Jing 44. Bölüm: Şöhret mi daha değerli yoksa kendi canın mı?",
+      "url": "https://tr.wikipedia.org/wiki/Taoizm",
       "kaynak": "gemini-fallback",
       "skor": 997,
       "yas_saat": 0,

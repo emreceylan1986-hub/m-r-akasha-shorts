@@ -1,19 +1,27 @@
 {
-  "uretim_zamani": "2026-12-17T19:14:55.570200+00:00",
+  "uretim_zamani": "2026-12-17T20:17:09.973271+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 15. Bölüm: Berraklaşmak için çamurlu suyun durulmasını bekle",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Tao Te Jing 15. Bölüm: Berraklaşmak için bulanıklığın çökelmesini beklemek",
+      "url": "https://tr.wikipedia.org/wiki/Laozi",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mevlânâ'ya göre susuz insan suyu arar ama su da susuzu arar",
-      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%Aen-i_R%C3%BBm%C3%AE",
+      "baslik": "Mucizeler Kursu 70. Ders: Kurtuluşun kendi affediciliğinde saklıdır",
+      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
       "kaynak": "gemini-fallback",
       "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Sühreverdi'ye göre kalbin basireti açıldığında görünür olanın ötesi belirir",
+      "url": "https://tr.wikipedia.org/wiki/S%C3%BChreverdi",
+      "kaynak": "gemini-fallback",
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

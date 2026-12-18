@@ -1,27 +1,27 @@
 {
-  "uretim_zamani": "2026-12-18T17:13:12.299070+00:00",
+  "uretim_zamani": "2026-12-18T19:23:10.989733+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki yargıları bıraktığında yalnız olmadığını fark edersin",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
+      "baslik": "Tao Te Jing 12. Bölüm: Dış dünyanın renkleri zihni nasıl kör eder?",
+      "url": "https://tr.wikipedia.org/wiki/Laozi",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Carl Jung'a göre rüyanda gördüğün karanlık ev zihninin keşfedilmemiş alanlarıdır",
-      "url": "https://tr.wikipedia.org/wiki/R%C3%BCya_tabiri",
+      "baslik": "Niyazî-i Mısrî'ye göre derman aradığın dert aslında ilacın kendisidir",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
       "kaynak": "gemini-fallback",
-      "skor": 999,
+      "skor": 997,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Mevlânâ'ya göre kuyuya düşen Yusuf ruhun kendi derinliğini keşfidir",
-      "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
+      "baslik": "Stoacı Hierocles'in Sembolü: Kendi Zihninin Merkezine Ulaşma Sanatı",
+      "url": "https://en.wikipedia.org/wiki/Hierocles_(Stoic)",
       "kaynak": "gemini-fallback",
-      "skor": 998,
+      "skor": 996,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

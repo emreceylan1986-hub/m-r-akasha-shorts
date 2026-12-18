@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-18T19:23:10.989733+00:00",
+  "uretim_zamani": "2026-12-18T20:12:42.371975+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 12. Bölüm: Dış dünyanın renkleri zihni nasıl kör eder?",
-      "url": "https://tr.wikipedia.org/wiki/Laozi",
+      "baslik": "Uyanır uyanmaz unutulan rüyalar hafızanın hangi karanlık odasında saklanır?",
+      "url": "https://tr.wikipedia.org/wiki/REM_Uykusu",
       "kaynak": "gemini-fallback",
-      "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Niyazî-i Mısrî'ye göre derman aradığın dert aslında ilacın kendisidir",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
-      "kaynak": "gemini-fallback",
-      "skor": 997,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Stoacı Hierocles'in Sembolü: Kendi Zihninin Merkezine Ulaşma Sanatı",
-      "url": "https://en.wikipedia.org/wiki/Hierocles_(Stoic)",
-      "kaynak": "gemini-fallback",
-      "skor": 996,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

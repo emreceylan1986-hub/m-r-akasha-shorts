@@ -1,27 +1,19 @@
 {
-  "uretim_zamani": "2026-12-18T21:17:00.578197+00:00",
+  "uretim_zamani": "2026-12-18T22:11:03.188590+00:00",
   "haberler": [
     {
-      "baslik": "Tao Te Jing 9. Bölüm: Dolu bir bardağı taşımaya devam edersen dökülür",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Sabah uyandığında hafızadan silinen o rüya aslında nereye gider?",
+      "url": "https://tr.wikipedia.org/wiki/Bilin%C3%A7d%C3%A7%C4%b1_ke%C5%9ffi",
       "kaynak": "gemini-fallback",
-      "skor": 999,
+      "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Niyâzî-i Mısrî'ye göre derman aradığın o dert aslında ilacın kendisidir",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C3%B1sr%C3%AE",
+      "baslik": "Gecenin karanlığında görülen rüya, gündüzün maskesinden nasıl intikam alır?",
+      "url": "https://tr.wikipedia.org/wiki/Bilin%C3%A7alt%C4%b1_sembolizmi",
       "kaynak": "gemini-fallback",
-      "skor": 997,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Boğaz çakrası tıkandığında söyleyemediğin her söz bedeninde ağrıya dönüşür",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
-      "kaynak": "gemini-fallback",
-      "skor": 995,
+      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

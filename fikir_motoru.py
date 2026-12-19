@@ -12,6 +12,13 @@ Erkan Kolcu "13 dakikada 1000 abone" videosundaki yöntemin koda dökülmüş ha
 
 Entegrasyon: haberci.py adayları üretir → fikir_motoru.en_iyi_fikirler() skorlar+filtreler.
 Standalone test: python3 fikir_motoru.py
+
+# 19 Ara: DURUM NOTU — bu modül haberci.py'ye BAĞLI DEĞİL (hiçbir dosya içe aktarmıyor).
+# Eski konu prompt'u "seri kayıt fikir_motoru.py'de tutulur, dünkü ders/bölüme +1 ekle"
+# diyordu; burada öyle bir kayıt hiç olmadı, model ders numarasını uyduruyordu
+# ("Mucizeler Kursu 56. Ders" 8 günde 5 videoda 5 farklı mesaj). O kural prompt'tan
+# kaldırıldı; konu seçimi ve başlık kalıbı rotasyonu konu_defteri.py + konu_havuzu.json'da.
+# Aşağıdaki iskeletlerden "X'e göre" kalıbı ve tutulamayacak vaat içerenler düzeltildi.
 """
 import math, os, json
 
@@ -27,8 +34,10 @@ YAN_NISLER = ["rüya/bilinçdışı", "gölge çalışması", "ilişkiler/bağla
 VIRAL_FORMAT_ISKELETLERI = [
     "Neden hep {günlük davranış} yapıyorsun (gerçek sebep)",
     "{Sayı} işaret — farkında olmadan {özellik} taşıyorsun",
-    "Jung'a göre zihnin {durum} anında bunu yapar",
-    "{Kavram} hakkındaki bu bilgelik seni değiştirecek",
+    # 19 Ara: "Jung'a göre zihnin {durum} anında bunu yapar" → soru kalıbı (başlıkların
+    # %77'si "X'e göre" idi); "... seni değiştirecek" → tutulamayacak vaat, çıkarıldı.
+    "{Durum} anında zihnin neden bunu yapar?",
+    "{Kavram} neden senin sandığın şey değil?",
     "{Küçük alışkanlık} aslında senin hakkında bunu söylüyor",
     "İşte {davranış} yapmayı bırakamamanın gerçek sebebi",
     "İlk {zaman} içinde bilinçdışın bunu yapar",

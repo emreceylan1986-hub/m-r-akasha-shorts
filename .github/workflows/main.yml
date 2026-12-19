@@ -137,19 +137,49 @@ jobs:
       - name: 1) Haberci — manuel spiritüel kuyruk + Gemini (TR spiritüel/Jung niche)
         run: python haberci.py
 
+      # 19 Ara: çıkış kodu yakalanıyor. seslendirici süre kapısı tutmazsa 5 ile çıkar
+      # (CIKIS_KODU_SURE): ses üretildi ama hedef süreye sığmadı, video ÜRETİLMEZ.
+      # Bu "pipeline bozuldu" değil "kalite kapısı çalıştı"dır; en alttaki hata
+      # bildirimi ikisini ayrı başlıkla açar. Telafi: yuklemeler.json'a kayıt düşmediği
+      # için slot açık kalır, sonraki tetik (saatlik cron + Mac/Hetzner) yeni konuyla dener.
       - name: 2) Seslendirici — Gemini senaryo + edge-tts MP3 (hook+CTA güçlendirilmiş)
-        run: python seslendirici.py
+        id: ses
+        run: |
+          set +e
+          python seslendirici.py
+          kod=$?
+          echo "kod=$kod" >> "$GITHUB_OUTPUT"
+          exit $kod
 
       - name: 3) Montajcı — Pexels + Wikimedia + Suno fallback → 1080×1920 MP4
         run: python montajci.py
 
+      # 19 Ara: yukleyici artık hook QC eşiğin altındaysa YÜKLEMEDEN 0 ile çıkabilir
+      # (günde en çok 2 kez; .hook_ret bayrağı + hook_ret.json sayacı). O koşuda yeni
+      # video YOKTUR; `yuklendi` çıktısı bunu sonraki adımlara söyler. Çıktı olmadan
+      # 4b eski videonun başlığıyla REDDEDİLEN videoyu Instagram'a gönderir, 14 de
+      # önceki videoyu yeniden ölçerdi.
       - name: 4) Yükleyici — YouTube Shorts upload + affiliate açıklama
+        id: yukle
         env:
           GIZLILIK: ${{ github.event.inputs.gizlilik || 'public' }}
-        run: python yukleyici.py --gizlilik "$GIZLILIK" --kategori people
+        run: |
+          python yukleyici.py --gizlilik "$GIZLILIK" --kategori people
+          if [ -f .yukleme_tamam ]; then
+            echo "yuklendi=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "yuklendi=0" >> "$GITHUB_OUTPUT"
+          fi
+          if [ -f .hook_ret ]; then
+            echo "hook_ret=1" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: 4b) Post-Upload — Thumbnail set + Pinterest pin + Instagram story
-        if: success()
+      # 19 Ara: KAPAK ADIMI KALDIRILDI (post_upload.py başındaki nota bak). Ölçüm:
+      # 18 Ara 22:22 koşusu "✓ Thumbnail A aktif" yazdı; kapak, videoyla ilgisi olmayan
+      # bir Pexels fotoğrafıydı (thumbnail.pexels_landscape_indir). Shorts akışında özel
+      # kapak zaten gösterilmiyor; kanal sayfasında ise alakasız foto görünüyordu.
+      - name: 4b) Post-Upload — Pinterest pin + Instagram (kapak yazımı KAPALI)
+        if: success() && steps.yukle.outputs.yuklendi == '1'
         continue-on-error: true
         env:
           IG_AKASHA_TOKEN: ${{ secrets.IG_AKASHA_TOKEN }}
@@ -176,15 +206,15 @@ jobs:
         continue-on-error: true
         run: python dashboard.py
 
-      - name: 8) A/B title karşılaştır (24h+ önceki testler)
-        if: success()
-        continue-on-error: true
-        run: python ab_title_test.py --karsilastir
-
-      - name: 8b) Thumbnail A/B karşılaştır + auto-swap (24h+)
-        if: success()
-        continue-on-error: true
-        run: python thumbnail_ab.py --karsilastir
+      # 19 Ara KALDIRILDI: "8) A/B title karşılaştır" — yukleyici artık B başlığı
+      # üretmiyor (ab_title_test.py Türkçe kanala İngilizce başlık yazdırıyordu, başlığı
+      # değiştiren kod yoktu, ab_title_test.json da commit edilmediği için her koşu
+      # "karşılaştırılacak test yok" diyordu). Video başına 1 Gemini çağrısı kazanıldı.
+      # 19 Ara KALDIRILDI: "8b) Thumbnail A/B karşılaştır + auto-swap" — 24 saat sonra
+      # canlı videonun kapağını yine Pexels fotoğrafından üretilen B kapağıyla
+      # DEĞİŞTİRİYORDU (thumbnail_ab.karsilastir → thumbnails().set). Kapak yazan her yol
+      # kapalı; thumbnail_ab.py içinde de KAPAK_YAZIMI_KAPALI bayrağı var (çift kilit).
+      # Bu adımları geri EKLEME.
 
       - name: 9) YPP Eligibility Tracker — para yolu durumu
         if: success()
@@ -206,28 +236,172 @@ jobs:
         continue-on-error: true
         run: python schedule_optimizer.py
 
-      - name: 13) Community Post — viral video'lar için poll kuyruğu
-        if: success()
-        continue-on-error: true
-        run: python community_post.py
+      # 19 Ara KALDIRILDI: "13) Community Post" — kuyruk dosyası commit edilmediği için
+      # her koşu aynı videolara yeniden anket yazdırıyordu (82 koşuda 224 Gemini çağrısı,
+      # 10 benzersiz video); anketi yayınlayan kod da yok. Ayrıntı: community_post.py başı.
 
+      # 19 Ara: bu adım 30 Kas'tan beri HER koşuda çöküyordu (qc_video `ffprobe` arıyordu,
+      # koşucuda yok) ve `|| echo "QC sorunu var, issue açıldı"` çöküşü "issue açıldı"
+      # diye gösteriyordu (açılmıyordu). qc_video artık imageio_ffmpeg ile ölçüyor.
+      # `sleep 60` kaldırıldı: ölçüm yerel dosyadan yapılıyor, YouTube indekslemesi
+      # beklenmiyor (her koşuda 1 dk boşa gidiyordu). Çıkış kodları ayrı yazılır.
       - name: 14) QC kontrol — son yayınlanan video düzgün mü
-        if: success()
+        if: success() && steps.yukle.outputs.yuklendi == '1'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # OCR (altyazı taşma kontrolü için)
+          # OCR (altyazı taşma kontrolü için; bulgusu artık yalnız UYARI)
           sudo apt-get install -y tesseract-ocr tesseract-ocr-eng >/dev/null 2>&1 || true
-          echo "⏳ 60sn bekle (YouTube indeksleme için)..."
-          sleep 60
-          python qc_video.py --son 1 --issue || echo "QC sorunu var, issue açıldı"
+          set +e
+          python qc_video.py --son 1 --issue
+          kod=$?
+          case "$kod" in
+            0) echo "QC temiz." ;;
+            1) echo "::warning::QC videoda sorun buldu — issue açıldı." ;;
+            3) echo "::warning::QC ÖLÇÜLEMEDİ (ölçüm aracı çalışmadı) — video denetlenmedi." ;;
+            *) echo "::warning::QC betiği çöktü (çıkış kodu $kod) — video denetlenmedi." ;;
+          esac
+          exit 0
+
+      # 19 Ara — EK DURUM DOSYALARI (iki adım: state_push'tan ÖNCE yedek, SONRA commit).
+      # state_push.sh yalnız 7 dosyayı commit ediyor ve başında `git reset --hard
+      # origin/main` yapıyor; listede olmayan her durum dosyası koşu bitince kayboluyordu:
+      #   kullanilan_klipler.json  (montaj: klip tekrar hafızası)
+      #   muzik_gecmisi.json       (montaj: müzik tekrar yasağı + açıklamadaki müzik atfı)
+      #   senaryo_durum.json       (senaryo: iskelet/kanca dönüşümü)
+      #   viral_patterns.json, retention_feedback.json (konu/senaryo: öğrenme dosyaları —
+      #       repoda izleniyorlardı ama koşuda yazılan hali reset ile siliniyordu)
+      #   hook_ret.json            (yayın: günlük hook-ret sayacı; commit edilmezse
+      #       "günde en çok 2 ret" tavanı çalışmaz, her koşu sayacı 0 görür)
+      # state_push.sh bu paketin dosya listesinde olmadığı için ona DOKUNULMADI; aynı iş
+      # burada, ayrı ve küçük bir commit ile yapılıyor. İkisi de continue-on-error:
+      # bu adımlar patlarsa koşu ve asıl state commit ETKİLENMEZ (eski davranış).
+      - name: Ek durum dosyalarını yedekle (state_push öncesi)
+        if: always()
+        continue-on-error: true
+        run: |
+          mkdir -p "$RUNNER_TEMP/ek_durum"
+          for f in kullanilan_klipler.json muzik_gecmisi.json senaryo_durum.json viral_patterns.json retention_feedback.json hook_ret.json; do
+            if [ -f "$f" ]; then cp -f "$f" "$RUNNER_TEMP/ek_durum/$f"; fi
+          done
+          ls -la "$RUNNER_TEMP/ek_durum" || true
 
       - name: State commit (JSON-aware merge + push retry)
         if: always()
         env:
           GITHUB_RUN_NUMBER: ${{ github.run_number }}
         run: bash state_push.sh
+
+      - name: Ek durum dosyalarını commit et (birleştir + push, en çok 4 deneme)
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          set +e
+          export EK_YEDEK="$RUNNER_TEMP/ek_durum"
+          if [ ! -d "$EK_YEDEK" ] || [ -z "$(ls -A "$EK_YEDEK" 2>/dev/null)" ]; then
+            echo "Ek durum yedeği yok — atlandı."; exit 0
+          fi
+          git config user.name  "M-R Otonom Bot"
+          git config user.email "actions@github.com"
+          DOSYALAR="kullanilan_klipler.json muzik_gecmisi.json senaryo_durum.json viral_patterns.json retention_feedback.json hook_ret.json"
+          git fetch origin main 2>&1 | tail -1
+          # state_push.sh push edemediyse yerelde gönderilmemiş commit kalır; o durumda
+          # reset YAPILMAZ (commit silinmesin), ek dosyalar üstüne eklenip tek kez denenir.
+          ONDE=$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)
+          for deneme in 1 2 3 4; do
+            if [ "$ONDE" = "0" ]; then git reset --hard origin/main 2>&1 | tail -1; fi
+            python3 - <<'EK_MERGE_PY'
+          import json, os, shutil
+          Y = os.environ["EK_YEDEK"]
+          def oku(yol):
+              try:
+                  with open(yol, encoding="utf-8") as f:
+                      return json.load(f)
+              except Exception:
+                  return None
+          def yaz(yol, veri):
+              with open(yol, "w", encoding="utf-8") as f:
+                  f.write(json.dumps(veri, ensure_ascii=False, indent=1) + "\n")
+          def birlestir(ad, liste_anahtari, kimlik, azami):
+              """uzak (repodaki) + koşucu listelerini kimliğe göre birleştir (aynı kimlikte
+              koşucu kazanır), zamana göre sırala, son `azami` kaydı tut."""
+              kosucu = oku(os.path.join(Y, ad))
+              if kosucu is None:
+                  return
+              uzak = oku(ad)
+              def liste(v):
+                  if isinstance(v, dict): v = v.get(liste_anahtari, [])
+                  return [k for k in (v or []) if isinstance(k, dict)]
+              sozluk = {}
+              for k in liste(uzak) + liste(kosucu):
+                  anahtar = kimlik(k)
+                  if anahtar:
+                      sozluk[anahtar] = k
+              kayitlar = sorted(sozluk.values(), key=lambda k: str(k.get("t", "")))[-azami:]
+              govde = dict(kosucu) if isinstance(kosucu, dict) else {}
+              govde[liste_anahtari] = kayitlar
+              yaz(ad, govde)
+              print(f"  {ad}: uzak {len(liste(uzak))} + koşucu {len(liste(kosucu))} → {len(kayitlar)}")
+          for ad, anahtar, kimlik, azami in [
+              ("kullanilan_klipler.json", "klipler", lambda k: str(k.get("id") or ""), 200),
+              ("muzik_gecmisi.json", "parcalar", lambda k: str(k.get("id") or ""), 40),
+              ("hook_ret.json", "retler", lambda k: f"{k.get('t','')}|{k.get('kaynak_dosya','')}".strip("|"), 60),
+          ]:
+              try:
+                  birlestir(ad, anahtar, kimlik, azami)
+              except Exception as h:
+                  print(f"  {ad}: birleştirilemedi ({h}) — atlandı")
+          for ad in ("senaryo_durum.json", "viral_patterns.json", "retention_feedback.json"):
+              kaynak = os.path.join(Y, ad)
+              if os.path.exists(kaynak) and oku(kaynak) is not None:   # bozuk JSON commit edilmez
+                  shutil.copy(kaynak, ad); print(f"  {ad}: koşucu sürümü")
+          EK_MERGE_PY
+            EKLE=""
+            for f in $DOSYALAR; do if [ -f "$f" ]; then EKLE="$EKLE $f"; fi; done
+            if [ -n "$EKLE" ]; then git add -- $EKLE 2>/dev/null; fi
+            if git diff --cached --quiet; then echo "Ek durum değişmedi, commit yok."; exit 0; fi
+            git commit -q -m "state-ek: $(date -u +'%Y-%m-%dT%H:%MZ') run #${GITHUB_RUN_NUMBER:-?}" || true
+            if git push 2>&1; then echo "✓ Ek durum push OK (deneme $deneme)"; exit 0; fi
+            echo "Ek durum push reddedildi (deneme $deneme/4)"
+            if [ "$ONDE" != "0" ]; then break; fi
+            git fetch origin main 2>&1 | tail -1
+            sleep 2
+          done
+          echo "::warning::Ek durum dosyaları push edilemedi — bu koşunun klip/müzik/hook-ret kaydı kayboldu, sonraki koşu yeniden yazar."
+          exit 0
+
+      # 19 Ara: hook QC reddinde reddedilen video 1 gün saklanır (neyin reddedildiği
+      # görülebilsin diye; hata durumundaki mevcut artifact ile aynı süre).
+      - name: Reddedilen videoyu sakla (hook QC reddi)
+        if: always() && steps.yukle.outputs.hook_ret == '1'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: hook-ret-${{ github.run_number }}
+          path: shorts_ciktilari/*.mp4
+          retention-days: 1
+          if-no-files-found: ignore
+
+      - name: Hook QC reddi bildirimi (video yüklenmedi → issue + mail)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f .hook_ret ]; then
+            {
+              cat .hook_ret
+              printf '\n\nRun: https://github.com/%s/actions/runs/%s\n' "${{ github.repository }}" "${{ github.run_id }}"
+              printf 'Reddedilen video bu koşunun "hook-ret-%s" eklentisinde (1 gün).\n' "${{ github.run_number }}"
+              printf 'Yapılacak bir şey yok: slot açık kaldı, sonraki tetik yeni konuyla dener. Günde en çok 2 ret; üçüncüde video PRIVATE yüklenir.\n'
+            } > .hook_ret_govde
+            gh issue create \
+              --title "🪝 Hook QC reddi — video YÜKLENMEDİ — run #${{ github.run_number }}" \
+              --body-file .hook_ret_govde || true
+            rm -f .hook_ret .hook_ret_govde
+          fi
 
       - name: Upload artifacts (debug için)
         if: failure()
@@ -256,6 +430,10 @@ jobs:
             GIZ=$(python3 -c "import json; print(json.load(open('.basarili_yayin'))['gizlilik'])")
             TAG=$(python3 -c "import json; print(json.load(open('.basarili_yayin'))['tag_sayisi'])")
             ACK=$(python3 -c "import json; print(json.load(open('.basarili_yayin'))['aciklama_uzunluk'])")
+            # 19 Ara: "Denetim" satırı sabit "UYGUN ✓" yazıyordu; artık yukleyici'nin
+            # yazdığı gerçek durum (denetlenmediyse DENETLENMEDİ) basılır.
+            DEN=$(python3 -c "import json; print(json.load(open('.basarili_yayin')).get('denetim_satiri') or 'bilinmiyor (kayıt yok)')")
+            HOOK=$(python3 -c "import json; v=json.load(open('.basarili_yayin')).get('hook_skor'); print('ölçülemedi' if v is None else str(v)+'/10')")
             gh issue create \
               --title "✅ Yeni video yayında — $TITLE" \
               --body "**Run #${{ github.run_number }}** otomatik yayın tamamlandı.
@@ -266,7 +444,8 @@ jobs:
           - **Studio:** $STUDIO
           - **Gizlilik:** $GIZ
           - **SEO:** $TAG tag, açıklama $ACK karakter
-          - **Denetim:** UYGUN ✓ (telif/clickbait/olgusal/politika/marka)
+          - **Denetim:** $DEN
+          - **Hook QC (ilk kare):** $HOOK
 
           İzlemek istemiyorsan bu issue'yu kapat. Sorun varsa Studio'dan müdahale et."
             rm -f .basarili_yayin
@@ -295,7 +474,7 @@ jobs:
             NOT=$(cat .denetim_uyari)
             gh issue create \
               --title "⚠️ Denetim uyarısı — run #${{ github.run_number }}" \
-              --body "Yayın uygunluk denetimi içeriği şüpheli buldu, video PRIVATE olarak yüklendi.
+              --body "Video PRIVATE olarak yüklendi (uygunluk denetimi şüpheli buldu YA DA hook QC eşiğin altında kaldı ve günlük ret hakkı dolmuştu — sebep aşağıda).
 
           **Karar/Sebep:** $NOT
 
@@ -310,7 +489,20 @@ jobs:
         if: failure()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SES_KOD: ${{ steps.ses.outputs.kod }}
         run: |
+          # 19 Ara: seslendirici 5 ile çıktıysa bu bir arıza değil, SES SÜRESİ KAPISI:
+          # anlatım hedef süreye sığmadı, video üretilmedi. Ayrı başlıkla bildirilir.
+          if [ "$SES_KOD" = "5" ]; then
+            gh issue create \
+              --title "⏱️ Ses süresi kapısı — video üretilmedi — run #${{ github.run_number }} ($(date -u +'%Y-%m-%d %H:%MZ'))" \
+              --body "Seslendirme hedef süreye sığmadığı için bu koşuda video ÜRETİLMEDİ (seslendirici çıkış kodu 5). Arıza değil, kalite kapısı.
+
+          https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+          Telafi: yuklemeler.json'a kayıt düşmedi, slot açık. Sonraki tetik (saatlik cron + Mac/Hetzner) yeni konuyla dener. Aynı gün birkaç kez tekrarlarsa senaryo uzunluk ayarına bakılmalı."
+            exit 0
+          fi
           gh issue create \
             --title "🚨 Pipeline FAIL — run #${{ github.run_number }} ($(date -u +'%Y-%m-%d %H:%MZ'))" \
             --body "Workflow başarısız oldu. Detaylar için run sayfasını aç:

@@ -119,6 +119,18 @@ def _tum_anahtarlar() -> list[str]:
 _ANAHTARLAR: list[str] = []
 _AKTIF_IDX = 0
 
+# 19 Ara: KOTA GÖRÜNÜRLÜĞÜ + ÖNCELİK.
+# Ölçüm (1-18 Ara, 72 koşu): senaryoların 31'ini (%43) ana model değil yedek
+# model yazdı; yedek modelde prompt örneğini birebir kopyalama %45 (ana modelde
+# %17). Hangi modelin yazdığı yalnız "[bridge] tüm anahtar kotası doldu" satırından
+# çıkarılabiliyordu. SON_MODEL her başarılı çağrıdan sonra cevabı ÜRETEN modeli
+# tutar; çağıran (seslendirici) bunu loga ve senaryo yan dosyasına yazar.
+SON_MODEL = ""
+# Ana modelin günlük kotası TÜM anahtarlarda dolduysa aynı süreçteki sonraki
+# çağrılar anahtarları yeniden tek tek denemez (her biri boşa 429), doğrudan
+# yedek modele gider. Günlük kota süreç ömründe (dakikalar) geri gelmez.
+_ANA_KOTA_BITTI = False
+
 
 def _api_anahtarini_oku() -> str:
     """Şu an aktif anahtar (rotasyonlu)."""
@@ -157,15 +169,24 @@ def _generate_retry(model: str, contents, config, _denemeler: int = 9):
     """
     import time
     from google.genai import errors as _genai_errors
-    global _AKTIF_IDX
+    global _AKTIF_IDX, SON_MODEL, _ANA_KOTA_BITTI
+
+    if _ANA_KOTA_BITTI and model == MODEL:
+        # 19 Ara: bu süreçte ana kota zaten tükendi (bkz. üst not). Eski akış yedeğe
+        # düşerken anahtar sırasını başa alıyordu; aynısı burada da yapılır ki
+        # yedek modelde TÜM anahtarlar yine sırayla denensin.
+        model = YEDEK_MODEL
+        _AKTIF_IDX = 0
 
     son_hata = None
     for deneme in range(_denemeler):
         try:
             client = _client()
-            return client.models.generate_content(
+            yanit = client.models.generate_content(
                 model=model, contents=contents, config=config
             )
+            SON_MODEL = model
+            return yanit
         except _genai_errors.ServerError as hata:  # 5xx (503 aşırı yük)
             son_hata = hata
             # 14 Tem: ısrarcı 503 → YEDEK modele geç (ayrı kapasite, pipeline çökmesin)
@@ -201,6 +222,8 @@ def _generate_retry(model: str, contents, config, _denemeler: int = 9):
                     # Kota MODEL-başına: farklı model = taze 20/gün (crash yerine video).
                     if model != YEDEK_MODEL:
                         print(f"[bridge] tüm anahtar kotası doldu → {YEDEK_MODEL} (ayrı kota bucket)", flush=True)
+                        if model == MODEL:
+                            _ANA_KOTA_BITTI = True
                         model = YEDEK_MODEL
                         _AKTIF_IDX = 0
                         continue
@@ -241,9 +264,19 @@ def gemini_metin_uret(
     sicaklik: float = 0.7,
     max_token: int = 4096,
     dusunme_kapali: bool = True,
+    oncelik: str = "normal",
 ) -> str:
     """
     Düz metin üretimi — JSON şart değil. Çıktıyı string olarak döner.
+
+    19 Ara — oncelik:
+      "yuksek" / "normal" → ana model (MODEL); kota dolarsa yedeğe düşer (eski davranış).
+      "dusuk"             → DOĞRUDAN yedek model (ayrı kota kovası).
+    Ana modelin ücretsiz kotası anahtar başına günde 20 istek ve günün 3-4.
+    videosunda bitiyor; kotayı senaryoyla aynı kovadan yiyen yardımcı çağrılar
+    (A/B başlık, sabit yorum, topluluk anketi, yorum yanıtı) oncelik="dusuk"
+    verirse senaryo ve konu çağrıları ana modelde kalır. Varsayılan "normal":
+    parametre vermeyen eski çağıranların davranışı DEĞİŞMEZ.
 
     NOT: Gemini 2.5 Flash'ta 'thinking' tokenları max_output_tokens'ı
     yiyebiliyor. dusunme_kapali=True (varsayılan) bu sebeple thinking_budget=0
@@ -261,7 +294,7 @@ def gemini_metin_uret(
             pass  # eski sürümlerde yoksa sessizce geç
 
     yanit = _generate_retry(
-        model=MODEL,
+        model=YEDEK_MODEL if str(oncelik).lower() == "dusuk" else MODEL,
         contents=[types.Content(role="user", parts=[types.Part.from_text(text=prompt)])],
         config=types.GenerateContentConfig(**config_kwargs),
     )
@@ -278,8 +311,11 @@ Sana sunulan metni şu kriterlere göre değerlendir:
 1. Akıcılık ve doğal konuşma dili
 2. Hook gücü (ilk cümle dikkat çekiyor mu?)
 3. Olgusal doğruluk (verilen bağlamla tutarlı mı?)
-4. Hedef formata uygunluk (Shorts: ~25-30 sn, KESİN 55-70 kelime —
-   metni ASLA 70 kelimenin üstüne uzatma; gerekiyorsa KISALT)
+4. Hedef formata uygunluk (Shorts: ~30-35 sn, KESİN 44-55 kelime —
+   metni ASLA 55 kelimenin üstüne uzatma; gerekiyorsa KISALT)
+   (19 Ara: eski "55-70 kelime / 25-30 sn" ölçümle çelişiyordu — anlatıcı
+   0,68 sn/kelime okuyor, 70 kelime ≈ 48 sn eder.)
+6. Yıl, ders/bölüm numarası ya da eser adı EKLEME; bağlamda yoksa çıkar.
 5. Reklam/spam/abartı dili yokluğu
 
 KRİTİK DİL KURALI: Bu kanal ("Aydınlanmanın Doruk Noktası") TÜRKÇE yayın
@@ -391,7 +427,35 @@ def icerik_uygunluk_denetimi(
     sonuc.setdefault("risk_alanlari", [])
     if sonuc["karar"] not in {"UYGUN", "SUPHELI", "REDDED"}:
         sonuc["karar"] = "SUPHELI"
+    sonuc["atif_uyarilari"] = atif_uyarilari(senaryo, baslik)
+    if sonuc["atif_uyarilari"] and "atif-dogrulanamadi" not in sonuc["risk_alanlari"]:
+        sonuc["risk_alanlari"] = list(sonuc["risk_alanlari"]) + ["atif-dogrulanamadi"]
     return sonuc
+
+
+def atif_uyarilari(senaryo: str, baslik: str = "") -> list:
+    """
+    19 Ara — DÜRÜST KAYIT (Gemini'siz, kota yakmaz).
+    Son denetim promptu "kaynağın kendi doğruluğunu SORGULAMA" diye kurulu ve son
+    150 videonun 147'sini UYGUN geçirdi; aralarında "Jung, 1916’da yazdığı
+    Bilinçdışının Yeryüzüne Çıkışı metninde" (bu adla eser yok) ve "Ders 137’nin
+    hatırlattığı gibi" de var. Bu işlev senaryo + başlıktaki yıl, ders/bölüm
+    numarası ve eser adı atıflarını listeler (hook_predictor.atif_bul). Açıklama
+    BİLEREK taranmaz: içinde telif yılı / bağlantı gibi atıf olmayan sayılar olur.
+    Kararı DEĞİŞTİRMEZ (video gizlenmez) — yalnız kayda geçer ki "UYGUN"un
+    yanında neyin doğrulanmadığı görünsün. Hata olursa boş liste (fail-soft).
+    """
+    try:
+        import hook_predictor as _hp
+        metin = "\n".join(x for x in (senaryo, baslik) if x)
+        gorulen, out = set(), []
+        for a in _hp.atif_kapisi(metin, ""):
+            if a["ifade"] not in gorulen:
+                gorulen.add(a["ifade"])
+                out.append(f"{a['tur']}: {a['ifade']}")
+        return out[:8]
+    except Exception:
+        return []
 
 
 def metin_onay_iste(metin: str, baglam: str = "") -> dict:
@@ -404,7 +468,13 @@ def metin_onay_iste(metin: str, baglam: str = "") -> dict:
 
     import os as _os
     if _os.environ.get("GEMINI_TASARRUF") == "1":
-        return {"karar": "ONAY", "ozet": "tasarruf modu — denetim atlandı", "iyilestirmeler": [], "revize_metin": metin}
+        # 19 Ara: DÜRÜST KAYIT. Denetim YAPILMADIĞI halde "ONAY" dönüyordu; loglarda
+        # 160/160 koşuda "Metin denetimi → ONAY: tasarruf modu — denetim atlandı"
+        # yazdı. Onay, denetimin sonucudur; atlanan denetim onay değildir.
+        # Çağıranlar (seslendirici, yukleyici) yalnız "REVIZE" kararına bakıyor,
+        # dolayısıyla davranış aynı — değişen tek şey kaydın doğruluğu.
+        return {"karar": "DENETLENMEDI", "ozet": "tasarruf modu — denetim atlandı",
+                "iyilestirmeler": [], "revize_metin": metin, "denetlendi": False}
 
     kullanici_promptu = (
         f"Bağlam:\n{baglam}\n\nDenetlenecek metin:\n---\n{metin}\n---"

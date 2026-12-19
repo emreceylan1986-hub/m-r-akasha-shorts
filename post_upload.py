@@ -3,11 +3,20 @@ post_upload.py — Yayın sonrası enrichment pipeline.
 
 yukleyici.py'nin başarıyla bıraktığı .basarili_yayin JSON'unu okur ve
 sırasıyla:
-    1) Thumbnail üret + YouTube'a set (youtube.upload scope)
-    2) Pinterest'e pin oluştur (varsa PINTEREST_TOKEN)
-    3) Multilang caption yükle (TR/ES/PT)
+    1) Pinterest'e pin oluştur (varsa PINTEREST_TOKEN)
+    2) Instagram story (varsa IG_AKASHA_TOKEN)
+    (KAPAK ve çok dilli altyazı adımları 19 Ara'da kapatıldı — aşağıdaki notlar.)
 
 Hepsi continue-on-error mantığıyla — biri fail ederse diğerleri akar.
+
+19 Ara — KAPAK (thumbnail) ADIMI KALDIRILDI, GERİ EKLEME:
+    Eski 1. adım her public videoya thumbnail_ab.uret_iki ile kapak yazıyordu: arama =
+    başlığın ilk 2 kelimesi, görsel = Pexels'in İLK sonucu, denetim = yok. 18 Ara logu
+    14/14 koşuda "✓ Thumbnail A aktif"; canlı kapaklar konuyla ilgisiz stok fotoğraftı
+    (BEAs34ngWk4 yemek salonu, XDRZihfsgSA sokakta gençler), kardeş kanalda bir videonun
+    kapağı yetişkin ürünü fotoğrafıydı. Shorts akışında kapak videonun kendi karesidir.
+    Bu dosya artık kapak modüllerini import ETMEZ; thumbnail_ab.py ve thumbnail.py'deki
+    Pexels/YouTube kapak yolları da ayrıca kapalıdır (çift kilit).
 
 Kullanım:
     python post_upload.py  # .basarili_yayin'i okur, hepsini çağırır
@@ -17,6 +26,7 @@ from pathlib import Path
 
 PANEL_KOK = Path(__file__).parent
 BASARILI = PANEL_KOK / ".basarili_yayin"
+MULTILANG_KAPALI = True   # 19 Ara — gerekçe multilang_caption() içinde
 
 
 def _veri_oku() -> dict:
@@ -24,26 +34,6 @@ def _veri_oku() -> dict:
         print("[post_upload] .basarili_yayin yok — yayın olmamış veya zaten işlenmiş")
         sys.exit(0)
     return json.loads(BASARILI.read_text())
-
-
-def thumbnail_uret_ve_yukle(veri: dict) -> bool:
-    """FAZ 8: A/B Test — A ve B üret, A'yı YT'ye set et, B'yi state'e kaydet."""
-    try:
-        import thumbnail_ab
-    except ImportError as h:
-        print(f"  thumbnail_ab modül yok: {h}"); return False
-
-    video_id = veri["video_id"]
-    baslik = veri["title"]
-    # Vurgu — başlığın en uzun anlamlı kelimesi
-    vurgu = next((w for w in baslik.split() if len(w) > 5), "")
-
-    sonuc = thumbnail_ab.uret_iki(video_id, baslik, vurgu)
-    if sonuc:
-        print(f"  ✓ Thumbnail A aktif, B kayıtlı — 24h sonra karşılaştırma")
-        return True
-    else:
-        print(f"  ✗ Thumbnail A/B fail"); return False
 
 
 def pinterest_pin_olustur(veri: dict, thumb_yolu: Path | None) -> bool:
@@ -62,6 +52,15 @@ def pinterest_pin_olustur(veri: dict, thumb_yolu: Path | None) -> bool:
 
 def multilang_caption(veri: dict) -> bool:
     """Senaryodan TR/ES/PT altyazı yükle. Senaryo dosyası ses_ciktilari/'da."""
+    # 19 Ara: KAPALI. Ölçüm: 14/14 koşuda "[multilang] 0/1 dil yüklendi" (çeviri
+    # servisi "too many requests"). Çalışsaydı da yanlış çalışacaktı:
+    # multilang_caption.metin_cevir kaynağı source="en" sayıyor, senaryo ise TÜRKÇE —
+    # çıkan İspanyolca altyazı anlamsız olur ve canlı videoya yazılırdı (400 YouTube
+    # birimi/video). Alt süreç artık başlatılmıyor. Yeniden açmak için önce
+    # multilang_caption.py'de kaynak dil "tr" yapılıp çıktı okunarak doğrulanmalı.
+    if MULTILANG_KAPALI:
+        print("  çok dilli altyazı KAPALI (19 Ara: 14/14 koşuda başarısız + kaynak dil hatalı)")
+        return False
     # Senaryo dosyasını bul (seslendirici çıktısı)
     ses_klasor = PANEL_KOK / "ses_ciktilari"
     if not ses_klasor.exists():
@@ -110,33 +109,38 @@ def main() -> int:
 
     sonuclar = {}
 
-    # 1) Thumbnail
-    print("\n[1/4] Thumbnail üretim + upload...")
-    thumb_yolu = PANEL_KOK / f"_thumb_{veri['video_id']}.png"
-    sonuclar["thumbnail"] = thumbnail_uret_ve_yukle(veri)
+    # 19 Ara: eski "[1/4] Thumbnail üretim + upload" adımı KALDIRILDI (dosya başı not).
+    # Shorts kapağı videonun kendi karesidir; bu betik YouTube'a kapak YAZMAZ.
+    print("\n[kapak] atlandı — Shorts kapağı videonun kendi karesi (19 Ara: Pexels kapağı kaldırıldı)")
 
-    # 2) Pinterest pin
-    print("\n[2/4] Pinterest pin...")
-    sonuclar["pinterest"] = pinterest_pin_olustur(veri, thumb_yolu if thumb_yolu.exists() else None)
+    # 1) Pinterest pin — görsel verilmiyor; pinterest_pin'in Pexels yedeği de
+    #    thumbnail.pexels_landscape_indir kapalı olduğu için "kaynak yok" der.
+    print("\n[1/3] Pinterest pin...")
+    try:
+        sonuclar["pinterest"] = pinterest_pin_olustur(veri, None)
+    except Exception as h:      # tek adımın hatası diğerlerini düşürmesin
+        print(f"  pinterest fail: {str(h)[:120]}"); sonuclar["pinterest"] = False
 
-    # 3) Instagram STORY + REEL (@akashainme) — gated, token gelince aktif
-    print("\n[3/4] Instagram story + reel (@akashainme)...")
-    sonuclar["instagram"] = ig_story_paylas(veri)
+    # 2) Instagram STORY + REEL (@akashainme) — gated, token gelince aktif
+    print("\n[2/3] Instagram story + reel (@akashainme)...")
+    try:
+        sonuclar["instagram"] = ig_story_paylas(veri)
+    except Exception as h:
+        print(f"  instagram fail: {str(h)[:120]}"); sonuclar["instagram"] = False
 
-    # 4) Multilang caption — Türkçe kanal, sadece tr (es/pt kapalı)
-    print("\n[4/4] Multilang caption upload...")
+    # 3) Multilang caption — 19 Ara: kapalı (gerekçe işlevin içinde)
+    print("\n[3/3] Multilang caption upload...")
     sonuclar["multilang"] = multilang_caption(veri)
-
-    # Temizle
-    thumb_yolu.unlink(missing_ok=True)
 
     print(f"\n[post_upload] Özet:")
     for k, v in sonuclar.items():
         icon = "✓" if v else "✗"
         print(f"  {icon} {k}")
 
-    # Hiç biri başarılı olmadıysa fail (workflow continue-on-error'lı zaten)
-    return 0 if any(sonuclar.values()) else 1
+    # 19 Ara: çıkış kodu artık hep 0. Eskiden "hiçbiri başarılı değilse 1" dönüyordu ve
+    # tek "başarı" denetimsiz kapaktı; kapak kalkınca Pinterest/IG belirteci olmayan her
+    # koşu kırmızı adım üretirdi. Yan adımların sonucu yukarıdaki özet satırlarındadır.
+    return 0
 
 
 if __name__ == "__main__":

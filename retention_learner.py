@@ -12,6 +12,20 @@ seslendirici.py prompt'una feedback yaz.
 
 Kullanım:
     python retention_learner.py
+
+# 19 Ara: ÖLÜ/KİRLİ DÖNGÜ ONARIMI
+#   Ölçüm: retention_feedback.json 26 Haz'dan beri aynı ve içinde VERİ YOK
+#   ("Top drop seconds: no data yet"), ama veri yokken bile "sayı, karşılaştırma,
+#   sürpriz ekle" tavsiyesi yazılıyordu. Bu dosyayı repoda OKUYAN kod da yok
+#   (seslendirici.py'de retention_feedback araması 0 sonuç) → döngü hiç kapanmamış.
+#   1) Veri yoksa tavsiye metni BOŞ yazılır ("veri_var": false).
+#   2) Tavsiye Türkçe ve uydurmaya itmeyen biçimde: "sayı/istatistik ekle" yerine
+#      "yeni bir soru aç / somut bir imge ver"; uydurma sayı açıkça yasak.
+#   3) taze_geri_bildirim(): okuyacak paket için tek giriş — yalnız ≤14 günlük ve
+#      verili dosyadan metin döndürür, aksi halde "".
+#   4) SHORT_DURATION_SN 30 → 35 (yayındaki videoların ölçülen medyan süresi 34,7 sn;
+#      30 ile düşüş saniyesi ~%14 erken hesaplanıyordu).
+#   NOT: çıktı state_push.sh tarafından commit edilmiyor (istek yayın paketinde).
 """
 import json, sys
 from datetime import datetime, timezone
@@ -23,7 +37,40 @@ TOKEN_BASIT = PANEL_KOK / "token.json"
 CIKTI = PANEL_KOK / "retention_feedback.json"
 
 # Shorts süresi tahmini (saniye) — 30s baz, ratio*30 ≈ saniye
-SHORT_DURATION_SN = 30
+# 19 Ara: 35 (ölçülen medyan 34,7 sn; hedef süre 30-35 sn)
+SHORT_DURATION_SN = 35
+GERI_BILDIRIM_AZAMI_YAS_GUN = 14
+
+
+def geri_bildirim_metni(en_sik: list) -> str:
+    """En sık düşüş saniyelerinden senaryo yazarına not. Veri yoksa '' (tavsiye uydurulmaz).
+    en_sik: [(saniye_kovası, adet), ...]"""
+    if not en_sik:
+        return ""
+    sirali = sorted(en_sik, key=lambda x: -x[1])[:5]
+    saniyeler = ", ".join(f"{int(s)}-{int(s) + 2}. sn ({n} video)" for s, n in sirali)
+    return (
+        "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: "
+        f"{saniyeler}.\n"
+        "→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; "
+        "cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+    )
+
+
+def taze_geri_bildirim(azami_gun: int = GERI_BILDIRIM_AZAMI_YAS_GUN, yol: Path | None = None) -> str:
+    """retention_feedback.json TAZE ve VERİLİ ise tavsiye metni, değilse ''.
+    Okuyan paket (senaryo) bunu çağırmalı; bayat dosyayı doğrudan okumamalı."""
+    try:
+        d = json.loads((yol or CIKTI).read_text(encoding="utf-8"))
+        uretim = datetime.fromisoformat(str(d.get("uretim", "")).replace("Z", "+00:00"))
+        if uretim.tzinfo is None:
+            uretim = uretim.replace(tzinfo=timezone.utc)
+        yas = (datetime.now(timezone.utc) - uretim).total_seconds() / 86400
+        if yas > azami_gun or yas < -1 or not d.get("video_analizi"):
+            return ""
+        return str(d.get("seslendirici_feedback") or "")
+    except Exception:
+        return ""
 
 
 def istemciler():
@@ -91,7 +138,7 @@ def main() -> int:
     if yt is None or yta is None:
         print("[retention] Analytics token yok — atlanır"); return 0
 
-    yj = json.loads((PANEL_KOK / "yuklemeler.json").read_text())
+    yj = json.loads((PANEL_KOK / "yuklemeler.json").read_text(encoding="utf-8"))
     # Sadece public + en yeni 20 → quota'yı koru
     yj.sort(key=lambda v: v.get("zaman", ""), reverse=True)
     aday_ids = [v["video_id"] for v in yj if v.get("gizlilik", "public") == "public"][:20]
@@ -131,14 +178,13 @@ def main() -> int:
         print(f"\n  En sık drop noktası (sn): {bucket.most_common(3)}")
 
     # Seslendirici prompt'una geri feedback metni
-    feedback_metin = (
-        "REGISTERED RETENTION DROP-OFF FEEDBACK (own channel data):\n"
-        f"Top drop seconds: {sorted(bucket.most_common(5), key=lambda x: -x[1]) if tum_drop_saniyeler else 'no data yet'}\n"
-        "→ Place a strong curiosity boost (number, comparison, surprise) AT and JUST BEFORE these seconds.\n"
-    )
-    rapor["seslendirici_feedback"] = feedback_metin
+    # 19 Ara: veri yoksa BOŞ (eski sürüm "no data yet" derken bile "number, comparison,
+    # surprise" ekletiyordu — uydurma sayıya iten, veriye dayanmayan tavsiye).
+    en_sik = rapor["ortalama_drop_noktalari"].get("en_sik_kayb_saniyeleri", []) if tum_drop_saniyeler else []
+    rapor["veri_var"] = bool(en_sik)
+    rapor["seslendirici_feedback"] = geri_bildirim_metni(en_sik)
 
-    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2))
+    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n[retention] Yazıldı: {CIKTI}")
     return 0
 

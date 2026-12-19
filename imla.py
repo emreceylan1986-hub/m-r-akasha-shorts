@@ -178,6 +178,21 @@ def duzelt(metin: str, cumle_basi: bool = True) -> str:
     return _duzelt_ic(metin, cumle_basi)
 
 
+# 19 Ara: TÜRKÇE BÜYÜK/KÜÇÜK HARF. Python'un str.upper()'ı "i"yi "I" yapar
+# ("zihnin".upper() == "ZIHNIN"); altyazıdaki sarı vurgu kelimesi bu yüzden
+# yayında "GIBIDIR", "ZIHNININ", "DINGINLEŞIR", "HISSEDIYORSUN" çıkıyordu
+# (ölçüm: izlenen 6 videonun 6'sında; seslendirici.py eski satır 458 w.upper()).
+# Tek doğru yer burası olsun: altyazı, hook yazısı ve kapak aynı işlevi çağırsın.
+def tr_buyuk(metin: str) -> str:
+    """Türkçe-doğru BÜYÜK harf: i→İ, ı→I (sonra kalanlar için upper)."""
+    return metin.replace("i", "İ").replace("ı", "I").upper()
+
+
+def tr_kucuk(metin: str) -> str:
+    """Türkçe-doğru küçük harf: İ→i, I→ı (sonra kalanlar için lower)."""
+    return metin.replace("İ", "i").replace("I", "ı").lower()
+
+
 def tamami_buyuk_mu(metin: str) -> bool:
     harf = [c for c in metin if c.isalpha()]
     return bool(harf) and all(c.isupper() for c in harf)

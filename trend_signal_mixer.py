@@ -8,6 +8,14 @@ competitor_signals.json'ı tek bir "sıcak" konu listesinde birleştirir.
 
 Kullanım:
     python trend_signal_mixer.py
+
+# 19 Ara: DURUM — bu betik iş akışında ÇALIŞMIYOR (11 Tem'de main.yml'den çıkarıldı) ve
+# çıktısı trend_signals.json'ı repoda OKUYAN kod yok (haberci.py dahil). Ölü döngü.
+#   - pytrends çağrısı kaldırıldı: Google bu ucu kapattı, 1-18 Ara loglarında haberci'deki
+#     aynı çağrı 72/72 koşuda 404 verdi; ABD arama trendi Türkçe tasavvuf/felsefe nişiyle
+#     zaten ilgisizdi.
+#   - YouTube otomatik tamamlama kısmı duruyor ama tohum sözcükler İngilizce; yeniden
+#     bağlanacaksa önce Türkçe tohum + tazelik (≤14 gün) kapısı gerekir.
 """
 import json, time, urllib.parse
 from datetime import datetime
@@ -26,6 +34,12 @@ SEED_TERIMLERI = [
 
 
 def google_trends_yukselen() -> list[str]:
+    # 19 Ara: KAPALI (ölü çağrı — yukarıdaki not). İmza korunur, ağ çağrısı yapılmaz.
+    return []
+
+
+def _google_trends_yukselen_eski() -> list[str]:
+    """11 Tem öncesi sürüm — kurumsal hafıza için duruyor, ÇAĞRILMIYOR."""
     try:
         from pytrends.request import TrendReq
         py = TrendReq(hl="en-US", tz=360)
@@ -70,7 +84,14 @@ def competitor_ipuclari() -> list[str]:
     f = PANEL_KOK / "competitor_signals.json"
     if not f.exists(): return []
     try:
-        d = json.loads(f.read_text())
+        d = json.loads(f.read_text(encoding="utf-8"))
+        # 19 Ara: 14 günden eski rakip sinyali "sıcak konu" diye taşınmaz
+        try:
+            uretim = datetime.fromisoformat(str(d.get("uretim", "")).replace("Z", "+00:00"))
+            if (datetime.now(uretim.tzinfo) - uretim).days > 14:
+                return []
+        except (ValueError, TypeError):
+            return []
         return d.get("ipucu_konular", [])
     except Exception:
         return []
@@ -109,7 +130,7 @@ def main():
                 birlesik.append(item)
     rapor["birlesik_seed"] = birlesik[:25]
 
-    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2))
+    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n[trend] Yazıldı: {CIKTI} ({len(birlesik)} seed)")
 
 

@@ -7,16 +7,24 @@ yayınlarını çeker, izlenme + başlık paterni analizi yapar.
 Çıktı: competitor_signals.json — haberci.py'nin Gemini fallback'ine ek seed.
 
 Kullanım:
-    python competitor_scan.py
+    RAKIP_TARAMA=1 python competitor_scan.py
+
+# 19 Ara: VARSAYILAN KAPALI + NİŞ/SHORTS SÜZGECİ
+#   Ölçüm/tespit: (a) betik 11 Tem'den beri iş akışında yok, çıktısını artık haberci de
+#   okumuyor; (b) kanal listesi İngilizce genel-psikoloji kanalları (şablondan kalma) —
+#   Türkçe tasavvuf/felsefe kanalının rakibi değil; (c) süre süzgeci yoktu: kanalın son
+#   20 yüklemesi uzun/kısa ayrımı yapılmadan "10K+ view psychology shorts" başlığıyla
+#   konu prompt'una girecek biçimde yazılmıştı.
+#   - RAKIP_TARAMA=1 verilmeden çalışmaz (yanlışlıkla YouTube kotası yakmasın).
+#   - Açılırsa: yalnız ≤90 sn (Shorts) VE nişe uyan başlıklar rapora girer.
+#   - Doğru Türkçe niş kanal listesi elle doğrulanmadan EKLENMEDİ (tahminle kanal adı
+#     yazılmaz); liste doğrulanıp güncellenene kadar betik kapalı kalmalı.
+#   - google kütüphaneleri fonksiyon içinde yüklenir.
 """
-import json, re
+import json, os, re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from collections import Counter
-
-from google.oauth2.credentials import Credentials
-from google.auth.transport.requests import Request
-from googleapiclient.discovery import build
 
 PANEL_KOK = Path(__file__).parent
 TOKEN = PANEL_KOK / "token.json"
@@ -39,7 +47,37 @@ RAKIP_KANALLAR = [
 STOPWORDS = set("a an the of in on at to for from with by and or but it is are was were be has have had do does did this that these those i you we they he she his her their our its as not no yes if then so than which what who when where why how can will would could should may might must about into over under between among up down out off across after before above below behind through during without within against own".split())
 
 
+# 19 Ara: niş süzgeci — başlıkta bunlardan biri yoksa rakip sinyali sayılmaz
+NIS_SOZCUKLERI = (
+    "jung", "gölge", "shadow", "tasavvuf", "sufi", "mevlana", "rumi", "yunus emre", "tao",
+    "lao tzu", "zen", "buda", "buddha", "stoa", "stoic", "marcus aurelius", "epiktetos",
+    "epictetus", "seneca", "bilgelik", "wisdom", "farkındalık", "meditasyon", "meditation",
+    "ruh", "soul", "ego", "bilinçaltı", "bilinçdışı", "subconscious", "felsefe", "philosophy",
+)
+SHORTS_AZAMI_SN = 90
+
+
+def sure_sn(iso: str) -> int:
+    """ISO 8601 süre (PT1M5S) → saniye. Çözülemezse 0."""
+    m = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    if not m:
+        return 0
+    s, d, sn = (int(x) if x else 0 for x in m.groups())
+    return s * 3600 + d * 60 + sn
+
+
+def nis_ve_shorts_mu(baslik: str, sure: int) -> bool:
+    """Rakip videosu sinyale girsin mi: Shorts (0 < süre ≤ 90 sn) VE nişe uyan başlık."""
+    if not (0 < sure <= SHORTS_AZAMI_SN):
+        return False
+    b = (baslik or "").replace("İ", "i").replace("I", "ı").lower()
+    return any(s in b for s in NIS_SOZCUKLERI)
+
+
 def yt_istemci():
+    from google.oauth2.credentials import Credentials
+    from google.auth.transport.requests import Request
+    from googleapiclient.discovery import build
     creds = Credentials.from_authorized_user_file(str(TOKEN), SCOPES)
     if creds.expired and creds.refresh_token: creds.refresh(Request())
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
@@ -86,6 +124,11 @@ def son_yayinlar(yt, uploads_pl: str, gun: int = 7) -> list[dict]:
 
 
 def main():
+    # 19 Ara: açıkça istenmedikçe çalışma (yanlış niş + kimse okumuyor + YouTube kotası)
+    if os.environ.get("RAKIP_TARAMA") != "1":
+        print("[competitor] KAPALI (RAKIP_TARAMA=1 ile açılır) — kanal listesi nişe uymuyor, "
+              "çıktıyı okuyan kod yok.")
+        return
     # KOTA KORUMA: 24h cache
     if CIKTI.exists():
         yas_saat = (datetime.now(timezone.utc).timestamp() - CIKTI.stat().st_mtime) / 3600
@@ -111,8 +154,12 @@ def main():
     # Stats batch
     stats = {}
     for i in range(0, len(tum_video_ids), 50):
-        r = yt.videos().list(part="statistics,snippet", id=",".join(tum_video_ids[i:i+50])).execute()
+        r = yt.videos().list(part="statistics,snippet,contentDetails", id=",".join(tum_video_ids[i:i+50])).execute()
         for it in r.get("items", []):
+            # 19 Ara: yalnız Shorts + niş başlık (uzun video / niş dışı sinyal olmaz)
+            if not nis_ve_shorts_mu(it["snippet"]["title"],
+                                    sure_sn(it.get("contentDetails", {}).get("duration", ""))):
+                continue
             stats[it["id"]] = {
                 "views": int(it["statistics"].get("viewCount", 0)),
                 "title": it["snippet"]["title"],
@@ -125,7 +172,7 @@ def main():
     # Başlık kelime analizi
     kelime_sayaci = Counter()
     for v in top30:
-        for w in re.findall(r"[A-Za-z]{3,}", v["title"].lower()):
+        for w in re.findall(r"[a-zçğıöşü]{3,}", v["title"].replace("İ", "i").replace("I", "ı").lower()):
             if w not in STOPWORDS:
                 kelime_sayaci[w] += 1
 
@@ -139,7 +186,7 @@ def main():
         "ipucu_konular": [v["title"][:120] for v in top30[:10]],
     }
 
-    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2))
+    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n[competitor] Yazıldı: {CIKTI}")
     print(f"  Top 5 rakip yayın:")
     for v in top30[:5]:

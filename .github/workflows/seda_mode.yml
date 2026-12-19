@@ -88,7 +88,8 @@ jobs:
           GIZLILIK: ${{ github.event.inputs.gizlilik || 'public' }}
         run: python yukleyici.py --gizlilik "$GIZLILIK" --kategori people
 
-      - name: 4b) Post-Upload — IG story + thumbnail
+      # 19 Ara: post_upload.py artık kapak (thumbnail) YAZMIYOR — yalnız Pinterest + Instagram.
+      - name: 4b) Post-Upload — Pinterest + Instagram (kapak yazımı KAPALI)
         if: success()
         continue-on-error: true
         env:

@@ -23,6 +23,21 @@ PANEL_KOK = Path(__file__).parent
 DURUM = PANEL_KOK / "thumbnail_ab_state.json"
 THUMB_KLASORU = PANEL_KOK / "thumbnails"
 
+# 19 Ara: KAPAK A/B TAMAMEN KAPALI (geri açma).
+# Ne: bu modülün kapak üreten ve YouTube'a kapak yazan BÜTÜN yolları kapatıldı
+#     (uret_iki, thumbnail_a/b_uret, thumbnail_yt_set, karsilastir).
+# Neden (ölçüm): "A" kapağı başlığın ilk 2 kelimesiyle Pexels'te aranan İLK fotoğraftı,
+#     hiçbir denetimden geçmiyordu ve 14/14 koşuda canlı videoya yazıldı (18 Ara logu
+#     "✓ Thumbnail A aktif"). Akasha'da görülen kapaklar: yemek salonu, sokakta gençler,
+#     ortadan kırpılmış okunmaz yazı; kardeş kanalda yetişkin ürünü fotoğrafı.
+#     "A/B" de hiç çalışmadı: thumbnail_ab_state.json commit edilmediği için her koşu
+#     "A kazandı 0 | B kazandı 0" yazdı — ortada test yok, yalnız denetimsiz kapak vardı.
+# Shorts akışında kapak videonun kendi karesidir. Özel kapak gerekirse videonun kendi
+# karesinden, AYRI ve denetimli bir yolla üretilmeli; bu bayrağı False yapmak çözüm değil.
+KAPAK_YAZIMI_KAPALI = True
+_KAPALI_MESAJ = ("[thumb_ab] KAPALI (19 Ara): denetimsiz Pexels kapağı kaldırıldı — "
+                 "Shorts kapağı videonun kendi karesidir, YouTube'a kapak yazılmadı")
+
 
 def _durum_oku() -> dict:
     if not DURUM.exists(): return {"testler": {}, "ogrenme": {}}
@@ -36,6 +51,8 @@ def _durum_yaz(d: dict):
 
 def thumbnail_a_uret(baslik: str, vurgu: str, cikti: Path) -> bool:
     """Stil A: sarı vurgu + alt gradient."""
+    if KAPAK_YAZIMI_KAPALI:
+        return False
     import thumbnail
     arama = " ".join(baslik.split()[:2])
     bg = cikti.with_suffix(".bg.png")
@@ -47,6 +64,8 @@ def thumbnail_a_uret(baslik: str, vurgu: str, cikti: Path) -> bool:
 
 def thumbnail_b_uret(baslik: str, vurgu: str, cikti: Path) -> bool:
     """Stil B: kırmızı vurgu + yüksek kontrast alt bar + farklı Pexels arama."""
+    if KAPAK_YAZIMI_KAPALI:
+        return False
     import thumbnail
     from PIL import Image, ImageDraw
     # Farklı arama — varyasyon için son kelimeleri kullan
@@ -87,8 +106,8 @@ PEXELS_KAPAK_YAZIMI_ACIK = False
 
 def thumbnail_yt_set(video_id: str, png_yolu: Path) -> bool:
     """YouTube'a thumbnails.set."""
-    if not PEXELS_KAPAK_YAZIMI_ACIK:
-        print("  Kapak yazılmadı: Pexels kapağı kapalı (19 Ara) — videonun kendi karesi kalır")
+    if KAPAK_YAZIMI_KAPALI or not PEXELS_KAPAK_YAZIMI_ACIK:
+        print(_KAPALI_MESAJ)
         return False
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
@@ -122,6 +141,9 @@ def thumbnail_yt_set(video_id: str, png_yolu: Path) -> bool:
 
 def uret_iki(video_id: str, baslik: str, vurgu: str = "") -> dict | None:
     """A ve B thumbnail üret + state'e kaydet. A'yı YT'ye set et."""
+    if KAPAK_YAZIMI_KAPALI:
+        print(_KAPALI_MESAJ)
+        return None
     THUMB_KLASORU.mkdir(exist_ok=True)
     if not vurgu:
         # En uzun anlamlı kelime
@@ -162,6 +184,10 @@ def uret_iki(video_id: str, baslik: str, vurgu: str = "") -> dict | None:
 
 def karsilastir():
     """24h+ önceki test'leri Analytics ile ölç + kazananı swap et."""
+    if KAPAK_YAZIMI_KAPALI:
+        # 19 Ara: "A düşükse B'ye swap" dalı da canlı videoya Pexels kapağı yazıyordu.
+        print(_KAPALI_MESAJ)
+        return
     durum = _durum_oku()
     testler = durum.get("testler", {})
     bekleyenler = [(vid, t) for vid, t in testler.items() if not t.get("olculmus")]

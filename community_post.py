@@ -15,6 +15,19 @@ Bu modül: viral video tespit eder + manuel paylaşım için talimat raporu üre
 Kullanım:
     python3 community_post.py            # son 7g viral'leri tara + kuyruğa ekle
     python3 community_post.py --raporu   # kuyruğu listele
+
+19 Ara — KOTA İSRAFI KESİLDİ:
+  Ölçüm (29 Kas-19 Ara logları): "Kuyruğa eklendi" 224 satır / 82 koşu, yalnız 10
+  benzersiz video (aynı başlık 27-29 kez). Sebep: community_post_queue.json hiç commit
+  edilmiyordu → her koşu kuyruğu boş bulup aynı videolara yeniden anket yazdırıyordu;
+  her satır ANA modelden bir Gemini çağrısı. 18 Ara 22:23 koşusunda bu adım kota
+  beklerken 2 dk 46 sn sürdü. Üstelik istem İngilizceydi ve kanalı "nature/animals
+  shorts channel" diye tanıtıyordu (başka kanalın şablonu); üretilen anketi yayınlayan
+  kod da yok (elle paylaşım kuyruğu).
+  Yapılan: (1) main.yml'deki "13) Community Post" adımı kaldırıldı — hat artık bu
+  betiği ÇAĞIRMIYOR. (2) Betik elle çalıştırılırsa: koşu başına en çok
+  GEMINI_AZAMI_KOSU (1) Gemini çağrısı, o da yedek modelden (oncelik="dusuk");
+  geri kalan videolara Gemini'siz Türkçe şablon anket. (3) İstem Türkçe ve kanala göre.
 """
 import argparse, json, sys
 from datetime import datetime, timedelta, timezone
@@ -25,6 +38,11 @@ TOKEN = PANEL_KOK / "token.json"
 KUYRUK = PANEL_KOK / "community_post_queue.json"
 
 VIRAL_ESIK = 500  # 500+ izlenme = viral, Community Post adayı
+GEMINI_AZAMI_KOSU = 1   # 19 Ara: tek koşuda en çok bu kadar Gemini çağrısı (gerekçe dosya başında)
+_GEMINI_SAYAC = 0
+
+SABLON_ANKET = {"baslik": "Bu videoda sana en çok ne dokundu?",
+                "secenekler": ["🌙 Kendimi gördüm", "🤍 İçim ferahladı", "🤔 Düşündürdü"]}
 
 
 def yt_istemci():
@@ -38,36 +56,44 @@ def yt_istemci():
 
 
 def gemini_poll_uret(baslik: str) -> dict:
-    """Video başlığına göre Community Post poll metni üret."""
+    """Video başlığına göre Community Post anketi. Koşu başına en çok
+    GEMINI_AZAMI_KOSU Gemini çağrısı (yedek modelden); sonrası şablon anket."""
+    global _GEMINI_SAYAC
+    if _GEMINI_SAYAC >= GEMINI_AZAMI_KOSU:
+        return dict(SABLON_ANKET, kaynak="sablon")
     try:
         import bridge
     except ImportError:
-        return {"baslik": "What did you think?", "secenekler": ["🤯 Mind-blown", "😍 Loved it", "🤔 Hmm"]}
+        return dict(SABLON_ANKET, kaynak="sablon")
     sistem = (
-        "You write YouTube Community Tab POLLS for a nature/animals shorts channel. "
-        "Output JSON: {\"question\": \"...\", \"options\": [\"...\", \"...\", \"...\"]}. "
-        "Question max 15 words. 3 options, each max 5 words. Add an emoji to each option. "
-        "Tone: playful, casual."
+        "'Aydınlanmanın Doruk Noktası' adlı TÜRKÇE spiritüellik/felsefe/psikoloji "
+        "YouTube kanalı için Topluluk sekmesi ANKETİ yazıyorsun. "
+        "Çıktı yalnız JSON: {\"question\": \"...\", \"options\": [\"...\", \"...\", \"...\"]}. "
+        "Soru en çok 15 kelime, TÜRKÇE, 'sen' diliyle, içten. 3 seçenek, her biri en çok "
+        "5 kelime ve başında bir emoji. Uydurma alıntı, yıl ya da kaynak YAZMA."
     )
+    _GEMINI_SAYAC += 1
     try:
-        r = bridge.gemini_metin_uret(
-            prompt=f"Video: {baslik}\n\nWrite the poll (3 options, JSON):",
-            sistem_promptu=sistem,
-            sicaklik=0.9, max_token=180,
-        )
+        kw = dict(prompt=f"Video: {baslik}\n\nAnketi yaz (3 seçenek, JSON):",
+                  sistem_promptu=sistem, sicaklik=0.9, max_token=180)
+        try:
+            import inspect
+            if "oncelik" in inspect.signature(bridge.gemini_metin_uret).parameters:
+                kw["oncelik"] = "dusuk"      # yedek model: ayrı kota kovası
+        except Exception:
+            pass                             # eski bridge: parametre yok → eski davranış
+        r = bridge.gemini_metin_uret(**kw)
         # JSON parse
         import re
         m = re.search(r"\{.*\}", r, re.DOTALL)
         if m:
             d = json.loads(m.group())
-            return {
-                "baslik": d.get("question", "What blew your mind?"),
-                "secenekler": d.get("options", [])[:3],
-            }
+            secenekler = [str(x) for x in (d.get("options") or [])][:3]
+            if d.get("question") and len(secenekler) == 3:
+                return {"baslik": str(d["question"]), "secenekler": secenekler, "kaynak": "gemini"}
     except Exception as h:
         print(f"  Gemini fail: {str(h)[:100]}")
-    return {"baslik": f"Did you know about {baslik[:30]}?",
-            "secenekler": ["🤯 Mind-blown", "😍 Loved it", "🤔 Knew it"]}
+    return dict(SABLON_ANKET, kaynak="sablon")
 
 
 def kuyruga_ekle(yt, viral_videos: list[dict]):

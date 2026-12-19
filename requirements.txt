@@ -7,7 +7,8 @@ google-auth>=2.30.0,<3
 google-auth-oauthlib>=1.2.0,<2
 google-auth-httplib2>=0.2.0,<1
 google-api-python-client>=2.130.0,<3
-pytrends>=4.9.0,<5
+# 19 Ara: pytrends kaldırıldı — yalnız trend_signal_mixer._google_trends_yukselen_eski içinde
+# (çağrılmayan, ImportError korumalı) geçiyor; hat 11 Tem'den beri o adımı koşmuyor. Kurulum süresi kazancı.
 # Faz 0-3 yeni eklenenler (PRAW=Reddit OAuth, Pillow=thumbnail, deep-translator=i18n)
 praw>=7.7.0,<8
 Pillow>=10.0.0,<12

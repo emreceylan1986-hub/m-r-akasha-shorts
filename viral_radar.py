@@ -6,7 +6,13 @@ eder. Konularını `viral_targets.json`'a yazar. Haberci.py Gemini prompt'una
 "PROVEN VIRAL — adapt these angles" işaretiyle yedirilir.
 
 Kullanım:
-    python viral_radar.py
+    VIRAL_RADAR=1 python viral_radar.py
+
+# 19 Ara: VARSAYILAN KAPALI. 11 Tem'de iş akışından çıkarılmıştı (search.list 100 birim ×
+# 15 sorgu ≈ 1.500 birim/koşu, yüklemelerle PAYLAŞILAN YouTube kotasını bitirip 429'a
+# yol açıyordu). Çıktısı viral_targets.json'ı artık haberci de okumuyor ("PROVEN VIRAL —
+# ABSOLUTELY adapt" bloğu kaldırıldı: İngilizce genel başlıkları Türkçe bilgelik kanalına
+# dayatıyordu). Elle/yanlışlıkla çalıştırılıp kota yakmasın diye VIRAL_RADAR=1 şartı var.
 """
 import json, os, sys, re
 from datetime import datetime, timezone, timedelta
@@ -91,6 +97,10 @@ def search_viral(yt, query: str, esik: int = 100000) -> list[dict]:
 
 
 def main() -> int:
+    if os.environ.get("VIRAL_RADAR") != "1":
+        print("[viral_radar] KAPALI (VIRAL_RADAR=1 ile açılır) — ~1.500 YouTube kota birimi/koşu, "
+              "çıktıyı okuyan kod yok.")
+        return 0
     # KOTA KORUMA: cikti dosyası son 24 saatte üretildiyse skip
     # (viral_radar her query 100 unit → 16 query = 1600 unit/run, günde 1 yeter)
     if CIKTI.exists():
@@ -133,7 +143,7 @@ def main() -> int:
             for v in sonuclar[:12]
         ],
     }
-    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2))
+    CIKTI.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"\n[viral_radar] Top 10 viral (son 72h):")
     for i, v in enumerate(sonuclar[:10], 1):

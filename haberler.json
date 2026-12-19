@@ -1,8 +1,8 @@
 {
-  "uretim_zamani": "2026-12-19T17:13:08.958255+00:00",
+  "uretim_zamani": "2026-12-19T19:23:50.120515+00:00",
   "haberler": [
     {
-      "baslik": "Kök Çakra Tıkanıklığı: Zihnin Kendini Güvende Hissedememe İllüzyonu",
+      "baslik": "Kök Çakra Tıkandığında Zihnin Her Şeyi Kontrol Etmeye Çalışır",
       "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 1000,
@@ -10,7 +10,7 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Boğaz Çakrası Kapalıysa Zihninde Yaratılan O Görünmez Sessizlik",
+      "baslik": "Boğaz Çakrasındaki Düğüm Konuşamadığın Sözlerin Bedenindeki Yüküdür",
       "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 999,
@@ -18,8 +18,8 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Tao Te Jing 12. Bölüm: Dış Dünyanın Hırsı İçsel Duyuları Nasıl Köreltir?",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Solar Pleksus Çakrası Kararsızlıkla Nasıl Zayıflar?",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

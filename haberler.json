@@ -1,16 +1,16 @@
 {
-  "uretim_zamani": "2026-12-19T19:23:50.120515+00:00",
+  "uretim_zamani": "2026-12-19T20:13:54.423683+00:00",
   "haberler": [
     {
-      "baslik": "Kök Çakra Tıkandığında Zihnin Her Şeyi Kontrol Etmeye Çalışır",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki saldırı düşünceleri bedenindeki blokajı yaratır",
+      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Boğaz Çakrasındaki Düğüm Konuşamadığın Sözlerin Bedenindeki Yüküdür",
+      "baslik": "Boğaz çakrası tıkandığında ifade edilemeyen her duygu bedende bir yüke dönüşür",
       "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 999,
@@ -18,8 +18,8 @@
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Solar Pleksus Çakrası Kararsızlıkla Nasıl Zayıflar?",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
+      "baslik": "Tao Te Jing 9. Bölüm: Kabı tamamen doldurmak dökülmesine sebep olur",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

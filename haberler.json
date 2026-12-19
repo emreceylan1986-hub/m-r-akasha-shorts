@@ -1,27 +1,11 @@
 {
-  "uretim_zamani": "2026-12-19T20:13:54.423683+00:00",
+  "uretim_zamani": "2026-12-19T21:11:57.734188+00:00",
   "haberler": [
     {
-      "baslik": "Mucizeler Kursu 56. Ders: Zihnindeki saldırı düşünceleri bedenindeki blokajı yaratır",
-      "url": "https://tr.wikipedia.org/wiki/A_Course_in_Miracles",
+      "baslik": "Kök çakra dengesizse zihin sürekli en kötüsünü bekler",
+      "url": "https://tr.wikipedia.org/wiki/M%C3%BCrid",
       "kaynak": "gemini-fallback",
       "skor": 1000,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Boğaz çakrası tıkandığında ifade edilemeyen her duygu bedende bir yüke dönüşür",
-      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
-      "kaynak": "gemini-fallback",
-      "skor": 999,
-      "yas_saat": 0,
-      "yorum_sayisi": 0
-    },
-    {
-      "baslik": "Tao Te Jing 9. Bölüm: Kabı tamamen doldurmak dökülmesine sebep olur",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
-      "kaynak": "gemini-fallback",
-      "skor": 998,
       "yas_saat": 0,
       "yorum_sayisi": 0
     }

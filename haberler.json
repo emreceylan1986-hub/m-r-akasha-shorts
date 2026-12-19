@@ -1,17 +1,25 @@
 {
-  "uretim_zamani": "2026-12-18T22:11:03.188590+00:00",
+  "uretim_zamani": "2026-12-19T17:13:08.958255+00:00",
   "haberler": [
     {
-      "baslik": "Sabah uyandığında hafızadan silinen o rüya aslında nereye gider?",
-      "url": "https://tr.wikipedia.org/wiki/Bilin%C3%A7d%C3%A7%C4%b1_ke%C5%9ffi",
+      "baslik": "Kök Çakra Tıkanıklığı: Zihnin Kendini Güvende Hissedememe İllüzyonu",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
       "kaynak": "gemini-fallback",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0
     },
     {
-      "baslik": "Gecenin karanlığında görülen rüya, gündüzün maskesinden nasıl intikam alır?",
-      "url": "https://tr.wikipedia.org/wiki/Bilin%C3%A7alt%C4%b1_sembolizmi",
+      "baslik": "Boğaz Çakrası Kapalıysa Zihninde Yaratılan O Görünmez Sessizlik",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87akra",
+      "kaynak": "gemini-fallback",
+      "skor": 999,
+      "yas_saat": 0,
+      "yorum_sayisi": 0
+    },
+    {
+      "baslik": "Tao Te Jing 12. Bölüm: Dış Dünyanın Hırsı İçsel Duyuları Nasıl Köreltir?",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "gemini-fallback",
       "skor": 998,
       "yas_saat": 0,

@@ -1,10 +1,10 @@
 {
-  "uretim": "2026-12-20T22:16:29Z",
+  "uretim": "2026-12-20T23:22:22Z",
   "esik_izlenme": 500,
   "viral": {
-    "video_sayisi": 42,
-    "ortalama_izlenme": 871.3809523809524,
-    "ortalama_baslik_uzunluk": 63.6,
+    "video_sayisi": 43,
+    "ortalama_izlenme": 875.0,
+    "ortalama_baslik_uzunluk": 63.5,
     "top_kelimeler": [
       [
         "jung",
@@ -90,27 +90,27 @@
     "top_tagler": [
       [
         "shorts",
-        42
+        43
       ],
       [
         "farkındalık",
-        38
+        39
       ],
       [
         "spiritüellik",
-        35
+        36
       ],
       [
         "felsefe",
-        34
+        35
       ],
       [
         "ruhsalgelişim",
-        33
+        34
       ],
       [
         "türkçe",
-        22
+        23
       ],
       [
         "içsel yolculuk",
@@ -122,11 +122,15 @@
       ],
       [
         "içselyolculuk",
-        11
+        12
       ],
       [
         "mindfulness",
         8
+      ],
+      [
+        "psikoloji",
+        6
       ],
       [
         "gölge",
@@ -143,10 +147,6 @@
       [
         "carljung",
         5
-      ],
-      [
-        "psikoloji",
-        5
       ]
     ],
     "ornek_basliklar": [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 367,
-    "ortalama_izlenme": 138.75476839237058,
+    "ortalama_izlenme": 138.78474114441417,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -315,8 +315,8 @@
   },
   "dip": {
     "video_sayisi": 197,
-    "ortalama_izlenme": 27.309644670050762,
-    "ortalama_baslik_uzunluk": 62.1,
+    "ortalama_izlenme": 27.294416243654823,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -471,12 +471,12 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 130,
-      "medyan_izlenme": 83.0
+      "adet": 131,
+      "medyan_izlenme": 84.0
     },
     "duz": {
-      "adet": 33,
-      "medyan_izlenme": 62.0
+      "adet": 32,
+      "medyan_izlenme": 63.5
     },
     "seslenme": {
       "adet": 22,
@@ -498,7 +498,7 @@
     },
     "jung": {
       "adet": 27,
-      "medyan_izlenme": 99.0
+      "medyan_izlenme": 108.0
     },
     "acim": {
       "adet": 22,
@@ -625,7 +625,7 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 76.5,
+  "genel_medyan_izlenme": 77.5,
   "istatistik_video_sayisi": 192,
   "viral_ozel_kelimeler": [
     [

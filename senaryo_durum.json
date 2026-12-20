@@ -1,20 +1,22 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
   "yukleme_sayisi": 685,
-  "guncelleme": "2026-12-20T22:12:25Z",
+  "guncelleme": "2026-12-20T23:12:22Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
     "Zemin ayağının altından çekiliyor sanki.",
     "Tebrik edilince bile suçlu hissediyorsun.",
-    "Neden sürekli acele ediyorsun?"
+    "Neden sürekli acele ediyorsun?",
+    "Sevdikçe daha çok sarılıyorsun."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
     "Şimdi tuttuğun o şeyi yavaşça serbest bırak.",
     "Zihnini susturup kalbini dinlemek için kanala abone ol.",
     "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?",
-    "Sıranı sükunetle beklemek de ikramın bir parçasıdır."
+    "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
+    "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?"
   ]
 }

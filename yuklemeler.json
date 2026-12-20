@@ -18085,5 +18085,46 @@
       "iskelet": "his-ad-neden"
     },
     "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-20T23:22:18",
+    "video_id": "B6og7c1sNZE",
+    "title": "Halil Cibran'a göre sevdiğine yer açmak için ne kadar uzakta durmalısın?",
+    "tags": [
+      "halil cibran",
+      "felsefe",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261220_231108.mp4",
+    "boyut_mb": 21.29,
+    "watch_url": "https://youtu.be/B6og7c1sNZE",
+    "studio_url": "https://studio.youtube.com/video/B6og7c1sNZE/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Halil Cibran Ermiş'in evlilik üzerine bölümünde birlikteliğin içinde aralık bırakılmasını öğütler: tapınağın sütunları ayrı ayrı durur; meşe ile servi de birbirinin gölgesinde büyümez.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 30.24,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Royalty Free Piano - Stratosphere” — Matthew C. Wright · https://www.jamendo.com/track/2337269 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

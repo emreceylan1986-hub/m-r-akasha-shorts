@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-20T22:10:46.377263+00:00",
+  "uretim_zamani": "2026-12-20T23:11:07.311835+00:00",
   "haberler": [
     {
-      "baslik": "Epiktetos'un sofra meseli: tabak sana gelmeden uzanma",
-      "url": "https://tr.wikipedia.org/wiki/Epiktetos",
+      "baslik": "Halil Cibran'a göre sevdiğine yer açmak için ne kadar uzakta durmalısın?",
+      "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "epiktetos-sofra",
-      "dusunur": "epiktetos",
-      "dusunur_adi": "Epiktetos",
-      "gelenek": "bati",
+      "anahtar": "gibran-tapinak-sutunlari",
+      "dusunur": "gibran",
+      "dusunur_adi": "Halil Cibran",
+      "gelenek": "modern",
       "temalar": [
-        "sabir"
+        "mesafe"
       ],
-      "baslik_kalibi": "kissa",
-      "kaynak_metin": "Epiktetos'un El Kitabı'nda hayat bir sofraya benzetilir: tabak sana gelince elini uzatıp ölçülü al; geçip gittiyse durdurma; henüz gelmediyse uzaktan arzulama, sıranı bekle.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Halil Cibran Ermiş'in evlilik üzerine bölümünde birlikteliğin içinde aralık bırakılmasını öğütler: tapınağın sütunları ayrı ayrı durur; meşe ile servi de birbirinin gölgesinde büyümez.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

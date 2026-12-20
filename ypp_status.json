@@ -1,7 +1,7 @@
 {
-  "uretim": "2026-12-20T22:16:41+00:00",
+  "uretim": "2026-12-20T23:22:37+00:00",
   "kanal": "Aydınlanmanın Doruk Noktası",
-  "abone": 102,
+  "abone": 103,
   "toplam_video": 629,
   "toplam_izlenme_yaşam_boyu": 91495,
   "son_90g_izlenme": 43752,
@@ -9,8 +9,8 @@
   "gunluk_izlenme_tahmin": 725.9,
   "early_tier": {
     "abone_hedef": 500,
-    "abone_yuzde": 20.4,
-    "abone_kalan": 398,
+    "abone_yuzde": 20.6,
+    "abone_kalan": 397,
     "shorts_hedef_90g": 3000000,
     "shorts_yuzde_90g": 1.46,
     "shorts_kalan_90g": 2956248,
@@ -18,8 +18,8 @@
   },
   "full_tier": {
     "abone_hedef": 1000,
-    "abone_yuzde": 10.2,
-    "abone_kalan": 898,
+    "abone_yuzde": 10.3,
+    "abone_kalan": 897,
     "shorts_hedef_90g": 10000000,
     "shorts_yuzde_90g": 0.44,
     "shorts_kalan_90g": 9956248,

@@ -477,12 +477,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SES_KOD: ${{ steps.ses.outputs.kod }}
-          IPTAL: ${{ cancelled() }}
+          IS_DURUMU: ${{ job.status }}
           YUKLENDI: ${{ steps.yukle.outputs.yuklendi }}
         run: |
           ZAMAN=$(date -u +'%Y-%m-%d %H:%MZ')
           RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          if [ "$IPTAL" = "true" ]; then
+          if [ "$IS_DURUMU" = "cancelled" ]; then
             if [ "$YUKLENDI" = "1" ]; then
               BASLIK="⏳ Koşu iptal/zaman aşımı — video YÜKLENDİ, sonrası kesildi — run #${{ github.run_number }} ($ZAMAN)"
               GOVDE="Video YouTube'a yüklendi; ardından iş iptal edildi ya da 35 dk sınırına takıldı (yan adımlar eksik kalmış olabilir)."

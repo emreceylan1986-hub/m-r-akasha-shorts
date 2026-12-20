@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-20T17:15:55Z",
+  "uretim": "2026-12-20T19:19:50Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 41,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 365,
-    "ortalama_izlenme": 138.81917808219177,
+    "video_sayisi": 366,
+    "ortalama_izlenme": 139.43715846994536,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        365
+        366
       ],
       [
         "felsefe",
-        329
+        330
       ],
       [
         "farkındalık",
-        327
+        328
       ],
       [
         "spiritüellik",
-        287
+        288
       ],
       [
         "ruhsalgelişim",
-        281
+        282
       ],
       [
         "türkçe",
-        193
+        194
       ],
       [
         "içselyolculuk",
-        141
+        142
       ],
       [
         "içsel yolculuk",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        51
+        52
       ],
       [
         "mindfulness",
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 198,
-    "ortalama_izlenme": 27.37878787878788,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 197,
+    "ortalama_izlenme": 27.527918781725887,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 127,
-      "medyan_izlenme": 81.0
+      "adet": 128,
+      "medyan_izlenme": 81.5
     },
     "duz": {
       "adet": 34,
@@ -501,8 +501,8 @@
       "medyan_izlenme": 99.0
     },
     "acim": {
-      "adet": 21,
-      "medyan_izlenme": 46.0
+      "adet": 22,
+      "medyan_izlenme": 48.0
     },
     "cakra": {
       "adet": 20,
@@ -574,7 +574,7 @@
     },
     "freud": {
       "adet": 1,
-      "medyan_izlenme": 46.0
+      "medyan_izlenme": 47.0
     },
     "stoa": {
       "adet": 1,
@@ -625,8 +625,8 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 75.0,
-  "istatistik_video_sayisi": 191,
+  "genel_medyan_izlenme": 76.0,
+  "istatistik_video_sayisi": 192,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

@@ -1,12 +1,14 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 682,
-  "guncelleme": "2026-12-20T17:11:53Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 683,
+  "guncelleme": "2026-12-20T19:13:50Z",
   "son_acilislar": [
-    "Yalnızken telefonuna hiç bakmıyor musun?"
+    "Yalnızken telefonuna hiç bakmıyor musun?",
+    "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz."
   ],
   "son_kapanislar": [
-    "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?"
+    "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
+    "Şimdi tuttuğun o şeyi yavaşça serbest bırak."
   ]
 }

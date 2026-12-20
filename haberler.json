@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-20T17:11:06.604679+00:00",
+  "uretim_zamani": "2026-12-20T19:11:10.434655+00:00",
   "haberler": [
     {
-      "baslik": "Dostun sana yararlı olmasa da yanında kalır mıydın?",
-      "url": "https://tr.wikipedia.org/wiki/Aristoteles",
+      "baslik": "Bu da geçecek; iyisi de kötüsü de sende kalmayacak",
+      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "aristoteles-uc-dostluk",
-      "dusunur": "aristoteles",
-      "dusunur_adi": "Aristoteles",
-      "gelenek": "bati",
+      "anahtar": "buda-gecicilik",
+      "dusunur": "buda",
+      "dusunur_adi": "Buda",
+      "gelenek": "dogu",
       "temalar": [
-        "baglanma"
+        "degisim"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Aristoteles Nikomakhos'a Etik'te üç tür dostluk ayırır: yarar için kurulan, haz için kurulan ve iyilik için kurulan dostluk. İlk ikisi yarar ya da haz bitince sona erer; kalıcı olan, kişinin dostunu kendisi için sevdiği dostluktur.",
+      "baslik_kalibi": "seslenme",
+      "kaynak_metin": "Dhammapada'nın bir dizesinde, koşullanmış her şeyin geçici olduğunu bilgelikle gören kişinin acıdan uzaklaştığı söylenir; arınmanın yolu budur. Budizmde bu geçicilik ilkesi anicca diye bilinir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -88,12 +88,56 @@ def multilang_caption(veri: dict) -> bool:
         print(f"  multilang fail: {h}"); return False
 
 
+IG_GRAPH = "https://graph.instagram.com/v21.0"
+
+
+def ig_belirtec_gecerli(zaman_asimi: int = 15) -> tuple[bool, str]:
+    """IG_AKASHA_TOKEN + IG_AKASHA_USER_ID var mı ve belirteç Graph API'de geçerli mi.
+    GET {IG_GRAPH}/me?fields=id — yalnız belirteç gider, video gitmez. 200 + 'id' →
+    (True, ''); başka her şey (ağ hatası dahil) → (False, neden). Belirteç değeri
+    hiçbir yere yazılmaz/basılmaz."""
+    token = (os.environ.get("IG_AKASHA_TOKEN") or "").strip()
+    if not token:
+        return False, "IG_AKASHA_TOKEN yok"
+    if not (os.environ.get("IG_AKASHA_USER_ID") or "").strip():
+        return False, "IG_AKASHA_USER_ID yok"
+    try:
+        import requests
+        r = requests.get(f"{IG_GRAPH}/me", params={"fields": "id", "access_token": token},
+                         timeout=zaman_asimi)
+        if r.status_code == 200 and (r.json() or {}).get("id"):
+            return True, ""
+        try:
+            mesaj = str(((r.json() or {}).get("error") or {}).get("message") or "")[:140]
+        except Exception:
+            mesaj = ""
+        return False, f"HTTP {r.status_code} {mesaj}".strip()
+    except Exception as h:
+        return False, f"yoklama hatası: {type(h).__name__}"
+
+
 def ig_story_paylas(veri: dict) -> bool:
     """En son üretilen MP4'ü @akashainme'ye STORY + REEL akıt (gated)."""
     try:
         import instagram_paylas
     except ImportError as h:
         print(f"  instagram_paylas modül yok: {h}"); return False
+    # 19 Ara (denetim): instagram_paylas.paylas ÖNCE videoyu tmpfiles.org'a yüklüyor,
+    # SONRA belirteci deniyordu. 18 Ara 22:22 canlı log: video tmpfiles'a gitti, ardından
+    # 'Error validating access token: The session has been invalidated'. Belirteç
+    # geçersizken her yayında video üçüncü taraf siteye çıkıyordu. Artık önce ucuz bir
+    # yoklama (GET /me, video gitmez); geçerli değilse hiçbir dosya dışarı çıkmaz.
+    gecerli, neden = ig_belirtec_gecerli()
+    if not gecerli:
+        print(f"  [ig] belirteç geçersiz/yok — atlandı, video dışarı yüklenmedi ({neden})")
+        # Uyarı bayrağı yalnız Graph API belirteci gerçekten REDDETTİYSE (HTTP yanıtı);
+        # belirteç hiç tanımlı değilse (kapı kapalı) ya da ağ hatasında issue açılmaz.
+        if neden.startswith("HTTP"):
+            try:
+                (PANEL_KOK / ".ig_belirtec_gecersiz").write_text(neden, encoding="utf-8")
+            except Exception:
+                pass
+        return False
     mp4lar = sorted((PANEL_KOK / "shorts_ciktilari").glob("shorts_*.mp4"),
                     key=lambda p: p.stat().st_mtime, reverse=True)
     if not mp4lar:

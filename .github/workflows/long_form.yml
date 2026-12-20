@@ -48,12 +48,19 @@ jobs:
           echo "GEMINI_API_KEY=${GEMINI_API_KEY}" > .env
           printf '%s' "$TOKEN_JSON" > token.json
 
+      # 19 Ara (denetim): elle tetik girdisi run bloğuna `${{ }}` ile gömülüp `eval` ediliyordu
+      # → kabuk enjeksiyonu (girdi `x"; touch PWNED; echo "` ile komut çalıştı; adımda secret
+      # yok ama .env/token.json diskte). Girdi artık ortam değişkeniyle, dizi argümanı olarak
+      # geçer; eval yok. Davranış aynı (--konu "<metin>", --kuru).
       - name: Long-form üret + yayınla
+        env:
+          KONU: ${{ github.event.inputs.konu }}
+          KURU: ${{ github.event.inputs.kuru }}
         run: |
-          EK=""
-          if [ -n "${{ github.event.inputs.konu }}" ]; then EK="--konu \"${{ github.event.inputs.konu }}\""; fi
-          if [ "${{ github.event.inputs.kuru }}" = "true" ]; then EK="$EK --kuru"; fi
-          eval python long_form_uretici.py $EK
+          ARGS=()
+          if [ -n "$KONU" ]; then ARGS+=(--konu "$KONU"); fi
+          if [ "$KURU" = "true" ]; then ARGS+=(--kuru); fi
+          python long_form_uretici.py "${ARGS[@]}"
 
       # 23 Eyl: yeni video kalite eşiğini geçtiyse (Leda sesi + ≥5 farklı görsel),
       # yerine geçtiği kusurlu videoları private yapar. Eşik tutmazsa DOKUNMAZ.

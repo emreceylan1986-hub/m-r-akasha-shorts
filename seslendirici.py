@@ -123,6 +123,9 @@ YASAK:
 - "Şimdi sana harika bir sır vereceğim" (reklamcı dil)
 - "Hayat bir yolculuktur" (klişe)
 - "Beynimizin %10'u" (pop-bilim yalan)
+- KAYNAK METİN'de olmayan SÖZ ALINTISI ("X şöyle der: …", "der ki", tırnaklı söz),
+  hadis/ayet metni, yüzde/oran, "araştırmalar gösteriyor", "21 günde alışkanlık"
+- Sağlık/tedavi iddiası ("depresyonu iyileştirir", "kaygı bozukluğu geçer")
 - 'Like', 'paylaş', "yorum yap/yorumlara yaz" KELİMELERİ (soru sorabilirsin — komut verme)
 - Kalıp cümleler: "Bu sana da oldu mu", "İçinden geçen ilk kelime",
   "Belki de aradığın", "Yolun aydın olsun", "Sen en çok …?" diye başlayan
@@ -342,6 +345,12 @@ def kaynak_metni_bul(haber: dict) -> tuple:
     """(kaynak_metin, etiket). Kaynak yoksa ("", "")."""
     try:
         km = haber.get("kaynak_metin")
+        # 19 Ara (denetim): olgu_kaynak eskiden boş kaynak_metin'e Vikipedi biyografi
+        # girişini yazıyordu ("Vikipedi özeti: Mevlânâ … 13. yüzyılda yaşamış …") ve bu
+        # "düşünceyi buradan al" diye veriliyordu; başlıktaki fikir orada yok. O biçim
+        # artık KAYNAK sayılmaz — arka_plan_bul() ayrı etiketle verir.
+        if isinstance(km, str) and km.strip().startswith("Vikipedi özeti:"):
+            km = ""
         if isinstance(km, str) and len(km.strip()) >= 40:
             return km.strip()[:KAYNAK_AZAMI_KARAKTER], "haberler.json › kaynak_metin"
         import hook_predictor as _hp
@@ -383,8 +392,26 @@ def kaynak_metni_bul(haber: dict) -> tuple:
         return "", ""
 
 
+def arka_plan_bul(haber: dict) -> str:
+    """19 Ara (denetim): Vikipedi özeti YALNIZ arka plan (ad/yüzyıl doğrulaması).
+    Kaynak metin yoksa verilir; 'düşünceyi buradan al' DENMEZ."""
+    try:
+        oz = str(haber.get("vikipedi_ozet") or "").strip()
+        if not oz:
+            km = str(haber.get("kaynak_metin") or "").strip()
+            if km.startswith("Vikipedi özeti:"):
+                oz = km[len("Vikipedi özeti:"):].strip()
+        return oz[:600]
+    except Exception:
+        return ""
+
+
 # 🔮 SEDA MODU senaryo prompt'u (oracle/etkileşim/farkındalık — @sedademirdogenn tarzı).
 # Günde 1 EK paylaşım için. MOD_SEDA env'i 1 ise bu kullanılır.
+# 19 Ara (denetim): SEDA promptunda eskiden "70-100 kelime", kullanıcı promptunda "48-53",
+# kapıda en çok 55 yazıyordu; her SEDA videosu 3 senaryo çağrısı yakıp ortadan
+# cümle atılarak kırpılıyordu (t4_akis.py seda: 78 kelime ×3 → KAPI TUTMADI).
+# Ölçüm (izlenme_analizi.md): 25-34 sn medyan 100, 45+ sn 58,5 — SEDA da kısa.
 SENARYO_SISTEM_PROMPTU_SEDA = """Türkçe spiritüel/farkındalık + ORACLE tarzı kısa
 video anlatıcısısın — kanal: **Aydınlanmanın Doruk Noktası** (@akashainme).
 Stil: dönüşüm/farkındalık kreatörü (sezgi, enerji, bilinçaltı, sinkronisite,
@@ -399,13 +426,13 @@ Sonda izleyiciyi YORUMA/AKSİYONA davet et.
 Sıcak, samimi, mistik ama yapmacık değil. "Sen" hitabı. Yunus/Mevlana derinliği
 + modern sezgi dili. Bağırma, klişe motivasyon yok.
 
-═══ YAPI (toplam 70-100 kelime ≈ 35-45 sn TTS) ═══
+═══ YAPI (toplam 48-53 kelime ≈ 32-36 sn TTS) ═══
 - HOOK (ilk cümle, MAX 9 kelime): oracle/etkileşim açıcı. ÖRNEKLER:
     "Bu videoyu tesadüfen görmüyorsun."
     "İçinden bir sayı geçir, sonra dinle."
     "Sezgilerine güvenir misin? Güzelce odaklan."
     "Bilinçaltın bugün sana bir şey fısıldıyor."
-- MESAJ (3-5 kısa cümle): sezgi/enerji/farkındalık temalı sıcak, derin söz.
+- MESAJ (2-3 kısa cümle): sezgi/enerji/farkındalık temalı sıcak, derin söz.
   İzleyiciye dokunan, içine döndüren. Somut bir kavram (sinkronisite, gölge,
   enerji alanı) geçebilir.
 - DAVET (son cümle): yoruma/hisse çağır. ÖRNEKLER:
@@ -415,6 +442,7 @@ Sıcak, samimi, mistik ama yapmacık değil. "Sen" hitabı. Yunus/Mevlana derinl
 
 YASAK: reklamcı dil, klişe ("hayat bir yolculuktur"), pop-bilim yalanı,
 'like/paylaş'. # hashtag, emoji (metinde) YOK. Uydurma alıntı YOK.
+Sağlık/tedavi iddiası, yüzde/oran, "araştırmalar gösteriyor" YOK.
 
 ═══ OLGU KURALI (2 Tem — denetim RED'lerini önler) ═══
 Verilen kaynak/konuyu SADECE İLHAM olarak kullan; kaynakta OLMAYAN olgusal/
@@ -423,8 +451,8 @@ KESİNLİK cümleleri YASAK. Mesajın bir sezgi/farkındalık DAVETİ olsun, olg
 iddiası değil — kesinlik yerine soru ve davet formu kullan ("belki de...",
 "hiç fark ettin mi...", "içine sor...").
 
-Kısıt: 70-100 kelime. Kısa cümleler, konuşma ritmi. Sadece konuşulan metni ver —
-başlık/etiket/tırnak yok.
+Kısıt: 48-53 kelime, 55'i geçme. Kısa cümleler, konuşma ritmi. Sadece konuşulan
+metni ver — başlık/etiket/tırnak yok.
 """
 
 import os as _os
@@ -518,16 +546,30 @@ def senaryo_uret(haber: dict) -> str:
         print(f"[seslendirici] kaynak metin verildi: {kaynak_etiket} "
               f"({len(kaynak_metin)} karakter)", flush=True)
     else:
-        kaynak_blok = ("KAYNAK METİN: (yok) — bu yüzden yıl, ders/bölüm/ayet numarası "
-                       "ve eser adı YAZMA; düşüncenin kendisini anlat.\n\n")
-        print("[seslendirici] kaynak metin yok → atıf kapısı sıkı (yıl/numara/eser adı yasak)",
+        kaynak_blok = ("KAYNAK METİN: (yok) — bu yüzden yıl, ders/bölüm/ayet numarası, "
+                       "eser adı ve SÖZ ALINTISI YAZMA; düşüncenin kendisini anlat.\n\n")
+        arka = arka_plan_bul(haber)
+        if arka:
+            kaynak_blok += ("ARKA PLAN (yalnız ad ve dönem doğrulaması için; konuyu ve "
+                            "düşünceyi buradan ALMA, buradan yıl/eser adı da YAZMA):\n"
+                            f"\"\"\"\n{arka}\n\"\"\"\n\n")
+        print("[seslendirici] kaynak metin yok → atıf kapısı sıkı (yıl/numara/eser adı yasak)"
+              + (" · Vikipedi özeti yalnız ARKA PLAN olarak verildi" if arka else ""),
               flush=True)
+    seda_mod = bool(_os.environ.get("MOD_SEDA"))
+    # 19 Ara (denetim): SEDA'da açılış sınırı 9 (sistem promptu ve kapı ile aynı sayı).
+    hook_siniri = 9 if seda_mod else 5
     temel_prompt = (
         f"KONU: {haber['baslik']}\n\n"
         f"{kaynak_blok}"
         f"Şimdi Shorts seslendirme metnini yaz: {hedef_kelime} kelime, YALNIZ TÜRKÇE. "
-        f"1. cümle en çok 5 kelime ve içinde kaynak adı yok."
+        f"1. cümle en çok {hook_siniri} kelime ve içinde kaynak adı yok."
     )
+    if not dialog_varyant:
+        # 19 Ara (denetim): montaj paketinin isteği — ekran kancası senaryo çağrısının
+        # içinden gelir (0 ek çağrı). Satır seslendirilmez; ayrıştırılıp
+        # ses_ciktilari/kanca_<damga>.txt olarak yazılır (montajci._yan_kanca_oku).
+        temel_prompt += EKRAN_KANCASI_TALIMATI
     if uzun_varyant:
         temel_prompt += (
             f"\n\nLONG-FORM VARIANT (test): aim for {hedef_kelime} words / ~50-55 sec.\n"
@@ -575,10 +617,14 @@ def senaryo_uret(haber: dict) -> str:
 
     adaylar: list = []      # (ceza, -deneme, senaryo, sorunlar)
     taslak, sorunlar = "", []
+    kancalar: dict = {}     # taslak → ekran kancası
     for deneme in range(AZAMI_SENARYO_CAGRISI):
         ek = "" if deneme == 0 else _duzeltme_talimati(taslak, sorunlar, hedef_kelime)
         ham = _senaryo_cagrisi(temel_prompt + ek, sistem, 0.85 if deneme > 0 else 0.8)
+        ham, kanca = _ekran_kancasi_ayir(ham)
         taslak = _taslak_temizle(ham, dialog=dialog_varyant)
+        if kanca:
+            kancalar[taslak] = kanca
         if not taslak:
             sorunlar = [{"kapi": "uzunluk", "seviye": "sert", "mesaj": "boş çıktı"}]
             adaylar.append((999, -deneme, taslak, sorunlar))
@@ -589,7 +635,7 @@ def senaryo_uret(haber: dict) -> str:
             iskelet=None if ozel_varyant else ANLATI_ISKELETLERI[iskelet_idx],
             durum=durum, hook_azami=(9 if seda else None), dialog=dialog_varyant,
             sablon=not seda)
-        ceza = sum(_CEZA.get(x["seviye"], 1) for x in sorunlar)
+        ceza = _ceza_hesapla(taslak, sorunlar)
         adaylar.append((ceza, -deneme, taslak, sorunlar))
         tetik = [x for x in sorunlar
                  if x["seviye"] == "sert" or (x["seviye"] == "orta" and deneme == 0)]
@@ -605,6 +651,18 @@ def senaryo_uret(haber: dict) -> str:
     ceza, _d, senaryo, sorunlar = min(adaylar, key=lambda a: (a[0], a[1]))
     if not senaryo:
         raise RuntimeError("Senaryo üretilemedi: model 3 denemede de boş döndü.")
+    # 19 Ara (denetim): kapı tutmadıysa bile UYDURMA ALINTI / SAĞLIK İDDİASI / dinî
+    # birim (sure, ayet, hadis) yayına çıkmaz: o cümleler atılır. Kelime tabanı
+    # (ATIF_SILME_TABANI) yalnız sıradan atıflar için korunur.
+    senaryo, sorunlar = _son_care_ayikla(senaryo, sorunlar, konu_verisi, min_kelime,
+                                         azami_kelime, durum, seda, dialog_varyant,
+                                         None if ozel_varyant else ANLATI_ISKELETLERI[iskelet_idx])
+    if not dialog_varyant and len(senaryo.split()) < MUTLAK_TABAN_KELIME:
+        # 19 Ara (denetim): 3 taslakta da çok kısa (ör. 15 kelime ≈ 10 sn) — eskiden
+        # yine yayınlanıyordu (t4_akis.py 'hep kısa'). Video ÜRETİLMEZ; main() süre
+        # kapısıyla aynı kodla (5) çıkar, slot açık kalır, sonraki tetik yeni konuyla dener.
+        raise KisaSenaryoHatasi(f"en iyi taslak {len(senaryo.split())} kelime "
+                                f"(mutlak taban {MUTLAK_TABAN_KELIME})")
     sert_kalan = [x for x in sorunlar if x["seviye"] == "sert"]
     if sert_kalan:
         print(f"[seslendirici] ⚠️ KAPI TUTMADI — {AZAMI_SENARYO_CAGRISI} çağrıda düzelmedi, "
@@ -620,7 +678,10 @@ def senaryo_uret(haber: dict) -> str:
         import re as _r   # 🔴 modül seviyesinde `re` YOK (yalnız 566'da yerel
                           # `_re`) — global kullanım NameError verirdi
         c = [x for x in _r.split(r'(?<=[.!?…])\s+', senaryo) if x.strip()]
-        while len(c) > 3 and len(" ".join(c).split()) > azami_kelime:
+        # 19 Ara (denetim): kırpma metni ATIF_SILME_TABANI (40) kelimenin altına
+        # indirecekse durur — kısa metin, biraz uzun metinden kötüdür.
+        while (len(c) > 3 and len(" ".join(c).split()) > azami_kelime
+               and len(" ".join(c[:-2] + c[-1:]).split()) >= ATIF_SILME_TABANI):
             del c[-2]          # sondan BİR ÖNCEKİ cümleyi at, kapanış kalsın
         senaryo = " ".join(c)
         print(f"[seslendirici] → {len(senaryo.split())} kelimeye kırpıldı "
@@ -645,6 +706,7 @@ def senaryo_uret(haber: dict) -> str:
         "hook_skor": skor,
         "kapi_sorunlari": [f"[{x['kapi']}/{x['seviye']}] {x['mesaj']}" for x in sorunlar],
         "kapi_tutmadi": list(dict.fromkeys(x["kapi"] for x in sert_kalan)),
+        "ekran_kancasi": kancalar.get(senaryo) or next(iter(reversed(list(kancalar.values()))), ""),
     })
     return senaryo
     # (19 Ara: eski "Senaryo 2 denemede de çok kısa" RuntimeError'ı zaten
@@ -654,6 +716,125 @@ def senaryo_uret(haber: dict) -> str:
 # ── 19 Ara: senaryo akışının yardımcıları ───────────────────────────────────
 AZAMI_SENARYO_CAGRISI = 3            # 1 üretim + en çok 2 hedefli yeniden yazım
 _CEZA = {"sert": 10, "orta": 3, "yumusak": 1}
+# 19 Ara (denetim): uydurma (atıf/alıntı/sağlık) bir taslağı diğer kusurlardan çok
+# daha kötü yapar; en az cezalı taslak seçilirken temiz olan öne geçsin.
+_CEZA_UYDURMA = 25
+ATIF_SILME_TABANI = 40               # cümle silme/kırpma bunun altına indirmez
+MUTLAK_TABAN_KELIME = 30             # bunun altında video ÜRETİLMEZ (≈20 sn)
+_KISA_CEZA = 12                      # ATIF_SILME_TABANI altındaki taslağa ek ceza
+
+
+class KisaSenaryoHatasi(RuntimeError):
+    """En iyi taslak MUTLAK_TABAN_KELIME'nin altında — video üretilmez (çıkış 5)."""
+
+
+EKRAN_KANCASI_TALIMATI = (
+    "\n\nMetnin ALTINA, ayrı son satıra ekran yazısını şu biçimde ekle (seslendirilmez):\n"
+    "EKRAN: <2-5 kelimelik Türkçe merak ifadesi; en çok 38 harf; rakam, tırnak, emoji yok; "
+    "1. cümlenin kelimelerini tekrar etmesin>")
+_EKRAN_RE = _re_ust.compile(r"(?:^|\n|\s)\**\s*EKRAN(?:\s+YAZISI)?\s*\**\s*[:：]\s*(?P<k>[^\n]+)\s*$",
+                            _re_ust.IGNORECASE)
+
+
+def _ekran_kancasi_ayir(ham: str) -> tuple:
+    """Model çıktısından 'EKRAN: …' satırını ayır. (metin, kanca). Fail-soft."""
+    try:
+        t = (ham or "").rstrip()
+        m = _EKRAN_RE.search(t)
+        if not m:
+            return ham, ""
+        kanca = " ".join(m.group("k").split()).strip(" .\"'“”«»*")
+        return t[:m.start()].rstrip(), kanca
+    except Exception:
+        return ham, ""
+
+
+def ekran_kancasi_gecerli(kanca: str, senaryo: str) -> bool:
+    """montajci.kanca_gecerli_mi ile aynı kurallar (2-6 kelime, ≤38 karakter, rakam/
+    tırnak yok, açılışın birebir tekrarı değil). Montaj ayrıca kendi denetimini yapar."""
+    try:
+        import hook_predictor as _hp
+        k = " ".join(str(kanca or "").split()).strip(" .")
+        if not k or len(k) > 38 or not 2 <= len(k.split()) <= 6:
+            return False
+        if _re_ust.search(r"[0-9\"“”«»#@{}\\\[\]<>|_*:]", k):
+            return False
+        if not _re_ust.fullmatch(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû'’ ,?!…\-]+", k):
+            return False
+        ks, ss = _hp.sade(k), _hp.sade(senaryo)
+        return bool(ks) and ss[:len(ks)] != ks
+    except Exception:
+        return False
+
+
+def _ceza_hesapla(taslak: str, sorunlar: list) -> int:
+    ceza = 0
+    for x in sorunlar:
+        if x["seviye"] == "sert" and x["kapi"] in ("atif", "iddia"):
+            ceza += _CEZA_UYDURMA
+        else:
+            ceza += _CEZA.get(x["seviye"], 1)
+    if len(taslak.split()) < ATIF_SILME_TABANI:
+        ceza += _KISA_CEZA
+    return ceza
+
+
+def _tehlikeli_mi(x: dict) -> bool:
+    """Kelime tabanına bakmadan cümlesi atılacak sorun: sağlık iddiası, uydurma
+    alıntı, dinî birim (sure/ayet/hadis) numarası."""
+    # 20 Ara (son doğrulama): 'curuk' (kaynaksız yüzde/oran, "araştırmalar gösteriyor")
+    # da tehlikeli: A1 koşusunda "araştırmalara göre yüzde doksan" 40 kelime tabanı
+    # yüzünden atılmadı ve yayına çıktı. Uydurma istatistik, kısa metinden kötüdür.
+    if x.get("kapi") == "iddia" and x.get("tur") in ("saglik", "alinti", "curuk"):
+        return True
+    if x.get("kapi") == "atif":
+        ifade = str(x.get("ifade", "")).lower()
+        return any(k in ifade for k in ("sure", "ayet", "hadis", "mezmur"))
+    return False
+
+
+def _son_care_ayikla(senaryo, sorunlar, konu_verisi, min_kelime, azami_kelime, durum,
+                     seda, dialog, iskelet):
+    """Kapı tutmadıysa: uydurma içeren cümleleri at. Tehlikeli olanlar (sağlık,
+    alıntı, sure/ayet) her durumda atılır; sıradan atıf yalnız ≥40 kelime kalırsa.
+    İlk cümle (açılış) atılmaz. Fail-soft: hata olursa metin aynen döner."""
+    try:
+        if dialog or not any(x["seviye"] == "sert" and x["kapi"] in ("atif", "iddia")
+                             for x in sorunlar):
+            return senaryo, sorunlar
+        import hook_predictor as _hp
+        cumleler = _hp.cumlelere_bol(senaryo)
+        tut = []
+        atilan = []
+        for i, c in enumerate(cumleler):
+            if i == 0:
+                tut.append(c)
+                continue
+            cs = [dict(a, kapi="atif") for a in _hp.atif_kapisi(c, konu_verisi)]
+            cs += [dict(a, kapi="iddia") for a in _hp.iddia_kapisi(c, konu_verisi)]
+            if not cs:
+                tut.append(c)
+                continue
+            kalan_kelime = len(" ".join(tut + cumleler[i + 1:]).split())
+            if any(_tehlikeli_mi(a) for a in cs) or kalan_kelime >= ATIF_SILME_TABANI:
+                atilan.append(c)
+            else:
+                tut.append(c)
+        if not atilan:
+            return senaryo, sorunlar
+        yeni = " ".join(tut)
+        print(f"[seslendirici] ✂️ son çare: {len(atilan)} cümle atıldı (uydurma atıf/alıntı/"
+              f"sağlık iddiası) → {len(yeni.split())} kelime", flush=True)
+        for c in atilan:
+            print(f"   ✂️ {c[:100]}", flush=True)
+        yeni_sorun = _kapilari_calistir(yeni, konu_verisi, min_kelime, azami_kelime,
+                                        iskelet=iskelet, durum=durum,
+                                        hook_azami=(9 if seda else None), dialog=dialog,
+                                        sablon=not seda)
+        return yeni, yeni_sorun
+    except Exception as h:
+        print(f"[seslendirici] son çare ayıklama atlandı: {str(h)[:80]}", flush=True)
+        return senaryo, sorunlar
 SON_URETIM: dict = {}                # main() bunu senaryo meta dosyasına yazar
 
 
@@ -687,6 +868,7 @@ def _taslak_temizle(ham: str, dialog: bool = False) -> str:
     try:
         t = _re_ust.sub(r"[*_`#]+", "", t)
         t = _re_ust.sub(r"(?im)^\s*(?:\d\)|[-•])\s*", "", t)
+        t = _re_ust.sub(r"(?im)^\s*EKRAN(?:\s+YAZISI)?\s*[:：].*$", "", t)
         t = _re_ust.sub(r"(?im)^\s*(?:HOOK|AÇILIŞ|TURN|CONTEXT|PAYOFF|KAPANIŞ|SON CÜMLE|"
                         r"ADINI KOY|NEDEN|DÖNÜŞ|KAYNAK|SAHNE|SONUÇ|KANIT)\s*[:：—-]\s*", "", t)
         t = " ".join(t.split())
@@ -758,7 +940,11 @@ def _kapilari_calistir(taslak: str, konu_verisi: str, min_kelime: int, azami_kel
         return sorunlar
     try:
         for m in _hp.acilis_kapisi(taslak, hook_azami or _hp.HOOK_AZAMI_KELIME):
-            sorunlar.append({"kapi": "acilis", "seviye": "sert", "mesaj": m})
+            # 19 Ara (denetim): listede olmayan "özel ad" sezgisi yanlış alarm verebiliyor
+            # ("Yine İstanbul trafiğinde…", "Sabah Pazartesi…"); 'orta' = yalnız ilk
+            # taslakta yeniden yazdırır (en çok 1 çağrı), sonra kabul edilir.
+            sev = "orta" if "özel ad" in m else "sert"
+            sorunlar.append({"kapi": "acilis", "seviye": sev, "mesaj": m})
     except Exception as h:
         print(f"[seslendirici] açılış kapısı atlandı: {str(h)[:80]}", flush=True)
     try:
@@ -767,6 +953,13 @@ def _kapilari_calistir(taslak: str, konu_verisi: str, min_kelime: int, azami_kel
                              "mesaj": f"kaynakta olmayan {a['tur']}: '{a['ifade']}'"})
     except Exception as h:
         print(f"[seslendirici] atıf kapısı atlandı: {str(h)[:80]}", flush=True)
+    try:
+        # 19 Ara (denetim): alıntı / çürük bilgi / sağlık iddiası kapısı (kota yakmaz).
+        for a in _hp.iddia_kapisi(taslak, konu_verisi):
+            sorunlar.append({"kapi": "iddia", "seviye": "sert", "ifade": a["ifade"],
+                             "tur": a["tur"], "mesaj": f"{a['neden']}: '{a['ifade']}'"})
+    except Exception as h:
+        print(f"[seslendirici] iddia kapısı atlandı: {str(h)[:80]}", flush=True)
     if not sablon:
         # SEDA (oracle) modu: o prompt "Yorumlara içinden geçen ilk kelimeyi yaz"
         # gibi davetleri BİLEREK istiyor — şablon kapısı orada her taslağı
@@ -797,6 +990,12 @@ def _duzeltme_talimati(taslak: str, sorunlar: list, hedef_kelime: str) -> str:
     if atif:
         madde.append("Şu ifadeleri TAMAMEN çıkar, yerine başka yıl/numara/eser adı KOYMA; "
                      "düşüncenin kendisini anlat: " + " | ".join(f"«{a}»" for a in atif))
+    iddia = [x for x in sorunlar if x["kapi"] == "iddia"]
+    if iddia:
+        madde.append("Şu ifadeleri çıkar ya da kendi sözünle, alıntısız ve iddiasız anlat "
+                     "(söz alıntısı, tırnak, hadis/ayet, yüzde/araştırma, sağlık/tedavi iddiası "
+                     "YOK; gerekirse \"…'e göre\" diye fikri özetle): "
+                     + " | ".join(f"«{x.get('ifade', '')}»" for x in iddia))
     for x in sorunlar:
         if x["kapi"] == "sablon":
             madde.append("Kalıp/tekrar: " + x["mesaj"] + " — bunu kendi konuna özgü, "
@@ -1236,6 +1435,17 @@ SURE_TAVAN_SN = 58.0
 SURE_TABAN_KATSAYI = 0.40         # beklenenin %40'ından kısa = kesik/eksik ses
 SES_YENIDEN_AZAMI = 2
 CIKIS_KODU_SURE = 5
+CIKIS_KODU_KOTA = 6     # 19 Ara (denetim): ana + yedek Gemini kotası birlikte bitti
+
+
+def _kota_bitti_mi(hata: Exception) -> bool:
+    """google.genai ClientError 429 (bridge 'YEDEK model kotası da doldu — fail-fast')."""
+    try:
+        return (getattr(hata, "code", None) == 429
+                or "RESOURCE_EXHAUSTED" in str(hata)
+                or ("429" in str(hata) and "quota" in str(hata).lower()))
+    except Exception:
+        return False
 
 
 class SesSuresiHatasi(RuntimeError):
@@ -1511,7 +1721,24 @@ def main() -> int:
         print(f"  → {haber['baslik']}")
 
         print("[seslendirici] Gemini ile senaryo üretiliyor...")
-        taslak = senaryo_uret(haber)
+        try:
+            taslak = senaryo_uret(haber)
+        except KisaSenaryoHatasi as hata:
+            # 19 Ara (denetim): çok kısa metin yayınlanmaz — süre kapısıyla aynı
+            # davranış (çıkış 5: video yok, slot açık, sonraki tetik yeni konuyla dener).
+            print(f"[seslendirici] ⛔ KISA SENARYO KAPISI: video üretilmeyecek — {hata}",
+                  file=sys.stderr, flush=True)
+            return CIKIS_KODU_SURE
+        except Exception as hata:
+            if _kota_bitti_mi(hata):
+                # 19 Ara (denetim): ana + yedek Gemini kotası birlikte bitti. Eskiden
+                # yakalanmamış traceback ile çıkış 1 (genel 'Pipeline FAIL'). Artık ayrı
+                # kod: hata bildirimi bunu 'kota tükendi' diye ayırabilsin (main.yml
+                # yayın paketinde). Kota sıfırlanınca sonraki tetik devam eder.
+                print(f"[seslendirici] ⛔ GEMINI KOTASI TÜKENDİ (ana + yedek) — video yok, "
+                      f"kota sıfırlanınca devam: {str(hata)[:160]}", file=sys.stderr, flush=True)
+                return CIKIS_KODU_KOTA
+            raise
         print("─" * 60)
         print(taslak)
         print("─" * 60)
@@ -1567,6 +1794,19 @@ def main() -> int:
         print(f"[seslendirici] MP3 hazır: {mp3_yolu.name} ({boyut_kb:.1f} KB)")
         print(f"[seslendirici] ASS hazır: {ass_yolu.name} ({ass_dialog} altyazı bloğu, sarı vurgulu)")
         print(f"[seslendirici] TXT hazır: {txt_yolu.name}")
+
+        # 19 Ara (denetim): ekran kancası (montaj isteği) — senaryo çağrısından geldi,
+        # kuralları tutuyorsa kanca_<damga>.txt; tutmuyorsa yazılmaz (montaj kendi
+        # kancasını üretir). Fail-soft.
+        try:
+            _k = str(SON_URETIM.get("ekran_kancasi") or "")
+            if _k and ekran_kancasi_gecerli(_k, final_metin):
+                (CIKTI_KLASORU / f"kanca_{damga}.txt").write_text(_k + "\n", encoding="utf-8")
+                print(f"[seslendirici] EKRAN KANCASI: {_k}", flush=True)
+            elif _k:
+                print(f"[seslendirici] ekran kancası kural dışı, yazılmadı: {_k[:50]!r}", flush=True)
+        except Exception as _kh:
+            print(f"[seslendirici] ekran kancası yazılamadı: {str(_kh)[:70]}", flush=True)
 
         # 19 Ara: senaryo yan dosyası + iskelet/açılış hafızası. İkisi de
         # fail-soft: yazılamazsa video yine çıkar.

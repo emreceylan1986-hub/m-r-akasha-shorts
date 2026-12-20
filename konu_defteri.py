@@ -40,7 +40,12 @@ GECMIS_DOSYASI = KOK / "haber_gecmisi.json"
 HAVUZ_DOSYASI = KOK / "konu_havuzu.json"
 
 # ── Kural pencereleri ────────────────────────────────────────────────────────
-AYNI_KONU_GUN = 30        # aynı havuz anahtarı
+AYNI_KONU_GUN = 45        # aynı havuz anahtarı
+# 19 Ara (denetim): 30 gün + 123 konuluk havuz = havuz her 30 günde AYNEN başa sarıyordu
+# (90 günlük benzetim: 360 videoda 121 birebir tekrar başlık, tekrar aralığı medyan 30
+# gün). Havuz 186 konuya çıktı (4 video/gün ≈ 46 gün); konu penceresi 45 gün. Aynı
+# BAŞLIK ise hiç tekrar yayınlanmaz (bkz. havuzdan_sec: yayınlanmış başlık kümesi).
+HAVUZ_AZ_UYARI = 20       # son 30 günde kullanılmamış konu bunun altına inerse uyarı
 KAYNAK_TEMA_GUN = 30      # aynı düşünür + ortak tema
 BENZER_BASLIK_GUN = 60    # yakın-kopya başlık
 # 19 Ara ölçüm: son 150 başlıkta Lao Tzu/Tao 32, Jung 24, Mucizeler Kursu 23; art arda
@@ -423,6 +428,14 @@ def benzer_mi(a: str, b: str, esik: float = 0.5, asgari_ortak: int = 2) -> bool:
 # ═════════════════════════════════════════════════════════════════════════════
 # 19 Ara ölçüm: son 150 başlığın 115'i (%77) "X'e göre ...", 70'i (%47) "-dır" ile biten
 # tanım, soru işaretli 0. Hedef: "göre" payı ≤ %25, aynı kalıp üst üste YOK.
+# 19 Ara (denetim — yönetici kararı): kanalın kendi verisinde "X'e göre" Eyl–Ara medyan
+# 82 izlenme (n=146), diğerleri 67 (n=213) (scratchpad/veri/izlenme_analizi.md). %25
+# tavanı (benzetimde gerçekleşen %8) veriyle çelişiyordu. Yeni hedef: "göre" payı
+# %35-45 (GORE_HEDEF), kalan pay diğer kalıplar arasında döner, aynı kalıp üst üste 3
+# kez gelmez (göre en çok 2 kez art arda; diğerleri art arda hiç).
+GORE_HEDEF = 0.44
+GORE_TAVAN = 0.50
+GORE_PENCERE = 10
 KALIPLAR = ["soru", "seslenme", "olunca", "kissa", "sonda", "liste", "gore"]
 KALIP_ACIKLAMA = {
     "soru": "izleyiciyi anlatan soru (\"Neden ...?\") — soru işaretiyle biter",
@@ -431,7 +444,7 @@ KALIP_ACIKLAMA = {
     "kissa": "kıssa/öykü başlığı (\"...'nın ... hikâyesi\")",
     "sonda": "önce fikir, düşünürün adı sonda parantez içinde (\"... (Seneca)\")",
     "liste": "sayılı liste — YALNIZ kaynakta gerçekten sayılan maddeler için",
-    "gore": "\"X'e göre ...\" — en çok dört başlıkta bir",
+    "gore": "\"X'e göre ...\" — düşünürün fikrini adıyla veren başlık (kanalın en iyi kalıbı)",
 }
 _SAYI = r"(?:\d+|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|otuz)"
 _LISTE_RE = re.compile(rf"(^\s*\d+\s+\w+)|(\b{_SAYI}\s+(işaret|şey|yol|adım|soru|hazine|ok|özellik|"
@@ -491,22 +504,36 @@ def gore_cevir(baslik: str) -> str:
     return f"{ilk}{govde[1:]} ({ad})"
 
 
-def kalip_sirasi(olaylar: list[dict], ogrenilen: dict | None = None) -> list[str]:
+def kalip_sirasi(olaylar: list[dict], ogrenilen: dict | None = None,
+                 simdi: datetime | None = None) -> list[str]:
     """Sıradaki video için kalıp öncelik sırası (deterministik).
 
-    - Son seçilen kalıp listede YOKTUR (aynı kalıp üst üste gelmez).
-    - "gore" yalnız son 3 başlığın hiçbirinde "göre" yoksa listeye girer (≤ 4'te 1 = %25).
+    - Son seçilen kalıp listede YOKTUR (aynı kalıp üst üste gelmez) — "gore" hariç:
+      o en çok 2 kez art arda gelir (3. kez yasak).
+    - 19 Ara (denetim): "gore" payı son GORE_PENCERE seçimde GORE_HEDEF'in (%44)
+      altındaysa sıranın BAŞINA, GORE_TAVAN'ın (%50) üstündeyse listeden çıkar.
     - Sıra: son 12 seçimde en az kullanılan → en uzun süredir kullanılmayan → taban sıra.
     - ogrenilen = {kalip: medyan izlenme} verilirse (pattern_detector'ın TAZE çıktısı)
       taban sıra ölçülen medyana göre dizilir; kurallar aynen geçerlidir.
     """
     # olaylari_yukle her VİDEOYU tek olaya indirir (defter satırı + yayın başlığı birleşik):
     # kalip = haberci'nin seçtiği başlık kalıbı (defter yoksa yayın başlığının kalıbı).
+    # 19 Ara (denetim): video çıkmayan seçimler (3 saatte yayınla eşleşmeyen defter
+    # satırı) kalıp dizisinden çıkar; yoksa izleyicinin gördüğü dizide aynı kalıp 4 kez
+    # art arda gelebiliyordu (%25 arızalı benzetimde ölçüldü).
+    simdi = simdi or datetime.now(timezone.utc)
+    olaylar = [o for o in olaylar if not (o.get("zaman") and _yayinlanmadi(o, simdi))]
     dizi = [o["kalip"] for o in olaylar if o.get("kalip")][-12:]
     son = dizi[-1] if dizi else ""
     say = Counter(dizi)
     son_konum = {k: i for i, k in enumerate(dizi)}
-    gore_yasak = any(o.get("kalip") == "gore" or gore_mu(o.get("baslik", "")) for o in olaylar[-3:])
+    def _gore(o):
+        return o.get("kalip") == "gore" or gore_mu(o.get("baslik", ""))
+    secimler = [o for o in olaylar if o.get("kalip") or o.get("baslik")][-GORE_PENCERE:]
+    gore_payi = (sum(1 for o in secimler if _gore(o)) / len(secimler)) if secimler else 0.0
+    son_iki_gore = len(secimler) >= 2 and all(_gore(o) for o in secimler[-2:])
+    gore_yasak = son_iki_gore or gore_payi > GORE_TAVAN
+    gore_once = (not gore_yasak) and gore_payi < GORE_HEDEF
     taban = list(KALIPLAR)
     if ogrenilen:
         try:
@@ -514,7 +541,10 @@ def kalip_sirasi(olaylar: list[dict], ogrenilen: dict | None = None) -> list[str
         except (TypeError, ValueError):
             taban = list(KALIPLAR)
     sirali = sorted(taban, key=lambda k: (say.get(k, 0), son_konum.get(k, -1), taban.index(k)))
-    sirali = [k for k in sirali if k != son and not (k == "gore" and gore_yasak)]
+    sirali = [k for k in sirali if (k != son or k == "gore") and not (k == "gore" and gore_yasak)]
+    if gore_once and "gore" in sirali:
+        sirali.remove("gore")
+        sirali.insert(0, "gore")
     return sirali or [k for k in KALIPLAR if k not in (son, "gore")]
 
 
@@ -635,6 +665,17 @@ def olaylari_birlestir(olaylar: list[dict]) -> list[dict]:
 # ═════════════════════════════════════════════════════════════════════════════
 # 7) TEKRAR KURALLARI
 # ═════════════════════════════════════════════════════════════════════════════
+# İş zaman aşımı 35 dk (main.yml); 75 dk'da yayınla eşleşmemiş seçim bitmiş ve video
+# çıkmamış demektir. (3 saatlik eşleşme penceresi ayrı: o yayın kaydını bağlar.)
+YAYINSIZ_SURE = timedelta(minutes=75)
+
+
+def _yayinlanmadi(o: dict, simdi: datetime) -> bool:
+    """Defter olayı YAYINSIZ_SURE geçtiği halde hiçbir yayınla eşleşmediyse True."""
+    return (o.get("kaynak") == "defter" and not o.get("yayinlandi")
+            and simdi - o["zaman"] > YAYINSIZ_SURE)
+
+
 def engel(aday: dict, olaylar: list[dict], simdi: datetime, seviye: int = 0) -> str:
     """Aday konu geçmişle çakışıyorsa GEREKÇE döner, serbestse ''.
 
@@ -651,7 +692,19 @@ def engel(aday: dict, olaylar: list[dict], simdi: datetime, seviye: int = 0) -> 
     konu_pencere = 14 if seviye >= 2 else AYNI_KONU_GUN
     bugun = yerel_gun(simdi)
 
-    gecmis = [o for o in olaylar if o["zaman"] <= simdi]
+    # 19 Ara (denetim): video ÇIKMAYAN seçim (süre kapısı, hook reddi, kota, iptal) konu
+    # yakmasın. Defter satırı seçim anında yazılıyor; YAYINSIZ_SURE (75 dk) içinde bir
+    # yayınla eşleşmediyse 'yayınlanmadı' sayılır ve yalnız "aynı gün aynı tema"
+    # kuralında kalır (aynı gün aynı temayı yeniden denemek yine istenmez). Daha
+    # taze eşleşmemiş satır sürmekte olan koşudur, tam sayılır. (Benzetim: %25 arızalı
+    # 360 seçimin 96sı yayınlanmadı ve eski kural o 96 konuyu yine 30 gün kilitliyordu.)
+    gecmis = [o for o in olaylar if o["zaman"] <= simdi and not _yayinlanmadi(o, simdi)]
+    yanmayan = [o for o in olaylar if o["zaman"] <= simdi and _yayinlanmadi(o, simdi)]
+    bugun_ = yerel_gun(simdi)
+    for o in yanmayan:
+        ortak_ = temalar & set(o.get("temalar") or ())
+        if yerel_gun(o["zaman"]) == bugun_ and ortak_:
+            return f"aynı gün aynı tema ({'+'.join(sorted(ortak_))}; yayınlanmamış deneme)"
     if gecmis and dusunur and gecmis[-1].get("dusunur") == dusunur:
         return f"art arda aynı düşünür ({dusunur})"
     if dusunur and seviye == 0 and dusunur in DUSUNUR_MIN_SAAT:
@@ -710,7 +763,11 @@ def havuzdan_sec(havuz: list[dict], olaylar: list[dict], simdi: datetime,
     En iyi 4 aday arasından rastgele biri (her gün aynı sıra olmasın).
     """
     rng = rng or random.Random()
-    sira = kalip_sirasi(olaylar, (ogrenilen or {}).get("kalip"))
+    sira = kalip_sirasi(olaylar, (ogrenilen or {}).get("kalip"), simdi)
+    # 19 Ara (denetim): birebir aynı başlık bir daha yayınlanmaz (yukleyici zaten aynı
+    # başlığı reddedip Gemini'den yeni başlık istiyordu = +1 ana model çağrısı).
+    yayinlanan = {_baslik_anahtar(o.get("baslik", "")) for o in olaylar if o.get("baslik")}
+    yayinlanan |= _tum_yayin_basliklari()
     dusunur_agirlik = (ogrenilen or {}).get("dusunur") or {}
     bugun = yerel_gun(simdi)
     bugun_gelenek = Counter(o.get("gelenek") for o in olaylar
@@ -729,7 +786,11 @@ def havuzdan_sec(havuz: list[dict], olaylar: list[dict], simdi: datetime,
                 b = (k["basliklar"] or {}).get(kal)
                 if not b:
                     continue
-                if engel({"baslik": b, "dusunur": "", "temalar": ()}, olaylar, simdi, 2):
+                if _baslik_anahtar(b) in yayinlanan:
+                    continue
+                # 19 Ara (denetim): yakın-kopya başlık denetimi eskiden seviye 2 ile
+                # (30 gün) yapılıyordu; artık BENZER_BASLIK_GUN (60) — seviye 1.
+                if engel({"baslik": b, "dusunur": "", "temalar": ()}, olaylar, simdi, 1):
                     continue
                 secilen = (konum, kal, b)
                 break
@@ -744,6 +805,10 @@ def havuzdan_sec(havuz: list[dict], olaylar: list[dict], simdi: datetime,
                 + 1.5 * min(_gun_farki(simdi, olaylar,
                                        lambda o: bool(aday["temalar"] & set(o.get("temalar") or ()))), 14)
                 + 4 * (len(KALIPLAR) - konum)
+                # 19 Ara (denetim): "göre" hedefin altındaysa (kalip_sirasi onu başa
+                # aldıysa) o başlığı taşıyan konu belirgin öne geçsin; yoksa gelenek/
+                # düşünür puanları (≈100) 4'lük kalıp farkını eziyor ve pay %8'de kalıyordu.
+                + (GORE_AGIRLIK if (konum == 0 and kal == "gore") else 0)
                 + float(dusunur_agirlik.get(k["dusunur"], 0))
             )
             adaylar.append((puan, k["id"], k, kal, b))
@@ -769,6 +834,40 @@ def havuzdan_sec(havuz: list[dict], olaylar: list[dict], simdi: datetime,
                 "secim_seviyesi": seviye,
             }
     return None
+
+
+GORE_AGIRLIK = 45
+
+
+def _baslik_anahtar(b: str) -> str:
+    return re.sub(r"[\W_]+", "", tr_kucult(b or ""))
+
+
+_YAYIN_BASLIK_ONBELLEK: dict = {}
+
+
+def _tum_yayin_basliklari(yol: Path | None = None) -> set:
+    """yuklemeler.json'daki TÜM başlıklar (anahtar biçiminde). Hata → boş küme."""
+    y = yol or YUKLEMELER_DOSYASI
+    try:
+        mt = y.stat().st_mtime
+        if _YAYIN_BASLIK_ONBELLEK.get("k") == (str(y), mt):
+            return _YAYIN_BASLIK_ONBELLEK["v"]
+        d = json.loads(y.read_text(encoding="utf-8"))
+        kayit = d if isinstance(d, list) else d.get("yuklemeler", [])
+        v = {_baslik_anahtar(k.get("title", "")) for k in kayit if isinstance(k, dict) and k.get("title")}
+        _YAYIN_BASLIK_ONBELLEK.update(k=(str(y), mt), v=v)
+        return v
+    except (OSError, ValueError, AttributeError, TypeError):
+        return set()
+
+
+def havuz_durumu(havuz: list[dict], olaylar: list[dict], simdi: datetime, gun: int = 30) -> int:
+    """Son `gun` günde (yayınlanmış ya da sürmekte olan) kullanılmamış havuz konusu sayısı."""
+    kullanilan = {o.get("anahtar") for o in olaylar
+                  if o.get("anahtar") and timedelta(0) <= simdi - o["zaman"] <= timedelta(days=gun)
+                  and not _yayinlanmadi(o, simdi)}
+    return sum(1 for k in havuz if k.get("id") not in kullanilan)
 
 
 def dusunur_onerisi(olaylar: list[dict], simdi: datetime, adet: int = 3) -> list[tuple[str, str, str]]:

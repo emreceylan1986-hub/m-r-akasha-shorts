@@ -30,3 +30,9 @@ long_form_cikti/
 .basarili_yayin
 .ses_yedege_dustu
 .longform_kalite.json
+# 19 Ara (denetim): yeni çalışma anı bayrakları + atomik yazım geçici dosyaları
+.hook_ret
+.hook_ret_govde
+.yukleme_tamam
+.ig_belirtec_gecersiz
+*.json.tmp

@@ -17,6 +17,11 @@ on:
         type: choice
         options: ["false", "true"]
 
+# 19 Ara (denetim): varsayılan token yetkisi daraltıldı (iş yalnız repoyu okur; YouTube'a
+# token.json ile yazar, GitHub'a hiçbir şey yazmaz).
+permissions:
+  contents: read
+
 jobs:
   onar:
     runs-on: ubuntu-latest
@@ -37,11 +42,21 @@ jobs:
           KURU: ${{ github.event.inputs.kuru }}
         run: |
           # Girdi kabukta kod olarak yorumlanmasın: yalnız izinli karakterler geçer.
-          if ! printf '%s' "$VIDEOLAR" | grep -Eq '^[A-Za-z0-9_: -]+$'; then
+          # 19 Ara (denetim): grep satır satır bakıyordu → çok satırlı girdi ('abc\n*')
+          # doğrulamayı geçip tırnaksız $VIDEOLAR'da glob açılıyordu (dizindeki dosya adları
+          # argüman oldu). Artık tüm metin tek regex'le (yeni satır reddedilir), sözcükler
+          # diziye glob'suz okunur ve '-' ile başlayan sözcük reddedilir.
+          if ! [[ "$VIDEOLAR" =~ ^[A-Za-z0-9_:\ -]+$ ]]; then
             echo "Geçersiz girdi"; exit 1
           fi
+          set -f
+          read -r -a V <<< "$VIDEOLAR"
+          for s in "${V[@]}"; do
+            case "$s" in -*) echo "Geçersiz girdi (bayrak gibi sözcük: $s)"; exit 1 ;; esac
+          done
+          if [ "${#V[@]}" = "0" ]; then echo "Geçersiz girdi (boş)"; exit 1; fi
           if [ "$KURU" = "true" ]; then
-            python kapak_onar.py $VIDEOLAR --kuru
+            python kapak_onar.py "${V[@]}" --kuru
           else
-            python kapak_onar.py $VIDEOLAR
+            python kapak_onar.py "${V[@]}"
           fi

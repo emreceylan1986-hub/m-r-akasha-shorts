@@ -353,12 +353,25 @@ def jamendo_muzik_indir(arama: str, hedef_mp3: Path, client_id: str,
             if any(k in ad for k in MUZIK_KARA_LISTE):
                 continue
             lic = tr.get("licenses") or {}
+            # 19 Ara (denetim): KAPALI-VARSAYILAN lisans süzgeci. Ölçüm: 'licenses'
+            # alanı boş gelen parça ve ccsa=true (ShareAlike — videonun da aynı
+            # lisansla paylaşılmasını ister) parça SEÇİLİYORDU; d_e2e muzikli
+            # koşusunda BY-SA parça videoya döşendi. Artık: lisans sözlüğü yoksa
+            # ya da ccnc/ccnd anahtarı eksikse RED; ccsa=true RED; license_ccurl
+            # varsa yalnız '/licenses/by/' (CC BY) kabul.
+            if not isinstance(lic, dict) or "ccnc" not in lic or "ccnd" not in lic:
+                continue
             # ccnc=true → NonCommercial → monetize edilen kanalda KULLANILAMAZ
-            if str(lic.get("ccnc", "")).lower() == "true":
+            if str(lic.get("ccnc", "")).lower() != "false":
                 continue
             # 19 Ara: ccnd=true → NoDerivatives. Müziği videoya döşemek türev
             # eserdir; eskiden yalnız "tercih edilmiyordu", artık hiç seçilmez.
-            if str(lic.get("ccnd", "")).lower() == "true":
+            if str(lic.get("ccnd", "")).lower() != "false":
+                continue
+            if str(lic.get("ccsa", "")).lower() == "true":
+                continue
+            _url = str(tr.get("license_ccurl") or "").lower()
+            if _url and "/licenses/by/" not in _url:
                 continue
             if not (tr.get("audio") or tr.get("audiodownload")):
                 continue
@@ -879,6 +892,16 @@ def sahne_sorgulari_uret(senaryo: str, plan: list[dict]) -> tuple[list[str], str
     except Exception as _h:
         print(f"[montajci] sahne sorguları Gemini düştü ({str(_h)[:90]}) → niş yedek keyword",
               flush=True)
+    if not sorgular and n > 0:
+        # 19 Ara (denetim): Gemini tümden düşünce 1. (hook) sorgu da rastgele
+        # manzaraya düşüyordu ('starry night sky', 'golden abstract bokeh');
+        # istemin kuralı 'Query 1 = gerçek insan yakın planı, ASLA peyzaj' ve
+        # 17 Kas ölçümü (peyzaj açılışında gizlenme %67) ile çelişiyordu. Hook
+        # yedeği artık insan yakın planı havuzundan (ek çağrı yok).
+        try:
+            sorgular.append(_r.choice(gorsel_kaynak.ATMOSFER["insan"]))
+        except Exception:
+            pass
     if len(sorgular) != n:
         if sorgular:
             print(f"[montajci] {n} sorgu bekleniyordu, {len(sorgular)} geldi → "
@@ -897,26 +920,62 @@ def sahne_sorgulari_uret(senaryo: str, plan: list[dict]) -> tuple[list[str], str
 WIKIMEDIA_API = "https://commons.wikimedia.org/w/api.php"
 
 
+# 20 Ara (son doğrulama): bu koşuda indirilen, ATIF İSTEYEN Wikimedia görselleri.
+# Final MP4'ün yanına shorts_<damga>.atif.json olarak yazılır; yukleyici açıklamaya
+# ekler (P1 koşusu: CC BY 2.0 görsel videoda vardı, açıklamada atıf yoktu).
+# Kullanılmayan aday da listede olabilir: fazla atıf zararsız, eksik atıf lisans ihlali.
+_GORSEL_ATIFLAR: list = []
+
+
 def wikimedia_foto_indir(keyword: str, foto_hedef: Path) -> dict:
     """Wikimedia Commons'tan keyword için en alakalı portrait fotoğrafı indir."""
-    sonuc = istek_yap(
-        WIKIMEDIA_API,
-        params={
-            "action": "query",
-            "format": "json",
-            "generator": "search",
-            "gsrsearch": f"{keyword} filetype:bitmap",
-            "gsrnamespace": "6",
-            "gsrlimit": 20,   # 7 Eki: çözünürlük kapısı eklendi, havuz 8 ise hepsi elenebiliyor
-            "prop": "imageinfo",
-            "iiprop": "url|size|mime",
-            "iiurlwidth": "1080",
-        },
-        headers={"User-Agent": "MR-Studio-Montajci/1.0 (https://urunya.com)"},
-        timeout=ISTEK_ZAMAN_ASIMI,
-    )
-    sonuc.raise_for_status()
-    sayfalar = (sonuc.json().get("query") or {}).get("pages") or {}
+    # 19 Ara (denetim): Commons arama motoru yoğunken HTTP 200 + gövdede
+    # {'error': {'code': 'cirrussearch-too-busy-error'}} döndürüyor (canlı curl:
+    # 4 sorgunun 3'ü). Kod bunu 'foto yok' sanıp RuntimeError veriyordu (kos.py
+    # C: çıkış 4). Gövdedeki 'error' artık GEÇİCİ hata: 2,5 sn arayla en çok 2
+    # kez yeniden denenir. Lisans için iiprop'a extmetadata eklendi (aşağıda).
+    import time as _t
+    global _WIKI_ARDISIK_HATA
+    if _WIKI_ARDISIK_HATA >= WIKI_COKUK_ESIGI:
+        raise RuntimeError("Wikimedia bu koşuda yanıt vermiyor — atlandı")
+    veri: dict = {}
+    for _deneme in range(3):
+        try:
+            sonuc = istek_yap(
+                WIKIMEDIA_API,
+                params={
+                    "action": "query",
+                    "format": "json",
+                    "generator": "search",
+                    "gsrsearch": f"{keyword} filetype:bitmap",
+                    "gsrnamespace": "6",
+                    "gsrlimit": 20,   # 7 Eki: çözünürlük kapısı eklendi, havuz 8 ise hepsi elenebiliyor
+                    "prop": "imageinfo",
+                    "iiprop": "url|size|mime|extmetadata",
+                    "iiextmetadatafilter": "LicenseShortName|Artist|AttributionRequired",
+                    "iiurlwidth": "1080",
+                },
+                headers={"User-Agent": "MR-Studio-Montajci/1.0 (https://urunya.com)"},
+                timeout=ISTEK_ZAMAN_ASIMI,
+                )
+            sonuc.raise_for_status()
+        except requests.RequestException:
+            _WIKI_ARDISIK_HATA += 1
+            raise
+        _WIKI_ARDISIK_HATA = 0
+        veri = sonuc.json() or {}
+        hata = veri.get("error") if isinstance(veri, dict) else None
+        if not hata:
+            break
+        kod = str((hata or {}).get("code", "?"))
+        if _deneme < 2:
+            print(f"   ↳ Wikimedia geçici hata ({kod}) → 2,5 sn sonra yeniden "
+                  f"({_deneme + 1}/2)", flush=True)
+            _t.sleep(2.5)
+        else:
+            _WIKI_ARDISIK_HATA += 1
+            raise requests.HTTPError(f"Wikimedia API hatası: {kod}")
+    sayfalar = (veri.get("query") or {}).get("pages") or {}
     # 7 Eki — SEÇİM: ALAKA SIRASI ESAS, KALİTE KAPISI SÜZGEÇ.
     # Anahtar kelimeler Pexels için İNGİLİZCE üretiliyor; aynı kelime Wikimedia'ya
     # da gidiyor. Ölçüm ("Rumi", 20 sonuç): en alakalı 4 sonuç alakalı ama küçük
@@ -935,8 +994,13 @@ def wikimedia_foto_indir(keyword: str, foto_hedef: Path) -> dict:
         w, h = ii.get("width", 0), ii.get("height", 0)
         if not w or not h:
             continue
+        _em = ii.get("extmetadata") or {}
+        _lis = str((_em.get("LicenseShortName") or {}).get("value", "")).strip()
+        _atif = str((_em.get("AttributionRequired") or {}).get("value", "")).strip().lower()
         kayit = {"url": ii.get("thumburl") or ii.get("url"), "w": w, "h": h,
-                 "title": s_.get("title", "")}
+                 "title": s_.get("title", ""), "lisans": _lis,
+                 "atif_gerekli": _atif != "false",
+                 "yazar": re.sub(r"<[^>]+>", "", str((_em.get("Artist") or {}).get("value", "")))[:80]}
         ilk_alakali = ilk_alakali or kayit
         yeterli = (w >= ASGARI_GORSEL_GENISLIK and h >= ASGARI_GORSEL_YUKSEKLIK
                    if h > w else h >= HEDEF_YUKSEKLIK)
@@ -958,7 +1022,22 @@ def wikimedia_foto_indir(keyword: str, foto_hedef: Path) -> dict:
     with open(foto_hedef, "wb") as f:
         for parca in indirme.iter_content(chunk_size=1 << 15):
             f.write(parca)
-    return {"keyword": keyword, "url": aday["url"], "boyut": (aday["w"], aday["h"]), "kaynak": "wikimedia", "title": aday["title"]}
+    # 19 Ara (denetim): Commons görsellerinin çoğu atıf ister; açıklamaya atıf
+    # yazan kod (yayın paketi) yok. En azından görünür log + kayıt alanı.
+    if aday.get("atif_gerekli"):
+        try:
+            _k = {"title": str(aday.get("title", "")), "lisans": str(aday.get("lisans", "")),
+                  "yazar": str(aday.get("yazar", "")).strip()}
+            if _k not in _GORSEL_ATIFLAR:
+                _GORSEL_ATIFLAR.append(_k)
+        except Exception:
+            pass
+        print(f"   ↳ ⚠️ Wikimedia görseli ATIF İSTİYOR: '{aday['title'][:50]}' · "
+              f"{aday.get('lisans') or 'lisans ?'} · {aday.get('yazar') or 'yazar ?'}",
+              flush=True)
+    return {"keyword": keyword, "url": aday["url"], "boyut": (aday["w"], aday["h"]), "kaynak": "wikimedia", "title": aday["title"],
+            "lisans": aday.get("lisans", ""), "yazar": aday.get("yazar", ""),
+            "atif_gerekli": bool(aday.get("atif_gerekli"))}
 
 
 def foto_video_yap(foto: Path, hedef: Path, sure_sn: float, hareket: int = 0) -> None:
@@ -1085,6 +1164,46 @@ def _pexels_sonuc(basarili: bool) -> None:
 ADAY_YEDEK_BASINA = 2     # 2. tur: yedek sorgu başına aday
 VISION_AZAMI_KARE = 30    # tek vision çağrısındaki en çok kare
 
+# 19 Ara (denetim) — TEKRAR TAVANI + ARA KADEME + BİRLEŞTİRME.
+# Ölçüm (d_e2e_tek.py): vision yalnız 1 sorguyu onaylayınca 8 slotun 7'si aynı
+# 8 sn'lik klibin 2,0-3,4 sn ofsetli AYNALI kopyasıyla doluyordu (ters yazı:
+# '80K'); qc_iki_onay'da 2 klip 4'er kez. Artık bir onaylı klip en çok
+# VERICI_AZAMI kez başka slota verilir, aynalama (hflip) YOK; önce puanı
+# ARA_KADEME_ESIK..eşik arası aday ('would not confuse the viewer'), sonra boş
+# slot komşu klibe katılır (daha az ama daha uzun kesme), en son tekrar.
+ARA_KADEME_ESIK = 4
+VERICI_AZAMI = 2
+BIRLESIK_AZAMI_SN = 9.0
+# 19 Ara (denetim) — AĞ BÜTÇESİ. Ölçüm (d_butce.py, sanal saat): arama API'si
+# yanıt verip önizleme + video CDN'i asılı kalınca bekleme 191 dk'ya çıkıyordu
+# (iş zaman aşımı 35 dk). Klip toplamanın toplam ağ süresi tavanı; aşılınca
+# eldeki kliplerle devam edilir (boş slotlar 4. adımla dolar).
+AG_BUTCE_SN = 480
+INDIRME_ZAMAN_ASIMI_CIFT = (10, 45)   # (bağlantı, okuma) — aday indirmesi
+INDIRME_AZAMI_SN = 150                # tek indirmenin toplam süresi
+_AG_BITIS: float | None = None
+# 19 Ara (denetim): toplu turda vision yok saptanırsa eski tek-kare QC de denenmez
+_VISION_YOK = False
+VISION_KLIP_TAVANI = 1                # eski tek-klip yolunda klip başına en çok vision
+HOOK_HAREKET_ESIK = 0.25              # ardışık kare farkı YAVG (durağan kare ≈0,00)
+
+
+# Art arda bu kadar indirme ağ hatası (zaman aşımı / bağlantı kopması) = video
+# CDN'i bu koşuda çökük; kalan indirmeler beklemeden atlanır (eski yol dahil).
+INDIRME_COKUK_ESIGI = 3
+_INDIRME_ARDISIK_HATA = 0
+WIKI_COKUK_ESIGI = 2
+_WIKI_ARDISIK_HATA = 0
+
+
+def _saat() -> float:
+    import time as _t
+    return _t.monotonic()
+
+
+def _ag_butcesi_bitti() -> bool:
+    return _AG_BITIS is not None and _saat() > _AG_BITIS
+
 
 def _gorsel_qc_gecer_mi(klip_yolu: Path, keyword: str, baslik: str = "",
                         esik: int = QC_ESIK_DIGER) -> bool:
@@ -1149,7 +1268,7 @@ def gemini_gorsel_uret(keyword: str, hedef_png: Path, baslik: str = "") -> bool:
 
 
 def gorsel_kaynak_indir(keyword: str, hedef: Path, sure_sn: float, api_key: str,
-                         baslik: str = "", sira: int = 0) -> dict:
+                         baslik: str = "", sira: int = 0, vision: bool = True) -> dict:
     """
     TEK KLİP yolu (ESKİ YOL — trailer ve toplu yol çökerse yedek).
     Önce Pexels video; başarısız olursa Wikimedia foto → Ken Burns video.
@@ -1159,7 +1278,15 @@ def gorsel_kaynak_indir(keyword: str, hedef: Path, sure_sn: float, api_key: str,
     19 Ara — sıra değişti: QC reddinde artık aynı sorgunun SIRADAKİ Pexels adayı,
     sonra sadeleştirilmiş sorgu, sonra konuya uygun atmosfer sorgusu denenir;
     AI görsel ve Wikimedia bayrakla kapalı (bkz AI_GORSEL_ACIK / WIKIMEDIA_ACIK).
+
+    19 Ara (denetim) — VISION TAVANI. Deneme listesi 4'e çıkınca eski yol klip
+    başına 4 tek-kare vision çağrısına kadar gidiyordu (ölçüm qc_hepsi_red:
+    'vision=3 kare=[16, 14, 0]', yeni yol tümden düşerse 12'ye kadar). Artık
+    klip başına en çok VISION_KLIP_TAVANI çağrı; `vision=False` (toplu turda
+    vision yok saptandı) ise hiç çağrı yok. Hak bitince aday 'QC ölçülemedi'
+    olarak kabul edilir (toplu yoldaki kota-yok davranışıyla aynı).
     """
+    qc_hakki = VISION_KLIP_TAVANI if (vision and not _VISION_YOK) else 0
     # 1. Pexels deneme (QC ile)
     pexels_bilgi = None
     _esik = QC_ESIK_HOOK if sira == 1 else QC_ESIK_DIGER
@@ -1186,6 +1313,12 @@ def gorsel_kaynak_indir(keyword: str, hedef: Path, sure_sn: float, api_key: str,
         except RuntimeError as e:
             print(f"   ↳ Pexels '{_sorgu}' bulunamadı ({str(e)[:80]}) → sıradaki yedek")
             continue
+        if hedef.exists() and qc_hakki <= 0:
+            _bilgi = dict(_bilgi)
+            _bilgi["qc_olculmedi"] = True
+            print(f"   ↳ '{_sorgu}': vision hakkı yok → QC ölçülmeden kabul", flush=True)
+            return _bilgi
+        qc_hakki -= 1
         if hedef.exists() and _gorsel_qc_gecer_mi(hedef, _sorgu, baslik, _esik):
             return _bilgi
         print(f"   ↳ Pexels '{_sorgu}' konuyla eşleşmedi (QC red) — sıradaki aday/sorgu denenecek")
@@ -1242,13 +1375,39 @@ def gorsel_kaynak_indir(keyword: str, hedef: Path, sure_sn: float, api_key: str,
 
 
 def _aday_indir(aday: dict, hedef: Path) -> None:
-    indirme = istek_yap(aday["link"], stream=True, timeout=INDIRME_ZAMAN_ASIMI)
-    indirme.raise_for_status()
-    with open(hedef, "wb") as f:
-        for parca in indirme.iter_content(chunk_size=1 << 15):
-            f.write(parca)
+    # 19 Ara (denetim): (1) bekleme tavanı — eskiden aday başına 4×90 sn + 21 sn
+    # bekleme, tavansız; şimdi 2 deneme, (10, 45) sn bağlantı/okuma, tek indirme
+    # en çok INDIRME_AZAMI_SN. (2) İndirilen dosya VİDEO mu: eskiden yalnız boyuta
+    # bakılıyordu; 60 KB çöp dosya kabul edilip 5. adımda 'moov atom not found'
+    # ile koşuyu çıkış 4'le düşürüyordu (d_e2e_bozuk.py cop). Okunamayan dosya =
+    # RuntimeError → çağıranın 'sıradaki aday' döngüsü devreye girer.
+    global _INDIRME_ARDISIK_HATA
+    if _INDIRME_ARDISIK_HATA >= INDIRME_COKUK_ESIGI:
+        raise RuntimeError(f"video indirmesi bu koşuda art arda {INDIRME_COKUK_ESIGI} kez "
+                           f"ağ hatası verdi — atlandı: {aday.get('kimlik')}")
+    bas = _saat()
+    try:
+        indirme = istek_yap(aday["link"], stream=True, timeout=INDIRME_ZAMAN_ASIMI_CIFT,
+                            _denemeler=2)
+        indirme.raise_for_status()
+        with open(hedef, "wb") as f:
+            for parca in indirme.iter_content(chunk_size=1 << 15):
+                f.write(parca)
+                if _saat() - bas > INDIRME_AZAMI_SN:
+                    raise requests.Timeout(f"indirme {INDIRME_AZAMI_SN} sn'yi aştı: "
+                                           f"{aday.get('kimlik')}")
+    except (requests.Timeout, requests.ConnectionError,
+            requests.exceptions.ChunkedEncodingError):
+        _INDIRME_ARDISIK_HATA += 1
+        if _INDIRME_ARDISIK_HATA == INDIRME_COKUK_ESIGI:
+            print(f"   ↳ ⚠️ video indirmesi art arda {INDIRME_COKUK_ESIGI} kez ağ hatası "
+                  f"verdi → bu koşuda kalan indirmeler atlanıyor", flush=True)
+        raise
+    _INDIRME_ARDISIK_HATA = 0
     if not hedef.exists() or hedef.stat().st_size < 20_000:
         raise RuntimeError(f"indirilen klip boş/çok küçük: {aday.get('kimlik')}")
+    if _video_suresi(hedef) < 0.5:
+        raise RuntimeError(f"indirilen dosya okunabilir video değil: {aday.get('kimlik')}")
 
 
 def pexels_video_indir(keyword: str, hedef: Path, api_key: str,
@@ -1335,6 +1494,10 @@ def _adaylari_hazirla(sorgu: str, slot: dict, sira: int, api_key: str,
     seçilmiş / karanlık çıkmış); işlev yeni adayları bu kümeye ekler."""
     if _pexels_cokuk():
         return []
+    if _ag_butcesi_bitti():
+        # 19 Ara (denetim): toplam ağ süresi tavanı aşıldı → yeni aday aranmaz
+        print(f"   ↳ ağ bütçesi ({AG_BUTCE_SN} sn) doldu → '{sorgu}' aranmadı", flush=True)
+        return []
     try:
         ham = gorsel_kaynak.pexels_adaylar(sorgu, api_key, istek_yap, ISTEK_ZAMAN_ASIMI)
         _pexels_sonuc(True)
@@ -1420,8 +1583,27 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
       5) QC'nin reddettiği klip — yalnız videoda hiç onaylı klip yoksa.
       6) Hiçbir şey yoksa eski tek-klip yolu (Wikimedia son çare dahil).
     Vision çağrısı: video başına en çok 2 (eskiden klip başına 1 = 3, artı AI
-    görsel denemeleri)."""
+    görsel denemeleri).
+
+    19 Ara (denetim) — 4. adım kademelendi (bkz. VERICI_AZAMI notu):
+      4a) onaylı klibin HİÇ GÖSTERİLMEMİŞ bölümü (verici başına 1, komşu olmayan
+          slota, aynalama yok);
+      4b) ara kademe: puanı ARA_KADEME_ESIK..eşik arası aday;
+      4c) boş slot komşu klibe KATILIR (plan ve sorgular YERİNDE kısalır);
+      4d) tekrar: önce verici başına VERICI_AZAMI, sonra tavansız; aynalama yok,
+          'tekrar' alanı + log özeti.
+    Ayrıca: 6. adım slot başına korunur (düşen slot başarılı slottan dolar),
+    toplam ağ süresi AG_BUTCE_SN, sonunda HOOK SEÇİMİ (_hook_klibi_sec).
+    DİKKAT: `plan` ve `sorgular` birleştirmede yerinde değişebilir."""
     import gorsel_qc  # noqa: F401  (yoksa burada patlasın → çağıran eski yola düşer)
+    global _AG_BITIS, _VISION_YOK, _INDIRME_ARDISIK_HATA, _WIKI_ARDISIK_HATA
+    _AG_BITIS = _saat() + AG_BUTCE_SN
+    _VISION_YOK = False
+    _INDIRME_ARDISIK_HATA = _WIKI_ARDISIK_HATA = 0
+    try:
+        gorsel_kaynak.onizleme_sifirla()
+    except Exception:
+        pass
     n = len(plan)
     hafiza = gorsel_kaynak.hafiza_oku()
     gorulen: set[str] = set()
@@ -1441,6 +1623,7 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
     # Kareli aday vardı ama hiçbiri puanlanamadı = vision bu koşuda yok (kota /
     # anahtar). 2. turda yeniden denemek kota + bekleme israfı → denenmez.
     vision_yok = (not tur1_olculdu) and any(a.get("kare") for a in duz)
+    _VISION_YOK = vision_yok
 
     secim: list[dict | None] = [None] * n
     onayli: list[bool] = [False] * n
@@ -1497,6 +1680,10 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
     # --- indirme -------------------------------------------------------------
     sonuc: list[dict | None] = [None] * n
     for i in range(n):
+        if _ag_butcesi_bitti() and any(sonuc):
+            print(f"   ↳ ağ bütçesi doldu → #{i + 1} indirilmedi (boş slot 4. adımla dolacak)",
+                  flush=True)
+            continue
         ham = GECICI_KLASOR / f"ham_{damga}_{i + 1}.mp4"
         siradakiler = [secim[i]] if secim[i] is not None else []
         # seçilen inmezse/çok karanlıksa: aynı slotun eşiği geçen diğer adayları
@@ -1520,6 +1707,7 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
             gorsel_kaynak.video_ici_isaretle(aday["kimlik"])
             sonuc[i] = {
                 "yol": ham, "ofset": 0.0, "ayna": False, "foto": False, "qc_red": False,
+                "parlaklik": parlak,
                 "kimlik": aday["kimlik"], "skor": aday.get("skor"), "sorgu": aday["sorgu"],
                 "boyut": aday.get("boyut", ("?", "?")), "kaynak_sure": aday.get("sure") or 0.0,
                 "kaynak": (f"Pexels · {aday.get('yazar', '?')}"
@@ -1560,41 +1748,142 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
             except Exception as e:
                 print(f"   ↳ Wikimedia '{sorgular[i]}' de fail ({str(e)[:70]})", flush=True)
 
-    # 4) Onaylı bir klibin FARKLI bölümü
-    kullanim: dict[int, float] = {}     # verici slot → şimdiye dek kullanılan son saniye
-    for i in [j for j in range(n) if sonuc[j] is None]:
-        vericiler = [j for j in range(n)
-                     if sonuc[j] is not None and not sonuc[j]["foto"]
-                     and not sonuc[j]["qc_red"] and sonuc[j].get("verici") is None]
-        if not vericiler:
-            break
+    # 4) Onaylı bir klibin bölümleri — 19 Ara (denetim): KADEMELİ.
+    # (Eski kural, tarihçe için: sınırsız verici; bölüm yetmezse 'kısmen örtüşür
+    #  → aynala', klip kısaysa 'aynı bölüm, aynalı'. Ölçüm d_e2e_tek.py: 7 slot
+    #  aynı klibin aynalı kopyası, yazılar ters.)
+    def _gercek(k) -> bool:
+        return isinstance(k, dict) and "yol" in k
+
+    def _onayli_verici(j: int) -> bool:
+        k = sonuc[j]
+        return (_gercek(k) and not k.get("foto") and not k.get("qc_red")
+                and k.get("verici") is None and not k.get("ara_kademe"))
+
+    kullanim: dict[int, float] = {}     # verici slot → gösterilen son saniye
+    verilen: dict[int, int] = {}        # verici slot → kaç slota verildi
+    baslangiclar: dict[int, list[float]] = {}   # verici → kullanılan bölüm başları
+
+    def _uzak_ofset(j: int, gerek: float) -> float:
+        """Tekrar zorunluysa: daha önce kullanılan bölüm başlarından EN UZAK ofset
+        (aynı 2-3 sn'lik parçanın art arda gelmesi yerine klibin farklı yerleri)."""
+        ust = max(0.0, _kaynak_sure(j) - gerek - 0.1)
+        kullanilan = baslangiclar.get(j, [float(sonuc[j].get("ofset") or 0.0)])
+        adaylar_o = [round(x * 0.25, 2) for x in range(int(ust / 0.25) + 1)] or [0.0]
+        return max(adaylar_o, key=lambda o: min(abs(o - u) for u in kullanilan))
+
+    def _kaynak_sure(j: int) -> float:
+        if not sonuc[j].get("kaynak_sure"):
+            sonuc[j]["kaynak_sure"] = _video_suresi(sonuc[j]["yol"])
+        return float(sonuc[j]["kaynak_sure"] or 0.0)
+
+    def _kullanilan(j: int) -> float:
+        return kullanim.get(j, float(sonuc[j].get("ofset") or 0.0) + plan[j]["sure"] + CROSSFADE_SN)
+
+    def _bos_bolum(j: int) -> float:
+        return _kaynak_sure(j) - _kullanilan(j)
+
+    def _verici_kayit(i: int, j: int, ofset: float, tekrar: int) -> None:
         gerek = plan[i]["sure"] + CROSSFADE_SN
-
-        def _bos_sure(j: int) -> float:
-            kaynak = sonuc[j]["kaynak_sure"] or _video_suresi(sonuc[j]["yol"])
-            sonuc[j]["kaynak_sure"] = kaynak
-            return kaynak - kullanim.get(j, plan[j]["sure"] + CROSSFADE_SN)
-
-        # komşu olmayan + en çok kullanılmamış süresi olan verici
-        j = max(vericiler, key=lambda v: (abs(v - i) > 1, _bos_sure(v)))
-        kaynak_sure = sonuc[j]["kaynak_sure"]
-        kullanilan = kullanim.get(j, plan[j]["sure"] + CROSSFADE_SN)
-        if kaynak_sure - kullanilan >= gerek + 0.3:
-            ofset, ayna = kullanilan + 0.3, False       # hiç gösterilmemiş bölüm
-        elif kaynak_sure >= gerek + 1.0:
-            ofset, ayna = max(0.5, kaynak_sure - gerek - 0.1), True   # kısmen örtüşür → aynala
-        else:
-            ofset, ayna = 0.0, True                      # klip çok kısa → aynı bölüm, aynalı
-        kullanim[j] = ofset + gerek
-        sonuc[i] = {**sonuc[j], "ofset": round(ofset, 2), "ayna": ayna, "verici": j,
-                    "skor": None, "sorgu": sorgular[i],
-                    "kaynak": (f"onaylı #{j + 1} klibinin farklı bölümü "
-                               f"({ofset:.1f}. sn{', aynalı' if ayna else ''})")}
+        verilen[j] = verilen.get(j, 0) + 1
+        sonuc[j]["verildi"] = verilen[j]
+        baslangiclar.setdefault(j, [float(sonuc[j].get("ofset") or 0.0)]).append(ofset)
+        kullanim[j] = max(_kullanilan(j), ofset + gerek)
+        sonuc[i] = {**sonuc[j], "ofset": round(ofset, 2), "ayna": False, "verici": j,
+                    "skor": None, "sorgu": sorgular[i], "tekrar": tekrar, "verildi": 0,
+                    "kaynak": (f"onaylı #{j + 1} klibinin "
+                               + ("TEKRARI" if tekrar else "gösterilmemiş bölümü")
+                               + f" ({ofset:.1f}. sn)")}
         print(f"   ↳ #{i + 1} '{sorgular[i]}' için uygun klip yok → {sonuc[i]['kaynak']}",
               flush=True)
 
+    # 4a) hiç gösterilmemiş bölüm: verici başına 1, komşu olmayan slota
+    for i in [j for j in range(n) if sonuc[j] is None]:
+        gerek = plan[i]["sure"] + CROSSFADE_SN
+        vericiler = [j for j in range(n) if _onayli_verici(j) and verilen.get(j, 0) < 1
+                     and abs(j - i) > 1 and _bos_bolum(j) >= gerek + 0.3]
+        if vericiler:
+            j = max(vericiler, key=_bos_bolum)
+            _verici_kayit(i, j, _kullanilan(j) + 0.3, 0)
+
+    # 4b) ara kademe: kendi cümlesine göre puanı ARA_KADEME_ESIK..eşik arası aday
+    for i in [j for j in range(n) if sonuc[j] is None]:
+        if _ag_butcesi_bitti():
+            break
+        ham = GECICI_KLASOR / f"ham_{damga}_{i + 1}.mp4"
+        ara = sorted((a for a in tur1[i] + tur2.get(i, [])
+                      if a["kimlik"] not in alinan and a.get("skor") is not None
+                      and ARA_KADEME_ESIK <= a["skor"] < esikler[i]),
+                     key=lambda a: -a["skor"])
+        for aday in ara:
+            try:
+                _aday_indir(aday, ham)
+            except (requests.RequestException, RuntimeError, OSError) as e:
+                print(f"   ↳ #{i + 1} ara kademe indirilemedi ({str(e)[:60]})", flush=True)
+                continue
+            parlak = _klip_parlaklik(ham)
+            if 0 <= parlak < ADAY_KARANLIK_RED * 0.75:
+                continue
+            alinan.add(aday["kimlik"])
+            gorsel_kaynak.video_ici_isaretle(aday["kimlik"])
+            sonuc[i] = {
+                "yol": ham, "ofset": 0.0, "ayna": False, "foto": False, "qc_red": False,
+                "ara_kademe": True, "parlaklik": parlak,
+                "kimlik": aday["kimlik"], "skor": aday.get("skor"), "sorgu": aday["sorgu"],
+                "boyut": aday.get("boyut", ("?", "?")), "kaynak_sure": aday.get("sure") or 0.0,
+                "kaynak": f"Pexels · {aday.get('yazar', '?')} (ara kademe, QC {aday['skor']}/10)",
+            }
+            print(f"   ↳ #{i + 1} ara kademe aday kullanıldı (QC {aday['skor']}/10, "
+                  f"'{aday['sorgu']}')", flush=True)
+            break
+
+    # 4c) birleştirme: boş slot komşu (kendi klibi olan) slota katılır →
+    #     daha az ama daha uzun kesme. Hook slotu (0) birleşmez / büyütülmez.
+    birlesme: list[tuple[int, int]] = []
+    emici: set[int] = set()
+    for i in [j for j in range(n) if sonuc[j] is None]:
+        if i == 0:
+            continue
+        for j in (i - 1, i + 1):
+            if not (1 <= j < n) or j in emici or not _gercek(sonuc[j]):
+                continue
+            k = sonuc[j]
+            if (k.get("foto") or k.get("verici") is not None or verilen.get(j, 0)
+                    or k.get("tekrar")):
+                continue
+            yeni = plan[j]["sure"] + plan[i]["sure"]
+            if yeni > BIRLESIK_AZAMI_SN:
+                continue
+            if _kaynak_sure(j) - float(k.get("ofset") or 0.0) < yeni + CROSSFADE_SN:
+                continue
+            birlesme.append((i, j))
+            emici.add(j)
+            sonuc[i] = {"birlesik": j}
+            print(f"   ↳ #{i + 1} için uygun klip yok → #{j + 1} klibine katıldı "
+                  f"(tek kesme {yeni:.1f} sn)", flush=True)
+            break
+
+    # 4d) tekrar: önce verici başına VERICI_AZAMI, sonra tavansız (QC-red yalnız
+    #     hiç onaylı klip yoksa kalsın diye). Aynalama YOK; 'tekrar' kaydedilir.
+    for tavanli in (True, False):
+        for i in [j for j in range(n) if sonuc[j] is None]:
+            vericiler = [j for j in range(n) if _onayli_verici(j)
+                         and (not tavanli or verilen.get(j, 0) < VERICI_AZAMI)]
+            if not vericiler:
+                break
+            uzak = [j for j in vericiler if abs(j - i) > 1] or vericiler
+            j = max(uzak, key=lambda v: (-verilen.get(v, 0), _bos_bolum(v)))
+            gerek = plan[i]["sure"] + CROSSFADE_SN
+            kaynak_sure, kull = _kaynak_sure(j), _kullanilan(j)
+            if kaynak_sure - kull >= gerek + 0.3:
+                _verici_kayit(i, j, kull + 0.3, 0)
+            else:
+                _verici_kayit(i, j, _uzak_ofset(j, gerek), verilen.get(j, 0) + 1)
+
     # 5) QC-red klip — yalnız hiç onaylı klip yoksa buraya kalır
     for i in [j for j in range(n) if sonuc[j] is None]:
+        if _ag_butcesi_bitti() and any(_gercek(k) for k in sonuc):
+            break
         ham = GECICI_KLASOR / f"ham_{damga}_{i + 1}.mp4"
         redler = sorted((a for a in tur1[i] + tur2.get(i, []) if a["kimlik"] not in alinan),
                         key=lambda a: -(a.get("skor") or 0))
@@ -1616,10 +1905,26 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
 
     # 6) Hâlâ boş slot: eski tek-klip yolu (Pexels'e hiç ulaşılamadıysa
     #    Wikimedia son çare burada; o da olmazsa eskisi gibi RuntimeError).
+    # 19 Ara (denetim): SLOT BAŞINA korunur. Eskiden ilk slotun hatası (ör.
+    # Wikimedia 'too busy') tüm klipleri_topla'yı düşürüyor, başarılı slotlar da
+    # kayboluyordu (kos.py C: çıkış 4). Düşen slot başarılı bir slotun klibiyle
+    # dolar; yalnız HİÇ slot dolmazsa RuntimeError.
+    dusen: list[int] = []
+    son_hata: Exception | None = None
     for i in [j for j in range(n) if sonuc[j] is None]:
         ham = GECICI_KLASOR / f"ham_{damga}_{i + 1}.mp4"
-        bilgi = gorsel_kaynak_indir(sorgular[i], ham, plan[i]["sure"] + CROSSFADE_SN,
-                                    api_key, baslik=plan[i].get("cumle", ""), sira=i + 1)
+        if _ag_butcesi_bitti() and any(_gercek(k) for k in sonuc):
+            dusen.append(i)
+            continue
+        try:
+            bilgi = gorsel_kaynak_indir(sorgular[i], ham, plan[i]["sure"] + CROSSFADE_SN,
+                                        api_key, baslik=plan[i].get("cumle", ""), sira=i + 1,
+                                        vision=not _VISION_YOK)
+        except Exception as e:
+            print(f"   ↳ #{i + 1} eski tek-klip yolu da düştü ({str(e)[:90]})", flush=True)
+            dusen.append(i)
+            son_hata = e
+            continue
         kaynak = str(bilgi.get("fotograf", "?"))
         sonuc[i] = {"yol": ham, "ofset": 0.0, "ayna": False,
                     "foto": kaynak.startswith(("Wikimedia:", "AI-Gemini:")),
@@ -1627,7 +1932,133 @@ def klipleri_topla(plan: list[dict], sorgular: list[str], api_key: str,
                     "kimlik": bilgi.get("kimlik"), "skor": None, "sorgu": sorgular[i],
                     "boyut": bilgi.get("boyut", ("?", "?")),
                     "kaynak_sure": bilgi.get("sure") or 0.0, "kaynak": kaynak}
+    if dusen:
+        dolu = [j for j in range(n) if _gercek(sonuc[j]) and sonuc[j].get("verici") is None]
+        if not dolu:
+            raise son_hata if isinstance(son_hata, RuntimeError) else RuntimeError(
+                f"hiçbir slot için klip bulunamadı ({str(son_hata)[:120]})")
+        for i in dusen:
+            uzak = [j for j in dolu if abs(j - i) > 1] or dolu
+            j = min(uzak, key=lambda v: (verilen.get(v, 0), abs(v - i)))
+            gerek = plan[i]["sure"] + CROSSFADE_SN
+            kaynak_sure, kull = _kaynak_sure(j), _kullanilan(j)
+            if kaynak_sure - kull >= gerek + 0.3:
+                _verici_kayit(i, j, kull + 0.3, 0)
+            else:
+                _verici_kayit(i, j, _uzak_ofset(j, gerek), verilen.get(j, 0) + 1)
+
+    # 7) Birleştirmeleri uygula: plan / sorgular / sonuç YERİNDE kısalır
+    if birlesme:
+        katil = dict(birlesme)                  # boş slot → emici slot
+        eski_yeni: dict[int, int] = {}
+        yeni_plan, yeni_sorgu, yeni_sonuc = [], [], []
+        for k in range(n):
+            if k in katil:
+                continue
+            p_ = dict(plan[k])
+            for i, j in birlesme:
+                if j == k:
+                    p_["bas"] = round(min(p_["bas"], plan[i]["bas"]), 3)
+                    p_["bit"] = round(max(p_["bit"], plan[i]["bit"]), 3)
+                    p_["sure"] = round(p_["bit"] - p_["bas"], 3)
+                    ilk, ikinci = (plan[i], p_) if i < k else (p_, plan[i])
+                    p_["metin"] = " ".join(x for x in (ilk.get("metin"), ikinci.get("metin")) if x)
+            eski_yeni[k] = len(yeni_plan)
+            yeni_plan.append(p_)
+            yeni_sorgu.append(sorgular[k])
+            yeni_sonuc.append(sonuc[k])
+        for k in yeni_sonuc:
+            if k.get("verici") is not None:
+                k["verici"] = eski_yeni.get(k["verici"], k["verici"])
+        plan[:] = yeni_plan
+        sorgular[:] = yeni_sorgu
+        sonuc = yeni_sonuc
+        n = len(plan)
+        _alt(f"Birleştirme: {len(birlesme)} boş slot komşu klibe katıldı → {n} klip")
+
+    # 8) HOOK SEÇİMİ (yönetici kararı, ek Gemini çağrısı YOK)
+    try:
+        _hook_klibi_sec(sonuc)
+    except Exception as h:
+        print(f"   ↳ hook seçimi atlandı ({str(h)[:80]})", flush=True)
+
+    _tekrar = sum(1 for k in sonuc if k.get("tekrar"))
+    _bolum = sum(1 for k in sonuc if k.get("verici") is not None and not k.get("tekrar"))
+    _ara = sum(1 for k in sonuc if k.get("ara_kademe"))
+    _alt(f"Klip özeti: {n} klip · özgün {n - _tekrar - _bolum} · aynı klibin gösterilmemiş "
+         f"bölümü {_bolum} · TEKRAR {_tekrar} · ara kademe {_ara} · birleştirme {len(birlesme)}")
     return sonuc  # type: ignore[return-value]
+
+
+def _klip_hareket(klip: Path, baslangic: float = 0.0, sure: float = 2.0) -> float:
+    """19 Ara (denetim): ardışık kare farkının ortalama YAVG'si (0-255).
+    Durağan kare ≈0,00; ölçülen hareketli test klipleri 0,5-24. Ölçülemezse -1."""
+    try:
+        sonuc = subprocess.run(
+            [FFMPEG, "-hide_banner", "-loglevel", "info",
+             *(["-ss", f"{baslangic:.2f}"] if baslangic > 0.05 else []),
+             "-t", f"{sure:.1f}", "-i", str(klip), "-vf",
+             "scale=160:-2,format=gray,tblend=all_mode=difference,signalstats,"
+             "metadata=print:key=lavfi.signalstats.YAVG",
+             "-f", "null", "-"],
+            capture_output=True, text=True, timeout=60)
+        degerler = [float(p.split("=")[1]) for p in sonuc.stderr.split()
+                    if p.startswith("lavfi.signalstats.YAVG=")]
+        return sum(degerler) / len(degerler) if degerler else -1.0
+    except Exception:
+        return -1.0
+
+
+def _hook_klibi_sec(sonuc: list[dict]) -> None:
+    """19 Ara (denetim) — YÖNETİCİ KARARI: ilk klip, EN YÜKSEK puanlı + hareketli
+    + aydınlık özgün klip olsun (hook QC reddi videoyu yayından atıyor; günde
+    en çok 2). Puanlar toplu vision'dan zaten var → ek Gemini çağrısı yok.
+    Nitelik: parlaklık ≥ HOOK_PARLAKLIK_TABANI ve hareket ≥ HOOK_HAREKET_ESIK.
+    Mevcut ilk klip nitelikliyse ve puanı en iyiden düşük değilse yerinde kalır
+    (anlatıyla eşleşme korunur). Başka slota bölüm vermiş klip taşınmaz
+    (taşınırsa bölümler örtüşür)."""
+    if not sonuc:
+        return
+
+    def _ozgun(k) -> bool:
+        return (isinstance(k, dict) and "yol" in k and not k.get("foto")
+                and not k.get("qc_red") and k.get("verici") is None and not k.get("tekrar"))
+
+    nitelikli: list[int] = []
+    for i, k in enumerate(sonuc):
+        if not _ozgun(k):
+            continue
+        ofset = float(k.get("ofset") or 0.0)
+        if k.get("parlaklik") is None or ofset > 0.05:
+            k["parlaklik"] = _klip_parlaklik(k["yol"], baslangic=ofset)
+        k["hareket"] = _klip_hareket(k["yol"], baslangic=ofset)
+        if k["parlaklik"] >= HOOK_PARLAKLIK_TABANI and k["hareket"] >= HOOK_HAREKET_ESIK:
+            nitelikli.append(i)
+    if not nitelikli:
+        _alt("Hook seçimi: aydınlık + hareketli özgün klip yok → ilk klip yerinde")
+        return
+
+    def _anahtar(i: int):
+        s_ = sonuc[i].get("skor")
+        return (s_ if s_ is not None else -1, sonuc[i]["hareket"])
+
+    en_iyi = max(nitelikli, key=_anahtar)
+    if en_iyi == 0:
+        _alt(f"Hook seçimi: ilk klip zaten en iyi (QC {sonuc[0].get('skor')}, parlaklık "
+             f"{sonuc[0]['parlaklik']:.0f}, hareket {sonuc[0]['hareket']:.2f})")
+        return
+    if 0 in nitelikli and _anahtar(0)[0] >= _anahtar(en_iyi)[0]:
+        _alt("Hook seçimi: ilk klip nitelikli ve puanı en iyiye eşit → yerinde")
+        return
+    if sonuc[0].get("verildi"):
+        # mevcut ilk klip başka slotlara bölüm vermiş: daha uzun slota taşınırsa
+        # gösterdiği bölüm verilen bölümlerle örtüşür → taşınmaz.
+        _alt("Hook seçimi: ilk klip başka slota bölüm verdiği için yerinde kaldı")
+        return
+    sonuc[0], sonuc[en_iyi] = sonuc[en_iyi], sonuc[0]
+    _alt(f"Hook seçimi: #{en_iyi + 1} başa alındı (QC {sonuc[0].get('skor')}, parlaklık "
+         f"{sonuc[0]['parlaklik']:.0f}, hareket {sonuc[0]['hareket']:.2f}); eski ilk klip "
+         f"#{en_iyi + 1}'e geçti")
 
 
 def klip_kirp_normalize(kaynak: Path, hedef: Path, sure_sn: float,
@@ -1687,9 +2118,31 @@ def klipleri_birlestir(klipler: list[Path], hedef: Path,
         shutil.copyfile(klipler[0], hedef)
         return
 
-    def _sert_kesim() -> None:
+    def _sert_kesim(kirp: float = 0.0) -> None:
         # Eski yöntem — sert kesim (re-encode yok)
         liste = GECICI_KLASOR / "concat_list.txt"
+        # 19 Ara (denetim): xfade yolu için klipler +crossfade payıyla render
+        # ediliyor; sert kesime düşülünce bu pay toplanıp videoyu uzatıyordu
+        # (ölçüm: xfade 37,60 sn · sert kesim 38,80 sn · ses 37,58 sn → her
+        # kesme bir öncekinden 0,18 sn geç, son 1,2 sn '-shortest' ile kırpılır).
+        # `kirp` > 0 ise son klip hariç her klip 'outpoint' ile o kadar kısaltılır
+        # ve yeniden kodlanır (outpoint akış kopyasında kare-doğru değil). Bu yol
+        # düşerse eski kopya-birleştirme aynen çalışır.
+        if kirp > 0 and sureler and len(sureler) == n:
+            satirlar = []
+            for i, p in enumerate(klipler):
+                satirlar.append(f"file '{p.resolve()}'")
+                if i < n - 1:
+                    satirlar.append(f"outpoint {max(0.1, sureler[i] - kirp):.3f}")
+            liste.write_text("\n".join(satirlar), encoding="utf-8")
+            try:
+                _ffmpeg_calistir(["-f", "concat", "-safe", "0", "-i", str(liste),
+                                  "-r", "30", "-an", "-c:v", "libx264", "-preset", "veryfast",
+                                  "-crf", VIDEO_CRF, "-pix_fmt", "yuv420p", str(hedef)])
+                return
+            except RuntimeError as h:
+                print(f"   ↳ kırpmalı sert kesim düştü ({str(h)[:80]}) → kopya birleştirme",
+                      flush=True)
         liste.write_text("\n".join(f"file '{p.resolve()}'" for p in klipler), encoding="utf-8")
         _ffmpeg_calistir(["-f", "concat", "-safe", "0", "-i", str(liste), "-c", "copy", str(hedef)])
 
@@ -1702,7 +2155,7 @@ def klipleri_birlestir(klipler: list[Path], hedef: Path,
     d = crossfade
     uzunluk = list(sureler) if sureler else [klip_sure] * n
     if len(uzunluk) != n or min(uzunluk) <= d + 0.05:
-        _sert_kesim()
+        _sert_kesim(kirp=d if (sureler and len(uzunluk) == n) else 0.0)
         return
     girdiler: list[str] = []
     for p in klipler:
@@ -1730,7 +2183,7 @@ def klipleri_birlestir(klipler: list[Path], hedef: Path,
         if not sureler:
             raise
         print(f"   ↳ xfade düştü ({str(h)[:80]}) → sert kesimle birleştiriliyor", flush=True)
-        _sert_kesim()
+        _sert_kesim(kirp=d)
 
 
 # 19 Ara — HOOK YAZISI: güvenli bölge + yazı tipi
@@ -1896,6 +2349,118 @@ def _fontlari_hazirla() -> tuple[str, list[str]]:
         return "", []
 
 
+# 19 Ara (denetim) — YAZI TİPİ DOĞRULAMASI. Ölçüm (denet_AK_ci/font_test):
+# fontsdir'siz ya da Anton yüklenemeyen yakmada libass HATA VERMEDEN yedek
+# fonta düşüyor ('(Anton) -> Helvetica' / Ubuntu'da DejaVu Sans) ve ASS hâlâ
+# Anton-140 istediği için 376 karenin 108-122'sinde altyazı kare kenarından
+# KESİLİYORDU ('MÜKEMMELİYETÇİLİĞİNDEN'); hiçbir kapı yakalamıyordu. Artık yakma
+# '-loglevel verbose' ile koşulur, libass'in 'fontselect: (Anton…) -> X'
+# satırı okunur; X Anton değilse ASS yedek yazı tipine (DejaVu Sans Bold) ve
+# her satır İÇİN ÖLÇÜLMÜŞ puntoya yeniden yazılıp yeniden yakılır.
+YEDEK_FONT_ADI = "DejaVu Sans"
+YEDEK_FONT_DOSYALARI = [
+    FONT_KLASOR / "DejaVuSans-Bold.ttf",
+    Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
+    Path("/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf"),
+]
+YEDEK_FONT_KABA_ORAN = 0.5     # ölçüm fontu hiç bulunamazsa punto bu oranla küçülür
+_FONTSELECT_RE = re.compile(r"fontselect: \(([^,]+),[^)]*\) -> ([^\n]*)")
+
+
+def _anton_sapmasi(stderr: str) -> tuple[bool, list[str]]:
+    """libass günlüğünde Anton isteği Anton dışı fonta düştü mü?
+    Döner (sapma_var, ['istenen -> secilen', ...])."""
+    satirlar, sapma = [], False
+    for istenen, secilen in _FONTSELECT_RE.findall(stderr or ""):
+        istenen = istenen.strip()
+        son = secilen.split(",")[-1].strip()
+        satirlar.append(f"{istenen} -> {son}")
+        if istenen.lower() == HOOK_FONT.lower() and not son.lower().startswith(HOOK_FONT.lower()):
+            sapma = True
+    return sapma, satirlar
+
+
+def _ass_yedek_fonta_yaz(ass_metin: str) -> str:
+    """ASS'i Anton yerine YEDEK_FONT_ADI (kalın) ile, her satır güvenli
+    genişliğe sığacak puntoyla yeniden yazar. Satır genişliği \\fscx ölçekleri
+    dahil Pillow ile ölçülür; libass punto = (çıkıcı+inici) yüksekliği."""
+    olcer = None
+    for yol in YEDEK_FONT_DOSYALARI:
+        try:
+            if Path(yol).exists():
+                from PIL import ImageFont
+                olcer = ImageFont.truetype(str(yol), 1000)
+                break
+        except Exception:
+            olcer = None
+    em_orani = None
+    if olcer is not None:
+        try:
+            cik, inn = olcer.getmetrics()
+            em_orani = 1000.0 / float(cik + inn)
+        except Exception:
+            olcer = None
+
+    stiller: dict[str, dict] = {}
+    cikti: list[str] = []
+    for satir in ass_metin.splitlines():
+        if satir.startswith("Style:"):
+            alan = satir.split(":", 1)[1].split(",")
+            if len(alan) >= 23:
+                ad = alan[0].strip()
+                stiller[ad] = {"punto": float(alan[2]), "kenar": float(alan[16] or 0),
+                               "sol": float(alan[19] or 0), "sag": float(alan[20] or 0)}
+                if alan[1].strip().lower() == HOOK_FONT.lower():
+                    alan[1] = YEDEK_FONT_ADI
+                    alan[7] = "1"           # kalın
+                satir = "Style:" + ",".join(alan)
+            cikti.append(satir)
+            continue
+        if not satir.startswith("Dialogue:"):
+            cikti.append(satir)
+            continue
+        on, _, alanlar = satir.partition(":")
+        par = alanlar.split(",", 9)
+        if len(par) < 10:
+            cikti.append(satir)
+            continue
+        stil = stiller.get(par[3].strip(), {"punto": 100.0, "kenar": 8.0, "sol": 150.0, "sag": 150.0})
+        metin = par[9]
+        m_fs = re.search(r"\\fs(\d+(?:\.\d+)?)", metin)
+        punto = float(m_fs.group(1)) if m_fs else stil["punto"]
+        sol = float(par[5] or 0) or stil["sol"]
+        sag = float(par[6] or 0) or stil["sag"]
+        m_bord = re.search(r"\\bord(\d+(?:\.\d+)?)", metin)
+        kenar = float(m_bord.group(1)) if m_bord else stil["kenar"]
+        uygun = max(200.0, 1080.0 - sol - sag - 2 * kenar) * 0.97
+        if olcer is not None and em_orani:
+            # satır satır (\\N) genişlik; \\t(...) içi atlanır, \\fscx izlenir
+            en_genis = 0.0
+            for parca_satir in metin.split("\\N"):
+                genislik, olcek = 0.0, 100.0
+                for blok, yazi in re.findall(r"(\{[^}]*\})|([^{]+)", parca_satir):
+                    if blok:
+                        temiz = re.sub(r"\\t\([^)]*\)", "", blok)
+                        for d in re.findall(r"\\fscx(\d+(?:\.\d+)?)", temiz):
+                            olcek = float(d)
+                    elif yazi:
+                        genislik += olcer.getlength(yazi) * olcek / 100.0
+                en_genis = max(en_genis, genislik)
+            px_punto = en_genis * em_orani / 1000.0        # 1 punto başına px
+            yeni = min(punto, uygun / px_punto) if px_punto > 0 else punto
+        else:
+            yeni = punto * YEDEK_FONT_KABA_ORAN
+        yeni = max(40.0, int(yeni))
+        metin = re.sub(r"\\fn" + HOOK_FONT + r"(?=[\\}])", r"\\fn" + YEDEK_FONT_ADI, metin)
+        if m_fs:
+            metin = re.sub(r"\\fs\d+(?:\.\d+)?", f"\\\\fs{yeni:g}", metin, count=1)
+        else:
+            metin = "{\\fs" + f"{yeni:g}" + "\\b1}" + metin
+        par[9] = metin
+        cikti.append(on + ":" + ",".join(par))
+    return "\n".join(cikti) + "\n"
+
+
 def altyazi_yak(video: Path, ass: Path, hedef: Path, hook_metin: str = "",
                 kanca: str = "", hook_bitis_sn: float = 2.6) -> None:
     """
@@ -1917,17 +2482,47 @@ def altyazi_yak(video: Path, ass: Path, hedef: Path, hook_metin: str = "",
     shutil.copyfile(video, yerel_video)
     yerel_cikti = GECICI_KLASOR / "altyazi_cikti.mp4"
 
-    def _yak(vf: str) -> None:
-        _ffmpeg_calistir(
-            [
-                "-i", "altyazi_girdi.mp4",
-                "-vf", vf,
-                "-c:v", "libx264", "-preset", "medium", "-crf", VIDEO_CRF,
-                "-pix_fmt", "yuv420p", "-an",
-                "altyazi_cikti.mp4",
-            ],
-            cwd=str(GECICI_KLASOR),
-        )
+    def _yak(vf: str) -> str:
+        # 19 Ara (denetim): '-loglevel verbose' → libass 'fontselect' satırı okunur
+        sonuc = subprocess.run(
+            [FFMPEG, "-hide_banner", "-loglevel", "verbose", "-nostats", "-y",
+             "-i", "altyazi_girdi.mp4",
+             "-vf", vf,
+             "-c:v", "libx264", "-preset", "medium", "-crf", VIDEO_CRF,
+             "-pix_fmt", "yuv420p", "-an",
+             "altyazi_cikti.mp4"],
+            capture_output=True, text=True, cwd=str(GECICI_KLASOR))
+        if sonuc.returncode != 0:
+            raise RuntimeError(f"ffmpeg hata: {sonuc.stderr.strip()[-400:]}")
+        return sonuc.stderr
+
+    def _yedek_fontla_yak(fontsdir: str) -> None:
+        try:
+            yedek = _ass_yedek_fonta_yaz(yerel_ass.read_text(encoding="utf-8"))
+            (GECICI_KLASOR / "altyazi_yedek.ass").write_text(yedek, encoding="utf-8")
+            _vf = "ass=altyazi_yedek.ass" + (f":fontsdir={fontsdir}" if fontsdir else "")
+            _, secim = _anton_sapmasi(_yak(_vf))
+            print(f"   ↳ ⚠️ altyazı YEDEK yazı tipiyle yeniden yakıldı "
+                  f"({YEDEK_FONT_ADI}, satır başına ölçülmüş punto) · libass: "
+                  f"{sorted(set(secim))[:4]}", flush=True)
+        except Exception as h:
+            print(f"   ↳ yedek yazı tipiyle yakma düştü ({str(h)[:80]}) → ilk yakma kalıyor",
+                  flush=True)
+            if not yerel_cikti.exists():
+                raise
+
+    def _denetle(stderr: str, fontsdir: str) -> None:
+        sapma, secim = _anton_sapmasi(stderr)
+        if not secim:
+            print("   ↳ ⚠️ libass yazı tipi seçimi günlükte görünmedi — Anton doğrulanamadı",
+                  flush=True)
+            return
+        if sapma:
+            print(f"   ↳ ⚠️ libass Anton'u YÜKLEMEDİ: {sorted(set(secim))[:4]} → 140 punto "
+                  f"kenardan taşar, yedek yazı tipine geçiliyor", flush=True)
+            _yedek_fontla_yak(fontsdir)
+        else:
+            _alt(f"Yazı tipi doğrulandı: {sorted(set(secim))[:3]}")
 
     # 19 Ara — YAZI TİPİ GARANTİSİ. Koşucuda (ubuntu) ASS'in istediği yazı tipi
     # yoktu (main.yml'de font kurulumu yok); libass sessizce DejaVu Sans Bold'a
@@ -1941,12 +2536,15 @@ def altyazi_yak(video: Path, ass: Path, hedef: Path, hook_metin: str = "",
             print(f"   ↳ ⚠️ ASS şu yazı tipini istiyor ama fonts/ içinde yok: {eksik} "
                   f"(eldekiler: {aileler}) — libass yedek fonta düşebilir", flush=True)
         try:
-            _yak(f"ass=altyazi_aktif.ass:fontsdir={font_dizini}")
+            _denetle(_yak(f"ass=altyazi_aktif.ass:fontsdir={font_dizini}"), font_dizini)
         except RuntimeError as h:
             print(f"   ↳ fontsdir'li altyazı düştü ({str(h)[:80]}) → eski yol", flush=True)
-            _yak("ass=altyazi_aktif.ass")
+            # 19 Ara (denetim): eski yol Anton-140 ASS'i fontsdir'siz yakıyordu
+            # (libass yedek fonta düşer → taşma). Artık doğrulanıp gerekirse
+            # yedek yazı tipine yeniden yazılır.
+            _denetle(_yak("ass=altyazi_aktif.ass"), "")
     else:
-        _yak("ass=altyazi_aktif.ass")
+        _denetle(_yak("ass=altyazi_aktif.ass"), "")
     shutil.move(str(yerel_cikti), str(hedef))
 
 
@@ -2011,8 +2609,12 @@ def _ses_mux_yeni(video: Path, mp3: Path, hedef: Path, muzik: Path | None) -> di
             f"aloop=loop=-1:size=2e+09,atrim=0:{sure + 0.5:.3f},"
             f"volume={kazanc:.2f}dB,afade=t=in:st=0:d=0.35,"
             f"afade=t=out:st={son_fade:.3f}:d=1.2[bg];"
-            "[bg][yan]sidechaincompress=threshold=0.035:ratio=2.5:attack=25:"
-            "release=500:knee=4[bgd];"
+            # 19 Ara (denetim): ratio 2.5→2, release 500→1000 ms. Ölçüm: kısma
+            # konuşma içinde -9,1..-3,1 dB arası salınıyordu (~100-120 dB/sn);
+            # yavaş bırakma kelime aralarında müziğin pompalamasını azaltır.
+            # (YALNIZ müziğe uygulanır; anlatıcı yan zincirde yalnız tetikleyici.)
+            "[bg][yan]sidechaincompress=threshold=0.035:ratio=2:attack=25:"
+            "release=1000:knee=4[bgd];"
             # normalize=0 → amix girdileri 1/2'ye BÖLMEZ (eski 6 dB kaybın sebebi)
             "[an][bgd]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[mix]"
         )
@@ -2028,15 +2630,26 @@ def _ses_mux_yeni(video: Path, mp3: Path, hedef: Path, muzik: Path | None) -> di
         girdiler + ["-filter_complex", f"{grafik};[mix]{_LN}:print_format=json[o]",
                     "-map", "[o]", "-f", "null", "-"]))
     # 4) 2. geçiş: ölçülen değerlerle hedefe (loudnorm çift geçiş)
-    ln2 = (f"{_LN}:measured_I={olcum['input_i']}:measured_TP={olcum['input_tp']}:"
-           f"measured_LRA={olcum['input_lra']}:measured_thresh={olcum['input_thresh']}:"
-           f"offset={olcum['target_offset']}:linear=true")
+    # (eski satırın notu, tarihçe için: ln2 = _LN + measured_* + linear=true)
+    # 19 Ara (denetim): 2. geçişte loudnorm KALDIRILDI → tek SABİT kazanç.
+    # Neden: 'linear=true' istense de loudnorm, doğrusal kazançla tepe sınırı
+    # (-1,5 dBTP) aşılacaksa sessizce DYNAMIC kipe geçiyor (zamanla değişen kazanç
+    # + tepe sınırlayıcı). Ölçüm: 3 gerçek anlatıcı × 3 karışım = 9/9 koşu
+    # 'normalization_type=dynamic'; SsLGFx1QjdE'de kazanç +3,85..+7,43 dB oynadı,
+    # sınırlayıcı tepeyi 3,4 dB bastırdı (tepe/RMS 19,8 → 16,7 dB). Yönetici
+    # kararı: anlatıcıya tını değiştiren işlem (EQ/sınırlayıcı/sıkıştırma) YOK,
+    # yalnız kazanç. Kazanç = min(hedef LUFS − ölçülen I, hedef TP − ölçülen TP):
+    # tepe sınırını aşacaksa hedef LUFS'tan VAZGEÇİLİR (ses daha kısık çıkar ama
+    # tınısı bozulmaz) ve bu loga yazılır.
+    olc_i, olc_tp = float(olcum["input_i"]), float(olcum["input_tp"])
+    kazanc_lufs = CIKIS_LUFS - olc_i
+    kazanc_tp = CIKIS_TP - olc_tp
+    cikis_kazanc = max(-30.0, min(30.0, kazanc_lufs, kazanc_tp))
     _ffmpeg_calistir(
         girdiler + [
-            "-filter_complex", f"{grafik};[mix]{ln2}[aout]",
+            "-filter_complex", f"{grafik};[mix]volume={cikis_kazanc:.2f}dB[aout]",
             "-map", "0:v", "-map", "[aout]",
             "-c:v", "copy",
-            # loudnorm içeride 192 kHz'e çıkar; -ar verilmezse dosya 192 kHz olur
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
             "-shortest",
             "-movflags", "+faststart",
@@ -2044,8 +2657,10 @@ def _ses_mux_yeni(video: Path, mp3: Path, hedef: Path, muzik: Path | None) -> di
         ]
     )
     return {"anlatici_lufs": a_lufs, "muzik_lufs": m_lufs, "muzik_kazanc_db": kazanc,
-            "karisim_lufs": float(olcum["input_i"]), "karisim_tp": float(olcum["input_tp"]),
-            "sure": sure}
+            "karisim_lufs": olc_i, "karisim_tp": olc_tp,
+            "cikis_kazanc_db": cikis_kazanc,
+            "beklenen_lufs": olc_i + cikis_kazanc, "beklenen_tp": olc_tp + cikis_kazanc,
+            "tp_sinirli": kazanc_tp < kazanc_lufs, "sure": sure}
 
 
 def ses_mux(video: Path, mp3: Path, hedef: Path, muzik: Path | None = None) -> None:
@@ -2063,7 +2678,11 @@ def ses_mux(video: Path, mp3: Path, hedef: Path, muzik: Path | None = None) -> N
              + (f" · müzik {o['muzik_lufs']:.1f} LUFS → {o['muzik_kazanc_db']:+.1f} dB"
                 if o["muzik_lufs"] is not None else " · müziksiz")
              + f" · karışım {o['karisim_lufs']:.1f} LUFS / {o['karisim_tp']:.1f} dBTP"
-             + f" → hedef {CIKIS_LUFS:.0f} LUFS / {CIKIS_TP} dBTP")
+             + f" → sabit kazanç {o['cikis_kazanc_db']:+.2f} dB → "
+             f"{o['beklenen_lufs']:.1f} LUFS / {o['beklenen_tp']:.1f} dBTP"
+             + (f"  ⚠️ tepe sınırı yüzünden hedef {CIKIS_LUFS:.0f} LUFS'a ulaşılamadı "
+                f"(sınırlayıcı kullanılmıyor — anlatıcı tınısı korunur)"
+                if o["tp_sinirli"] else ""))
         return
     except Exception as h:
         print(f"   ↳ yeni ses zinciri düştü ({str(h)[:120]}) → eski karışım", flush=True)
@@ -2138,7 +2757,7 @@ def _eski_klip_yolu(senaryo: str, sure_sn: float, api_key: str, damga: str,
     for sira, kw in enumerate(keywords, 1):
         ham = GECICI_KLASOR / f"ham_{damga}_{sira}.mp4"
         bilgi = gorsel_kaynak_indir(kw, ham, slot + CROSSFADE_SN, api_key, sira=sira,
-                                    baslik=konu)
+                                    baslik=konu, vision=not _VISION_YOK)
         _kaynak = str(bilgi.get("fotograf", ""))
         klipler.append({
             "yol": ham, "ofset": 0.0, "ayna": False,
@@ -2295,12 +2914,38 @@ def main() -> int:
         for sira, ham in enumerate(ham_klipler, 1):
             normal = GECICI_KLASOR / f"normal_{damga}_{sira}.mp4"
             _k = klipler[sira - 1]
-            klip_kirp_normalize(ham, normal, render_sure[sira - 1], hook=(sira == 1),
-                                olculen_parlaklik=(parlakliklar[sira - 1]
-                                                   if sira - 1 < len(parlakliklar)
-                                                   else -1.0),
-                                baslangic_sn=float(_k.get("ofset") or 0.0),
-                                ayna=bool(_k.get("ayna")))
+            try:
+                klip_kirp_normalize(ham, normal, render_sure[sira - 1], hook=(sira == 1),
+                                    olculen_parlaklik=(parlakliklar[sira - 1]
+                                                       if sira - 1 < len(parlakliklar)
+                                                       else -1.0),
+                                    baslangic_sn=float(_k.get("ofset") or 0.0),
+                                    ayna=bool(_k.get("ayna")))
+            except RuntimeError as _h:
+                # 19 Ara (denetim): tek bozuk klip koşuyu düşürmesin (ölçüm
+                # d_e2e_bozuk.py cop: 'moov atom not found' → çıkış 4, 7 sağlam
+                # klip boşa gitti). Slot, normalize edilebilen BAŞKA bir klibin
+                # başıyla dolar; hiçbiri olmazsa hata yükselir (eski davranış).
+                print(f"   ↳ #{sira} normalize edilemedi ({str(_h)[:90]}) → başka klip",
+                      flush=True)
+                _yedekler = sorted((j for j in range(len(ham_klipler)) if j != sira - 1
+                                    and ham_klipler[j] != ham),
+                                   key=lambda j: (abs(j - (sira - 1)) <= 1, j == 0, j))
+                for _j in _yedekler:
+                    try:
+                        klip_kirp_normalize(ham_klipler[_j], normal, render_sure[sira - 1],
+                                            hook=(sira == 1),
+                                            olculen_parlaklik=parlakliklar[_j],
+                                            baslangic_sn=0.0)
+                        klipler[sira - 1] = {**klipler[_j], "ofset": 0.0, "verici": _j,
+                                             "tekrar": 1, "kaynak": f"#{_j + 1} klibinin TEKRARI "
+                                             f"(#{sira} bozuktu)"}
+                        _alt(f"#{sira} ← #{_j + 1} klibi kullanıldı (TEKRAR)")
+                        break
+                    except RuntimeError:
+                        continue
+                else:
+                    raise
             normal_klipler.append(normal)
             _alt(f"#{sira} → {normal.name} ({normal.stat().st_size/1024:.0f} KB, "
                  f"{render_sure[sira - 1]:.2f} sn)")
@@ -2384,6 +3029,15 @@ def main() -> int:
         ses_mux(altyazili, mp3, final, muzik_yolu if muzik_var else None)
         boyut_mb = final.stat().st_size / (1024 * 1024)
         _alt(f"FİNAL: {final.name} ({boyut_mb:.2f} MB)")
+        # 20 Ara (son doğrulama): Wikimedia atıf yan dosyası (yukleyici açıklamaya yazar).
+        try:
+            _atif_yol = final.with_suffix(".atif.json")
+            if _GORSEL_ATIFLAR:
+                _atif_yol.write_text(json.dumps(_GORSEL_ATIFLAR, ensure_ascii=False, indent=1),
+                                     encoding="utf-8")
+                _alt(f"Görsel atfı: {len(_GORSEL_ATIFLAR)} Wikimedia görseli → {_atif_yol.name}")
+        except Exception as h:
+            _alt(f"Görsel atfı yazılamadı: {str(h)[:80]}")
 
         # 19 Ara — HAFIZA: video gerçekten üretildikten SONRA yazılır (yarıda
         # kalan koşu klipleri/parçayı "kullanıldı" diye işaretlemesin).

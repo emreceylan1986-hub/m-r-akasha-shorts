@@ -1,5 +1,5 @@
 {
- "surum": "2026-12-19",
+ "surum": "2026-12-19 · 19 Ara denetim",
  "aciklama": "Elle derlenmis, kaynagi bilinen konu havuzu. haberci.py konuyu ONCE buradan secer (Gemini cagrisi yok). kaynak_metin senaryonun tek olgu kaynagidir; yil/eser/bolum yalniz orada geciyorsa kullanilir. url alanlari yazilirken Vikipedi REST ile dogrulandi; bos olanlar bilerek bos. Yeni konu eklerken: temalar konu_defteri.TEMALAR anahtari olmali, basliklar kalip adina gore (konu_defteri.KALIPLAR).",
  "konular": [
   {
@@ -43,7 +43,8 @@
    "basliklar": {
     "soru": "Yumuşak olan, sert olanı nasıl yener?",
     "seslenme": "Sertleştikçe kırılırsın: suyun kayaya yaptığını hatırla",
-    "sonda": "Dünyada sudan yumuşak şey yok, onu yenebilen de yok (Lao Tzu)"
+    "sonda": "Dünyada sudan yumuşak şey yok, onu yenebilen de yok (Lao Tzu)",
+    "gore": "Lao Tzu'ya göre dünyada sudan yumuşak şey yok, onu yenebilen de yok"
    }
   },
   {
@@ -64,7 +65,8 @@
    "kaynak_metin": "Tao Te Ching'in 11. bölümü: Otuz tekerlek parmağı bir göbekte birleşir, ama arabayı işe yarar kılan ortadaki boşluktur. Çömlek kilden yapılır, onu kullanışlı yapan içindeki boşluktur. Odayı oda yapan da kapı ve pencere boşluklarıdır.",
    "basliklar": {
     "soru": "Bir bardağı işe yarar kılan cam mı, içindeki boşluk mu?",
-    "seslenme": "Her boşluğu doldurmaya çalışıyorsun; oysa işe yarayan boşluğun kendisi"
+    "seslenme": "Her boşluğu doldurmaya çalışıyorsun; oysa işe yarayan boşluğun kendisi",
+    "gore": "Lao Tzu'ya göre bir bardağı işe yarar kılan cam mı, içindeki boşluk mu?"
    }
   },
   {
@@ -82,7 +84,7 @@
     "no": 17,
     "ana_imge": "en iyi yönetici, varlığı zar zor bilinendir"
    },
-   "kaynak_metin": "Tao Te Ching'in 17. bölümü: En iyi yönetici, halkın varlığını zar zor bildiği kişidir. İş bitip amaç gerçekleşince insanlar 'Bunu biz kendimiz yaptık' der.",
+   "kaynak_metin": "Tao Te Ching'in 17. bölümüne göre en iyi yönetici, halkın varlığını zar zor bildiği kişidir; iş bitip amaç gerçekleşince insanlar bunu kendi başardıklarını düşünür.",
    "basliklar": {
     "soru": "En iyi lider neden en az fark edilendir?",
     "olunca": "Emeğinin fark edilmesini beklemeyi bıraktığında ne değişir?",
@@ -109,7 +111,8 @@
    "basliklar": {
     "soru": "En çok konuşan neden çoğu zaman en az bilendir?",
     "seslenme": "Her şeyi açıklamak zorunda değilsin: bilen konuşmaz",
-    "sonda": "Bilen konuşmaz, konuşan bilmez (Lao Tzu)"
+    "sonda": "Bilen konuşmaz, konuşan bilmez (Lao Tzu)",
+    "gore": "Lao Tzu'ya göre bilen konuşmaz, konuşan bilmez"
    }
   },
   {
@@ -131,7 +134,8 @@
    "basliklar": {
     "soru": "Herkesi çözüyorsun da kendini neden çözemiyorsun?",
     "seslenme": "Başkasını yenmek güç ister; kendini yenmek daha fazlasını ister senden",
-    "sonda": "Başkasını bilen akıllıdır, kendini bilen aydınlanmıştır (Lao Tzu)"
+    "sonda": "Başkasını bilen akıllıdır, kendini bilen aydınlanmıştır (Lao Tzu)",
+    "gore": "Lao Tzu'ya göre başkasını bilen akıllıdır, kendini bilen aydınlanmıştır"
    }
   },
   {
@@ -175,7 +179,8 @@
    "basliklar": {
     "soru": "Büyük bir işe başlamak neden bu kadar gözünü korkutuyor?",
     "seslenme": "Bütün yolu görmeyi bekleme; ayağının altındaki yerden başlarsın",
-    "sonda": "Bin fersahlık yol, ayağının altındaki yerden başlar (Lao Tzu)"
+    "sonda": "Bin fersahlık yol, ayağının altındaki yerden başlar (Lao Tzu)",
+    "gore": "Lao Tzu'ya göre bin fersahlık yol, ayağının altındaki yerden başlar"
    }
   },
   {
@@ -218,7 +223,8 @@
    "kaynak_metin": "Tao Te Ching'in 48. bölümü: Öğrenme yolunda her gün bir şey eklenir; Tao yolunda her gün bir şey bırakılır. Azalta azalta zorlamasız eyleme varılır.",
    "basliklar": {
     "soru": "Huzur için neyi eklemen değil, neyi bırakman gerekiyor?",
-    "seslenme": "Hayatına yeni bir şey eklemeden önce bırakabileceğin bir şey bulmalısın"
+    "seslenme": "Hayatına yeni bir şey eklemeden önce bırakabileceğin bir şey bulmalısın",
+    "gore": "Lao Tzu'ya göre huzur için neyi eklemen değil, neyi bırakman gerekiyor?"
    }
   },
   {
@@ -239,7 +245,8 @@
    "kaynak_metin": "Tao Te Ching'in 67. bölümü: Üç hazinem var, onları sıkı tutar korurum: birincisi şefkat, ikincisi tutumluluk, üçüncüsü dünyada öne geçmeye cüret etmemek.",
    "basliklar": {
     "liste": "Lao Tzu'nun üç hazinesi: sende hangisi eksik?",
-    "soru": "Öne geçmeye çalışmayan neden sonunda öne geçer?"
+    "soru": "Öne geçmeye çalışmayan neden sonunda öne geçer?",
+    "gore": "Lao Tzu'ya göre öne geçmeye çalışmayan neden sonunda öne geçer?"
    }
   },
   {
@@ -260,7 +267,8 @@
    "kaynak_metin": "Tao Te Ching'in 24. bölümü: Parmak ucunda duran sağlam duramaz; adımlarını fazla açan uzun yürüyemez. Kendini gösteren parlamaz, kendini öven kalıcı olmaz.",
    "basliklar": {
     "soru": "Kendini göstermeye çalıştıkça neden daha az görünürsün?",
-    "seslenme": "Parmak ucunda yükselerek uzun süre ayakta kalamazsın"
+    "seslenme": "Parmak ucunda yükselerek uzun süre ayakta kalamazsın",
+    "gore": "Lao Tzu'ya göre kendini göstermeye çalıştıkça neden daha az görünürsün?"
    }
   },
   {
@@ -278,7 +286,7 @@
     "no": 12,
     "ana_imge": "beş renk gözü kör eder, beş ses kulağı sağır eder"
    },
-   "kaynak_metin": "Tao Te Ching'in 12. bölümü: Beş renk gözü kör eder, beş ses kulağı sağır eder, beş tat damağı köreltir. Bu yüzden bilge, göze değil öze bakar.",
+   "kaynak_metin": "Tao Te Ching'in 12. bölümü: Beş renk gözü kör eder, beş ses kulağı sağır eder, beş tat damağı köreltir. Bu yüzden bilge gözün peşinden değil, karnın, yani gerçek ihtiyacın peşinden gider.",
    "basliklar": {
     "soru": "Ekrana baktıkça neden daha az şey görüyorsun?",
     "olunca": "Gözün her şeye doyunca içinde ne aç kalır?"
@@ -297,7 +305,8 @@
    "kaynak_metin": "Zhuangzi'de anlatılır: Chuang Tzu bir gün rüyasında kelebek olduğunu görür. Uyanınca şunu bilemez: kelebek olduğunu düşleyen bir insan mı, yoksa insan olduğunu düşleyen bir kelebek mi?",
    "basliklar": {
     "kissa": "Rüyasında kelebek olan adamın öyküsü: uyanan kimdi?",
-    "soru": "Şu an uyanık olduğundan nasıl bu kadar eminsin?"
+    "soru": "Şu an uyanık olduğundan nasıl bu kadar eminsin?",
+    "gore": "Chuang Tzu'ya göre şu an uyanık olduğundan nasıl bu kadar eminsin?"
    }
   },
   {
@@ -313,7 +322,8 @@
    "kaynak_metin": "Zhuangzi'de bir marangoz, kimsenin kesmediği yaşlı ve dev bir ağaca rastlar. Kerestesi hiçbir işe yaramadığı için baltadan kurtulmuş, bu 'yararsızlığı' sayesinde uzun yaşamıştır.",
    "basliklar": {
     "kissa": "Kimsenin kesmediği ağacın öyküsü: işe yaramamak onu kurtardı",
-    "soru": "Hep işe yarar olmak zorunda mısın?"
+    "soru": "Hep işe yarar olmak zorunda mısın?",
+    "gore": "Chuang Tzu'ya göre hep işe yarar olmak zorunda mısın?"
    }
   },
   {
@@ -377,7 +387,8 @@
    "kaynak_metin": "Alagaddupama Sutta'da Buda öğretisini bir sala benzetir: Sal nehri geçmek içindir. Karşı kıyıya varan kişi, işine yaradı diye salı sırtında taşımaz; öğreti de tutunmak için değil, geçmek içindir.",
    "basliklar": {
     "kissa": "Nehri geçtikten sonra salı sırtında taşıyan adamın öyküsü",
-    "soru": "Bir zamanlar seni kurtaran şeyi neden hâlâ sırtında taşıyorsun?"
+    "soru": "Bir zamanlar seni kurtaran şeyi neden hâlâ sırtında taşıyorsun?",
+    "gore": "Buda'ya göre bir zamanlar seni kurtaran şeyi neden hâlâ sırtında taşıyorsun?"
    }
   },
   {
@@ -409,7 +420,8 @@
    "kaynak_metin": "Budist anlatıda Kisa Gotami ölen çocuğu için ilaç arar. Buda ondan, hiç ölüm görmemiş bir evden bir tutam hardal tohumu getirmesini ister. Kapı kapı dolaşır; böyle bir ev bulamaz.",
    "basliklar": {
     "kissa": "Hardal tohumu öyküsü: hiç kayıp yaşamamış bir ev var mı?",
-    "soru": "Acında neden bu kadar yalnız hissediyorsun?"
+    "soru": "Acında neden bu kadar yalnız hissediyorsun?",
+    "gore": "Buda'ya göre acında neden bu kadar yalnız hissediyorsun?"
    }
   },
   {
@@ -425,7 +437,8 @@
    "kaynak_metin": "Dhammapada'nın beşinci dizesi: Bu dünyada nefret asla nefretle dinmez; nefret ancak nefretsizlikle diner. Bu, kadim bir yasadır.",
    "basliklar": {
     "soru": "Ona duyduğun öfke en çok kimi yoruyor?",
-    "sonda": "Nefret nefretle dinmez (Dhammapada)"
+    "sonda": "Nefret nefretle dinmez (Dhammapada)",
+    "gore": "Dhammapada'ya göre nefret nefretle dinmez"
    }
   },
   {
@@ -441,7 +454,8 @@
    "kaynak_metin": "Dhammapada şu dizelerle açılır: Zihin her şeyin öncüsüdür. Kişi bulanık bir zihinle konuşur ya da davranırsa, acı onu, tekerleğin arabayı çeken öküzün ayağını izlediği gibi izler.",
    "basliklar": {
     "soru": "Bugün başına gelenlerin kaçı önce zihninde başladı?",
-    "seslenme": "Neyi düşünürsen onu peşinden sürüklersin: Dhammapada'nın ilk dizesi"
+    "seslenme": "Neyi düşünürsen onu peşinden sürüklersin: Dhammapada'nın ilk dizesi",
+    "gore": "Buda'ya göre bugün başına gelenlerin kaçı önce zihninde başladı?"
    }
   },
   {
@@ -473,7 +487,8 @@
    "kaynak_metin": "Zen öyküsü: İki keşiş çamurlu yolda, karşıya geçemeyen genç bir kadına rastlar. Büyük olan onu kucaklayıp karşıya geçirir. Saatler sonra genç keşiş dayanamaz, bunu sorgular. Cevap: Ben onu orada bıraktım; sen hâlâ taşıyor musun?",
    "basliklar": {
     "kissa": "İki keşiş öyküsü: 'Ben onu orada bıraktım, sen hâlâ taşıyor musun?'",
-    "soru": "Saatler önce biten şeyi neden hâlâ taşıyorsun?"
+    "soru": "Saatler önce biten şeyi neden hâlâ taşıyorsun?",
+    "gore": "Zen'e göre saatler önce biten şeyi neden hâlâ taşıyorsun?"
    }
   },
   {
@@ -489,7 +504,8 @@
    "kaynak_metin": "Zen geleneğinde sık kullanılan benzetme: Öğreti, ayı gösteren parmak gibidir. Parmağa takılan, ayı kaçırır; söz hakikatin kendisi değil, onu gösteren işarettir.",
    "basliklar": {
     "soru": "Ayı gösteren parmağa mı bakıyorsun, aya mı?",
-    "seslenme": "Kelimelere takıldıkça gösterdikleri şeyi kaçırıyorsun"
+    "seslenme": "Kelimelere takıldıkça gösterdikleri şeyi kaçırıyorsun",
+    "gore": "Zen'e göre ayı gösteren parmağa mı bakıyorsun, aya mı?"
    }
   },
   {
@@ -505,7 +521,8 @@
    "kaynak_metin": "Zen ustası Shunryu Suzuki'nin 'Zen Zihni, Başlangıç Zihni' kitabının ünlü cümlesi: Acemi zihninde pek çok olasılık vardır, uzman zihninde ise çok az.",
    "basliklar": {
     "soru": "Uzmanlaştıkça neden daha az şey görürsün?",
-    "sonda": "Acemi zihninde çok olasılık vardır, uzman zihninde az (Shunryu Suzuki)"
+    "sonda": "Acemi zihninde çok olasılık vardır, uzman zihninde az (Shunryu Suzuki)",
+    "gore": "Shunryu Suzuki'ye göre acemi zihninde çok olasılık vardır, uzman zihninde az"
    }
   },
   {
@@ -521,7 +538,8 @@
    "kaynak_metin": "Bhagavad Gita'nın en bilinen dizesi (2. bölüm, 47. dize): Senin hakkın yalnızca eylemin üzerindedir, onun meyveleri üzerinde değil. Eylemin sonucunu amaç edinme; eylemsizliğe de bağlanma.",
    "basliklar": {
     "soru": "Sonucu düşünmekten işin kendisini neden yapamıyorsun?",
-    "seslenme": "Elinden geleni yaparsın, sonucu elinden bırakırsın: Gita'nın en bilinen dizesi"
+    "seslenme": "Elinden geleni yaparsın, sonucu elinden bırakırsın: Gita'nın en bilinen dizesi",
+    "gore": "Bhagavad Gita'ya göre sonucu düşünmekten işin kendisini neden yapamıyorsun?"
    }
   },
   {
@@ -553,7 +571,8 @@
    "kaynak_metin": "Konuşmalar'da (Lunyu) Konfüçyüs öğrencisine şöyle der: Bildiğin şeyi bildiğini, bilmediğin şeyi bilmediğini kabul etmek; işte bilmek budur.",
    "basliklar": {
     "soru": "'Bilmiyorum' demek neden bu kadar zor?",
-    "sonda": "Bilmediğini bilmek, bilmenin ta kendisi (Konfüçyüs)"
+    "sonda": "Bilmediğini bilmek, bilmenin ta kendisi (Konfüçyüs)",
+    "gore": "Konfüçyüs'e göre bilmediğini bilmek, bilmenin ta kendisi"
    }
   },
   {
@@ -569,7 +588,8 @@
    "kaynak_metin": "Konuşmalar'da (Lunyu) Konfüçyüs şöyle der: Üç kişi birlikte yürürken aralarında mutlaka bana öğretmen olacak biri vardır. İyi yanlarını seçip izlerim; iyi olmayan yanlarına bakıp kendimi düzeltirim.",
    "basliklar": {
     "soru": "Sevmediğin insan sana ne öğretiyor olabilir?",
-    "seslenme": "Sevmediğin insan da öğretmenin: sana ne yapmayacağını gösterir"
+    "seslenme": "Sevmediğin insan da öğretmenin: sana ne yapmayacağını gösterir",
+    "gore": "Konfüçyüs'e göre sevmediğin insan sana ne öğretiyor olabilir?"
    }
   },
   {
@@ -649,7 +669,8 @@
    "kaynak_metin": "Mesnevi şu dizelerle açılır: Dinle, bu ney nasıl şikâyet ediyor, ayrılıkları nasıl anlatıyor. Ney, kesilip koparıldığı kamışlığa duyduğu özlemi dile getirir.",
    "basliklar": {
     "soru": "İçindeki o adını koyamadığın özlem neye duyuluyor?",
-    "kissa": "Mesnevi'nin ilk öyküsü: ney neden inler?"
+    "kissa": "Mesnevi'nin ilk öyküsü: ney neden inler?",
+    "gore": "Mevlânâ'ya göre içindeki o adını koyamadığın özlem neye duyuluyor?"
    }
   },
   {
@@ -662,7 +683,7 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mesnevi",
    "atif": null,
-   "kaynak_metin": "Mesnevi'de anlatılır: Karanlık bir eve getirilen fili görmeye gelenler ona elleriyle dokunur. Hortumuna dokunan 'oluk gibi', kulağına dokunan 'yelpaze gibi', bacağına dokunan 'direk gibi' der. Her birinin elinde bir mum olsaydı sözlerindeki ayrılık kalmazdı.",
+   "kaynak_metin": "Mesnevi'de anlatılır: Karanlık bir eve getirilen fili görmeye gelenler ona elleriyle dokunur. Hortumuna dokunan onu oluğa, kulağına dokunan yelpazeye, bacağına dokunan direğe benzetir. Her birinin elinde bir mum olsaydı sözlerindeki ayrılık kalmazdı.",
    "basliklar": {
     "kissa": "Karanlıktaki fil öyküsü: herkes haklıydı, kimse bilmiyordu",
     "soru": "Ya haklı olduğun şey, filin yalnızca bir parçasıysa?"
@@ -697,7 +718,8 @@
    "kaynak_metin": "Mesnevi'de dört kişiye bir para verilir. Acem 'engür', Arap 'ineb', Türk 'üzüm', Rum 'istafil' almak ister ve kavgaya tutuşurlar. Oysa dördü de aynı şeyi, üzümü istemektedir.",
    "basliklar": {
     "liste": "Dört kelime, tek üzüm: Mesnevi'deki kavganın sebebi",
-    "soru": "Kavga ettiğin kişiyle aslında aynı şeyi mi istiyorsun?"
+    "soru": "Kavga ettiğin kişiyle aslında aynı şeyi mi istiyorsun?",
+    "gore": "Mevlânâ'ya göre kavga ettiğin kişiyle aslında aynı şeyi mi istiyorsun?"
    }
   },
   {
@@ -713,7 +735,8 @@
    "kaynak_metin": "Mesnevi'de bir tacir Hindistan'a giderken kafesteki papağanı oradaki papağanlara selam yollar. Selamı duyan papağanlardan biri düşüp ölür. Tacir dönüp bunu anlatınca kendi papağanı da kafeste düşer. Tacir onu ölü sanıp kafesten çıkarır; kuş uçup gider. Kuşun aldığı ders şudur: onu kafeste tutan, beğenilen sesidir.",
    "basliklar": {
     "kissa": "Tacir ile papağan öyküsü: kafesten nasıl çıkılır?",
-    "soru": "Seni kafeste tutan şey, beğenilen yanın olabilir mi?"
+    "soru": "Seni kafeste tutan şey, beğenilen yanın olabilir mi?",
+    "gore": "Mevlânâ'ya göre seni kafeste tutan şey, beğenilen yanın olabilir mi?"
    }
   },
   {
@@ -729,7 +752,8 @@
    "kaynak_metin": "Mesnevi'de Kazvinli bir adam sırtına aslan dövmesi yaptırmak ister. İğnenin acısına dayanamaz; önce kuyruğundan, sonra kulağından, sonra karnından vazgeçer. Dövmeci iğneyi yere atar: Kuyruksuz, başsız, karınsız aslanı kim görmüş?",
    "basliklar": {
     "kissa": "Kuyruksuz, başsız aslan: Mesnevi'deki dövme öyküsü",
-    "soru": "Acısına katlanmadığın şeyin aslanı olabilir misin?"
+    "soru": "Acısına katlanmadığın şeyin aslanı olabilir misin?",
+    "gore": "Mevlânâ'ya göre acısına katlanmadığın şeyin aslanı olabilir misin?"
    }
   },
   {
@@ -745,7 +769,8 @@
    "kaynak_metin": "Mesnevi'de insanın bedeni bir misafirhaneye benzetilir: Her sabah yeni bir konuk gelir; bir sevinç, bir keder, bir düşünce. Hepsini güler yüzle karşılamak öğütlenir, çünkü her biri öte taraftan gelen bir konuktur.",
    "basliklar": {
     "soru": "Bu sabah içine gelen o sıkıntıyı kapıdan çevirmesen ne olur?",
-    "seslenme": "Her sabah içine yeni bir misafir gelir; kederi de içeri alırsın"
+    "seslenme": "Her sabah içine yeni bir misafir gelir; kederi de içeri alırsın",
+    "gore": "Mevlânâ'ya göre bu sabah içine gelen o sıkıntıyı kapıdan çevirmesen ne olur?"
    }
   },
   {
@@ -761,7 +786,8 @@
    "kaynak_metin": "Mesnevi'de Çinli ressamlarla Rum ressamlar hüner yarıştırır. Çinliler duvarlarını renk renk nakışlarla süsler; Rumlar ise kendi duvarlarını yalnızca cilalar. Aradaki perde kalkınca karşıdaki bütün nakışlar cilalı duvarda daha parlak görünür.",
    "basliklar": {
     "kissa": "Ressamların yarışı öyküsü: boyayan mı kazandı, cilalayan mı?",
-    "soru": "Kendine bir şey eklemek yerine üstündeki pası silsen?"
+    "soru": "Kendine bir şey eklemek yerine üstündeki pası silsen?",
+    "gore": "Mevlânâ'ya göre kendine bir şey eklemek yerine üstündeki pası silsen?"
    }
   },
   {
@@ -777,7 +803,8 @@
    "kaynak_metin": "Yunus Emre'nin dizeleri: İlim ilim bilmektir, ilim kendin bilmektir. Sen kendini bilmezsin, ya nice okumaktır.",
    "basliklar": {
     "soru": "Onca şey öğrendin; peki kendini ne kadar tanıyorsun?",
-    "sonda": "İlim, kendin bilmektir (Yunus Emre)"
+    "sonda": "İlim, kendin bilmektir (Yunus Emre)",
+    "gore": "Yunus Emre'ye göre ilim, kendin bilmektir"
    }
   },
   {
@@ -793,7 +820,8 @@
    "kaynak_metin": "Yunus Emre'nin dizeleri: Beni bende demen, bende değilim. Bir ben vardır bende, benden içeri.",
    "basliklar": {
     "soru": "'Ben' dediğin şeyin içinde bir 'ben' daha var mı?",
-    "sonda": "Bir ben vardır bende, benden içeri (Yunus Emre)"
+    "sonda": "Bir ben vardır bende, benden içeri (Yunus Emre)",
+    "gore": "Yunus Emre'ye göre bir ben vardır bende, benden içeri"
    }
   },
   {
@@ -809,7 +837,8 @@
    "kaynak_metin": "Yunus Emre'nin dizeleri: Söz ola kese savaşı, söz ola kestire başı. Söz ola ağulu aşı bal ile yağ ede bir söz.",
    "basliklar": {
     "soru": "Ağzından çıkan tek bir söz neyi bitirebilir, neyi başlatabilir?",
-    "sonda": "Söz ola kese savaşı, söz ola kestire başı (Yunus Emre)"
+    "sonda": "Söz ola kese savaşı, söz ola kestire başı (Yunus Emre)",
+    "gore": "Yunus Emre'ye göre söz ola kese savaşı, söz ola kestire başı"
    }
   },
   {
@@ -822,10 +851,9 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
    "atif": null,
-   "kaynak_metin": "Yunus Emre'ye atfedilen dizeler: Mal sahibi, mülk sahibi, hani bunun ilk sahibi? Mal da yalan mülk de yalan, var biraz da sen oyalan.",
+   "kaynak_metin": "Yaygın olarak Yunus Emre'ye atfedilen, ancak divanın eleştirel baskılarında yeri doğrulanamayan bir ilahide, mal ve mülkün geçici olduğu, asıl sahibin insan olmadığı söylenir.",
    "basliklar": {
-    "soru": "Sahip olduğun şeyler mi senin, sen mi onların?",
-    "sonda": "Mal da yalan mülk de yalan (Yunus Emre)"
+    "soru": "Sahip olduğun şeyler mi senin, sen mi onların?"
    }
   },
   {
@@ -841,7 +869,8 @@
    "kaynak_metin": "Yunus Emre'nin dizeleri: Gelin tanış olalım, işi kolay kılalım. Sevelim sevilelim, dünya kimseye kalmaz.",
    "basliklar": {
     "soru": "Küs olduğun kişiyle barışmak için daha neyi bekliyorsun?",
-    "sonda": "Sevelim sevilelim, dünya kimseye kalmaz (Yunus Emre)"
+    "sonda": "Sevelim sevilelim, dünya kimseye kalmaz (Yunus Emre)",
+    "gore": "Yunus Emre'ye göre sevelim sevilelim, dünya kimseye kalmaz"
    }
   },
   {
@@ -889,7 +918,8 @@
    "kaynak_metin": "İbn Arabî, Tercümânü'l-Eşvâk'taki şiirinde şöyle der: Kalbim her sureti kabul eder oldu; ceylanlara otlak, rahiplere manastır. Ben sevgi dinine bağlıyım; sevginin kervanı nereye yönelirse.",
    "basliklar": {
     "soru": "Kalbin kimleri içeri almıyor, neden?",
-    "sonda": "Kalbim her sureti kabul eder oldu (İbn Arabî)"
+    "sonda": "Kalbim her sureti kabul eder oldu (İbn Arabî)",
+    "gore": "İbn Arabî'ye göre kalbin kimleri içeri almıyor, neden?"
    }
   },
   {
@@ -905,7 +935,8 @@
    "kaynak_metin": "Hacı Bektâş-ı Velî'ye atfedilen söz: İncinsen de incitme. Anadolu'da yüzyıllardır dilden dile aktarılan bu öğüt, kırılan kişiden kırgınlığını bir başkasına taşımamasını ister.",
    "basliklar": {
     "olunca": "Kırıldığında kırmamak zayıflık mı, güç mü?",
-    "sonda": "İncinsen de incitme (Hacı Bektâş-ı Velî)"
+    "sonda": "İncinsen de incitme (Hacı Bektâş-ı Velî)",
+    "gore": "Hacı Bektâş-ı Velî'ye göre incinsen de incitme"
    }
   },
   {
@@ -921,7 +952,8 @@
    "kaynak_metin": "Hacı Bektâş-ı Velî'ye atfedilen söz: Her ne ararsan kendinde ara. Söz, insanın dışarıda aradığı cevaba önce kendi içine bakarak ulaşabileceğini öğütler.",
    "basliklar": {
     "soru": "Dışarıda aradığın şeyi en son ne zaman içinde aradın?",
-    "sonda": "Her ne ararsan kendinde ara (Hacı Bektâş-ı Velî)"
+    "sonda": "Her ne ararsan kendinde ara (Hacı Bektâş-ı Velî)",
+    "gore": "Hacı Bektâş-ı Velî'ye göre her ne ararsan kendinde ara"
    }
   },
   {
@@ -953,7 +985,8 @@
    "kaynak_metin": "Erzurumlu İbrahim Hakkı'nın Tefvîznâme'sinin nakaratı: Mevlâ görelim neyler, neylerse güzel eyler.",
    "basliklar": {
     "olunca": "Planın bozulduğunda neden hemen en kötüsünü düşünüyorsun?",
-    "sonda": "Mevlâ görelim neyler, neylerse güzel eyler (İbrahim Hakkı)"
+    "sonda": "Mevlâ görelim neyler, neylerse güzel eyler (İbrahim Hakkı)",
+    "gore": "İbrahim Hakkı'ya göre Mevlâ görelim neyler, neylerse güzel eyler"
    }
   },
   {
@@ -969,7 +1002,8 @@
    "kaynak_metin": "Feridüddin Attâr'ın Mantıku't-Tayr'ında kuşlar, padişahları Simurg'u bulmak için yedi vadiyi aşar. Yolun sonuna yalnızca otuz kuş varır ve aradıkları Simurg'un kendileri olduğunu görür. Farsçada 'si murg' otuz kuş demektir.",
    "basliklar": {
     "kissa": "Otuz kuşun öyküsü: Simurg'u arayanlar sonunda kimi buldu?",
-    "soru": "Yıllardır aradığın şey, arayanın kendisi olabilir mi?"
+    "soru": "Yıllardır aradığın şey, arayanın kendisi olabilir mi?",
+    "gore": "Feridüddin Attâr'a göre yıllardır aradığın şey, arayanın kendisi olabilir mi?"
    }
   },
   {
@@ -985,7 +1019,8 @@
    "kaynak_metin": "Anlatıya göre Râbia el-Adeviyye bir elinde ateş, bir elinde su ile yürürken görülür. Soranlara şöyle der: Cenneti ateşe verip cehennemi söndüreceğim; insanlar Allah'ı cennet umuduyla ya da cehennem korkusuyla değil, yalnızca O'nun için sevsin diye.",
    "basliklar": {
     "kissa": "Bir elinde ateş, bir elinde su: Râbia'nın öyküsü",
-    "soru": "Karşılık beklemeden en son neyi sevdin?"
+    "soru": "Karşılık beklemeden en son neyi sevdin?",
+    "gore": "Râbia el-Adeviyye'ye göre karşılık beklemeden en son neyi sevdin?"
    }
   },
   {
@@ -1014,9 +1049,9 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Hall%C3%A2c-%C4%B1_Mans%C3%BBr",
    "atif": null,
-   "kaynak_metin": "Hallâc-ı Mansûr, 'Ene'l-Hak' sözü yüzünden 922'de Bağdat'ta idam edildi. Tasavvuf yorumlarında bu söz bir büyüklenme değil, benliğin aradan çekilmesi olarak okunur.",
+   "kaynak_metin": "Hallâc-ı Mansûr 922'de Bağdat'ta uzun bir yargılamanın ardından idam edildi; anlatılarda Ene'l-Hak sözü bu sürecin simgesi olarak öne çıkar, ancak tarihçiler yargılamanın siyasi ve dinî başka suçlamaları da içerdiğini belirtir. Tasavvuf yorumlarında bu söz bir büyüklenme değil, benliğin aradan çekilmesi olarak okunur.",
    "basliklar": {
-    "kissa": "Bir söz yüzünden idam edilen sufinin öyküsü: Hallâc ne demek istedi?",
+    "kissa": "Ene'l-Hak diyen sufinin öyküsü: Hallâc ne demek istedi?",
     "olunca": "'Ben' aradan çekilince geriye ne kalır?"
    }
   },
@@ -1049,7 +1084,8 @@
    "kaynak_metin": "Marcus Aurelius 'Kendime Düşünceler'de şöyle yazar: Eyleme engel olan şey eylemi ilerletir; yolda duran şey yolun kendisi olur.",
    "basliklar": {
     "soru": "Önündeki engel, yolun kendisi olabilir mi?",
-    "sonda": "Yolda duran şey, yolun kendisi olur (Marcus Aurelius)"
+    "sonda": "Yolda duran şey, yolun kendisi olur (Marcus Aurelius)",
+    "gore": "Marcus Aurelius'a göre yolda duran şey, yolun kendisi olur"
    }
   },
   {
@@ -1114,7 +1150,8 @@
    "kaynak_metin": "Epiktetos'un El Kitabı'ndan: Unutma, sen yazarın dilediği gibi yazdığı bir oyunda oyuncusun. Sana düşen, verilen rolü güzel oynamaktır; rolü seçmek başkasının işidir.",
    "basliklar": {
     "soru": "Sana verilen rolü mü oynuyorsun, yoksa rolden şikâyet mi ediyorsun?",
-    "seslenme": "Rolünü sen seçmedin ama nasıl oynayacağın sana kalmış"
+    "seslenme": "Rolünü sen seçmedin ama nasıl oynayacağın sana kalmış",
+    "gore": "Epiktetos'a göre sana verilen rolü mü oynuyorsun, yoksa rolden şikâyet mi ediyorsun?"
    }
   },
   {
@@ -1130,7 +1167,8 @@
    "kaynak_metin": "Epiktetos'un El Kitabı'ndan: Seni aşağılayan, sana söven ya da vuran kişi değildir; bunların aşağılayıcı olduğuna dair kendi kanaatindir. Biri seni kızdırdığında, seni kızdıranın kendi düşüncen olduğunu bil.",
    "basliklar": {
     "soru": "Seni kıran onun sözü mü, o söze verdiğin anlam mı?",
-    "seslenme": "Seni kızdıran o değil; onun sözüne senin verdiğin anlam"
+    "seslenme": "Seni kızdıran o değil; onun sözüne senin verdiğin anlam",
+    "gore": "Epiktetos'a göre seni kıran onun sözü mü, o söze verdiğin anlam mı?"
    }
   },
   {
@@ -1163,7 +1201,8 @@
    "kaynak_metin": "Seneca, Lucilius'a yazdığı mektuplardan birinde şöyle der: Bizi korkutan şeyler, bizi ezen şeylerden daha çoktur; gerçekte olduğundan çok hayalimizde acı çekeriz.",
    "basliklar": {
     "soru": "Korktuğun şeylerin kaçı gerçekten başına geldi?",
-    "sonda": "Gerçekte olduğundan çok hayalimizde acı çekeriz (Seneca)"
+    "sonda": "Gerçekte olduğundan çok hayalimizde acı çekeriz (Seneca)",
+    "gore": "Seneca'ya göre gerçekte olduğundan çok hayalimizde acı çekeriz"
    }
   },
   {
@@ -1195,7 +1234,8 @@
    "kaynak_metin": "Platon'un 'Sokrates'in Savunması'nda aktardığına göre Sokrates, ölüm cezasıyla yargılandığı mahkemede şöyle der: Sorgulanmamış bir hayat, yaşanmaya değmez.",
    "basliklar": {
     "soru": "En son ne zaman 'bunu neden yapıyorum' diye sordun?",
-    "sonda": "Sorgulanmamış hayat yaşanmaya değmez (Sokrates)"
+    "sonda": "Sorgulanmamış hayat yaşanmaya değmez (Sokrates)",
+    "gore": "Sokrates'e göre sorgulanmamış hayat yaşanmaya değmez"
    }
   },
   {
@@ -1211,7 +1251,8 @@
    "kaynak_metin": "Platon, Devlet'in yedinci kitabında mağara benzetmesini anlatır: Doğduklarından beri zincirli insanlar, duvara vuran gölgeleri gerçek sanır. Zincirinden kurtulup dışarı çıkan kişinin gözleri önce güneşten kamaşır; geri dönüp gördüklerini anlattığında ise ona inanmazlar.",
    "basliklar": {
     "kissa": "Mağaradan çıkan adamın öyküsü: gerçeği görünce neden yalnız kaldı?",
-    "soru": "Gerçek sandığın şey duvardaki bir yansımaysa?"
+    "soru": "Gerçek sandığın şey duvardaki bir yansımaysa?",
+    "gore": "Platon'a göre gerçek sandığın şey duvardaki bir yansımaysa?"
    }
   },
   {
@@ -1227,7 +1268,8 @@
    "kaynak_metin": "Herakleitos'a atfedilen söz: Aynı nehre iki kez girilmez; çünkü üzerine hep başka sular akar.",
    "basliklar": {
     "soru": "Geri dönmek istediğin o eski hâl hâlâ yerinde mi?",
-    "sonda": "Aynı nehre iki kez girilmez (Herakleitos)"
+    "sonda": "Aynı nehre iki kez girilmez (Herakleitos)",
+    "gore": "Herakleitos'a göre aynı nehre iki kez girilmez"
    }
   },
   {
@@ -1240,10 +1282,11 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Diyojen",
    "atif": null,
-   "kaynak_metin": "Anlatıya göre Büyük İskender, güneşlenmekte olan filozof Diogenes'in yanına gelir ve 'Dile benden ne dilersen' der. Diogenes'in cevabı: Gölge etme, başka ihsan istemem.",
+   "kaynak_metin": "Anlatıya göre Büyük İskender, güneşlenmekte olan filozof Diogenes'in yanına gelip ondan ne dilerse vereceğini söyler. Diogenes de ondan yalnızca güneşini kesmemesini, gölge etmemesini ister.",
    "basliklar": {
     "kissa": "Gölge etme, başka ihsan istemem: Diogenes ile İskender'in öyküsü",
-    "soru": "Hiçbir şeye ihtiyacı olmayan birine ne verebilirsin?"
+    "soru": "Hiçbir şeye ihtiyacı olmayan birine ne verebilirsin?",
+    "gore": "Diogenes'e göre hiçbir şeye ihtiyacı olmayan birine ne verebilirsin?"
    }
   },
   {
@@ -1259,7 +1302,8 @@
    "kaynak_metin": "Epikuros, Menoikeus'a Mektup'ta ölüm korkusu için şunu söyler: Biz varken ölüm yoktur; ölüm geldiğinde ise biz yokuz. Öyleyse ölüm, ne yaşayanları ne ölüleri ilgilendirir.",
    "basliklar": {
     "soru": "Hiç karşılaşmayacağın bir şeyden neden korkuyorsun?",
-    "sonda": "Biz varken ölüm yok, ölüm varken biz yokuz (Epikuros)"
+    "sonda": "Biz varken ölüm yok, ölüm varken biz yokuz (Epikuros)",
+    "gore": "Epikuros'a göre biz varken ölüm yok, ölüm varken biz yokuz"
    }
   },
   {
@@ -1291,7 +1335,8 @@
    "kaynak_metin": "Blaise Pascal 'Düşünceler'de şöyle yazar: İnsanın bütün mutsuzluğu tek bir şeyden, bir odada sakince oturmayı bilmemesinden gelir.",
    "basliklar": {
     "soru": "Telefonsuz on dakika tek başına oturabilir misin?",
-    "sonda": "Bütün mutsuzluk, bir odada sakince oturamamaktan gelir (Pascal)"
+    "sonda": "Bütün mutsuzluk, bir odada sakince oturamamaktan gelir (Pascal)",
+    "gore": "Pascal'a göre bütün mutsuzluk, bir odada sakince oturamamaktan gelir"
    }
   },
   {
@@ -1304,7 +1349,7 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
    "atif": null,
-   "kaynak_metin": "Kierkegaard 'Kaygı Kavramı'nda kaygıyı özgürlüğün baş dönmesi olarak tanımlar: Uçurumun kenarından aşağı bakan kişinin başı döner; çünkü hem düşmekten korkar hem de atlayabileceğini bilir.",
+   "kaynak_metin": "Kierkegaard Kaygı Kavramı'nda kaygıyı baş dönmesine benzetir: açılan uçuruma bakan kişinin başı döner; bunun nedeni uçurum kadar onun kendi gözüdür, çünkü aşağı bakmasa başı dönmezdi. Bu yüzden ona göre kaygı özgürlüğün baş dönmesidir.",
    "basliklar": {
     "soru": "Seçeneğin çoğaldıkça kaygın neden artıyor?",
     "gore": "Kierkegaard'a göre kaygı, özgürlüğün baş dönmesidir"
@@ -1323,7 +1368,8 @@
    "kaynak_metin": "Schopenhauer'in 'Parerga ve Paralipomena'daki meseli: Soğuk bir kış günü kirpiler ısınmak için birbirine sokulur; dikenleri batınca ayrılırlar. Üşüyünce yeniden yaklaşırlar. Sonunda birbirlerine en az zarar verecekleri orta bir mesafe bulurlar.",
    "basliklar": {
     "kissa": "Kirpilerin öyküsü: yaklaşınca batıyor, uzaklaşınca üşüyorsun",
-    "soru": "Sevdiğin insana yaklaştıkça neden canın yanıyor?"
+    "soru": "Sevdiğin insana yaklaştıkça neden canın yanıyor?",
+    "gore": "Schopenhauer'a göre sevdiğin insana yaklaştıkça neden canın yanıyor?"
    }
   },
   {
@@ -1339,7 +1385,8 @@
    "kaynak_metin": "Nietzsche 'Ecce Homo'da insanın büyüklüğü için formülünü 'amor fati' (kaderini sev) olarak verir: Hiçbir şeyin başka türlü olmasını istememek; ne geçmişte, ne gelecekte. Zorunlu olana yalnızca katlanmak değil, onu sevmek.",
    "basliklar": {
     "soru": "Başına gelenlere katlanmak yerine onları sevebilir misin?",
-    "olunca": "Hayatında hiçbir şeyin başka türlü olmasını istemediğinde ne olur?"
+    "olunca": "Hayatında hiçbir şeyin başka türlü olmasını istemediğinde ne olur?",
+    "gore": "Nietzsche'ye göre başına gelenlere katlanmak yerine onları sevebilir misin?"
    }
   },
   {
@@ -1355,7 +1402,8 @@
    "kaynak_metin": "Nietzsche 'Putların Alacakaranlığı'nda şöyle yazar: Yaşamak için bir 'neden'i olan, hemen her 'nasıl'a katlanabilir. Viktor Frankl bu sözü 'İnsanın Anlam Arayışı'nda aktarır.",
    "basliklar": {
     "soru": "Sabah yataktan seni ne kaldırıyor?",
-    "sonda": "Bir 'neden'i olan, her 'nasıl'a katlanır (Nietzsche)"
+    "sonda": "Bir 'neden'i olan, her 'nasıl'a katlanır (Nietzsche)",
+    "gore": "Nietzsche'ye göre bir 'neden'i olan, her 'nasıl'a katlanır"
    }
   },
   {
@@ -1371,7 +1419,8 @@
    "kaynak_metin": "Henry David Thoreau 'Walden'da ormana gidiş nedenini şöyle açıklar: Bilinçli yaşamak, hayatın yalnızca özüyle yüzleşmek istedim; ölüm geldiğinde yaşamamış olduğumu fark etmek istemedim.",
    "basliklar": {
     "soru": "Yaşadığın hayat senin seçtiğin mi, alıştığın mı?",
-    "sonda": "Ölüm geldiğinde yaşamamış olduğumu fark etmek istemedim (Thoreau)"
+    "sonda": "Ölüm geldiğinde yaşamamış olduğumu fark etmek istemedim (Thoreau)",
+    "gore": "Thoreau'ya göre yaşadığın hayat senin seçtiğin mi, alıştığın mı?"
    }
   },
   {
@@ -1404,7 +1453,8 @@
    "basliklar": {
     "soru": "Cevabını bilmediğin bir soruyla yaşamaya dayanabilir misin?",
     "seslenme": "Cevabı zorlama; soruyu yaşarsan cevap seni bulur",
-    "sonda": "Şimdi soruları yaşa (Rilke)"
+    "sonda": "Şimdi soruları yaşa (Rilke)",
+    "gore": "Rilke'ye göre şimdi soruları yaşa"
    }
   },
   {
@@ -1436,7 +1486,8 @@
    "kaynak_metin": "Dostoyevski'nin 'Karamazov Kardeşler' romanında Staretz Zosima şöyle der: Her birimiz herkese karşı ve her şeyden sorumluyuz.",
    "basliklar": {
     "soru": "Hiç ilgin olmayan bir acıdan sen de sorumlu olabilir misin?",
-    "sonda": "Herkes herkese karşı sorumludur (Dostoyevski)"
+    "sonda": "Herkes herkese karşı sorumludur (Dostoyevski)",
+    "gore": "Dostoyevski'ye göre herkes herkese karşı sorumludur"
    }
   },
   {
@@ -1452,7 +1503,8 @@
    "kaynak_metin": "Hermann Hesse'nin 'Siddhartha' romanında kahraman, yıllarca aradığı bilgeliği sonunda bir nehrin kıyısında bulur. Kayıkçı Vasudeva ona nehri dinlemeyi öğretir.",
    "basliklar": {
     "kissa": "Nehri dinlemeyi öğrenen adamın öyküsü: Siddhartha",
-    "soru": "En son ne zaman hiçbir şey söylemeden yalnızca dinledin?"
+    "soru": "En son ne zaman hiçbir şey söylemeden yalnızca dinledin?",
+    "gore": "Hermann Hesse'ye göre en son ne zaman hiçbir şey söylemeden yalnızca dinledin?"
    }
   },
   {
@@ -1468,7 +1520,8 @@
    "kaynak_metin": "Filozof Simone Weil bir mektubunda şöyle yazar: Dikkat, cömertliğin en nadir ve en saf biçimidir.",
    "basliklar": {
     "soru": "Birine verebileceğin en değerli şey neden dikkatin?",
-    "sonda": "Dikkat, cömertliğin en saf biçimidir (Simone Weil)"
+    "sonda": "Dikkat, cömertliğin en saf biçimidir (Simone Weil)",
+    "gore": "Simone Weil'e göre dikkat, cömertliğin en saf biçimidir"
    }
   },
   {
@@ -1497,11 +1550,12 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
    "atif": null,
-   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Asla düşündüğüm sebepten üzgün değilim. (Çeviri bize aittir; ders numarası verilmez.)",
+   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Asla düşündüğüm sebepten üzgün değilim.",
    "basliklar": {
     "soru": "Ya üzüldüğün şey, üzüldüğünü sandığın şey değilse?",
     "olunca": "Üzüntünün gerçek sebebini aradığında neyle karşılaşırsın?"
-   }
+   },
+   "not": "Çeviri bize aittir; ders numarası bilerek verilmez (iç not — açıklamaya gitmez)."
   },
   {
    "id": "acim-huzur",
@@ -1513,11 +1567,13 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
    "atif": null,
-   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim. (Çeviri bize aittir; ders numarası verilmez.)",
+   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim.",
    "basliklar": {
     "soru": "Aynı olaya başka bir gözle bakmak elinde mi?",
-    "seslenme": "Şu an gördüğün şeyin yerine huzuru görmeyi seçebilirsin"
-   }
+    "seslenme": "Şu an gördüğün şeyin yerine huzuru görmeyi seçebilirsin",
+    "gore": "Mucizeler Kursu'na göre aynı olaya başka bir gözle bakmak elinde mi?"
+   },
+   "not": "Çeviri bize aittir; ders numarası bilerek verilmez (iç not — açıklamaya gitmez)."
   },
   {
    "id": "acim-sikayet",
@@ -1529,11 +1585,13 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
    "atif": null,
-   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Sevgi şikâyet tutmaz. (Çeviri bize aittir; ders numarası verilmez.)",
+   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Sevgi şikâyet tutmaz.",
    "basliklar": {
     "soru": "Yıllardır taşıdığın o kırgınlık sana ne kazandırdı?",
-    "sonda": "Sevgi şikâyet tutmaz (Mucizeler Kursu)"
-   }
+    "sonda": "Sevgi şikâyet tutmaz (Mucizeler Kursu)",
+    "gore": "Mucizeler Kursu'na göre sevgi şikâyet tutmaz"
+   },
+   "not": "Çeviri bize aittir; ders numarası bilerek verilmez (iç not — açıklamaya gitmez)."
   },
   {
    "id": "acim-savunmasizlik",
@@ -1545,11 +1603,13 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
    "atif": null,
-   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Savunmasızlığımda güvenliğim yatar. (Çeviri bize aittir; ders numarası verilmez.)",
+   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Savunmasızlığımda güvenliğim yatar.",
    "basliklar": {
     "soru": "Kendini savunmayı bıraksan gerçekten ne kaybedersin?",
-    "olunca": "Her tartışmada kendini savunmayı bıraktığında ne olur?"
-   }
+    "olunca": "Her tartışmada kendini savunmayı bıraktığında ne olur?",
+    "gore": "Mucizeler Kursu'na göre kendini savunmayı bıraksan gerçekten ne kaybedersin?"
+   },
+   "not": "Çeviri bize aittir; ders numarası bilerek verilmez (iç not — açıklamaya gitmez)."
   },
   {
    "id": "acim-affetmek",
@@ -1561,11 +1621,13 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
    "atif": null,
-   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Affetmek mutluluğun anahtarıdır. (Çeviri bize aittir; ders numarası verilmez.)",
+   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Affetmek mutluluğun anahtarıdır.",
    "basliklar": {
     "soru": "Affetmediğin kişi mi hapiste, yoksa sen mi?",
-    "sonda": "Affetmek mutluluğun anahtarıdır (Mucizeler Kursu)"
-   }
+    "sonda": "Affetmek mutluluğun anahtarıdır (Mucizeler Kursu)",
+    "gore": "Mucizeler Kursu'na göre affetmek mutluluğun anahtarıdır"
+   },
+   "not": "Çeviri bize aittir; ders numarası bilerek verilmez (iç not — açıklamaya gitmez)."
   },
   {
    "id": "acim-anlam",
@@ -1577,11 +1639,12 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
    "atif": null,
-   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Gördüğüm her şeye, benim için taşıdığı bütün anlamı ben verdim. (Çeviri bize aittir; ders numarası verilmez.)",
+   "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Gördüğüm her şeye, benim için taşıdığı bütün anlamı ben verdim.",
    "basliklar": {
     "soru": "O olaya 'felaket' adını sen koymadıysan kim koydu?",
     "seslenme": "Gördüğün her şeye anlamını sen yükledin; değiştirmek de sana kalmış"
-   }
+   },
+   "not": "Çeviri bize aittir; ders numarası bilerek verilmez (iç not — açıklamaya gitmez)."
   },
   {
    "id": "gibran-cocuklar",
@@ -1596,7 +1659,8 @@
    "kaynak_metin": "Halil Cibran 'Ermiş'te şöyle der: Çocuklarınız sizin çocuklarınız değildir; onlar hayatın kendine duyduğu özlemin oğulları ve kızlarıdır. Sizin aracılığınızla gelirler ama sizden değildirler; sizinle birliktedirler ama size ait değildirler.",
    "basliklar": {
     "soru": "Çocuğun senin mi, yoksa sana emanet mi?",
-    "sonda": "Çocuklarınız sizin çocuklarınız değildir (Halil Cibran)"
+    "sonda": "Çocuklarınız sizin çocuklarınız değildir (Halil Cibran)",
+    "gore": "Halil Cibran'a göre çocuğun senin mi, yoksa sana emanet mi?"
    }
   },
   {
@@ -1612,7 +1676,8 @@
    "kaynak_metin": "Halil Cibran 'Ermiş'te şöyle der: Sevinciniz, maskesini çıkarmış kederinizdir. Keder varlığınızı ne kadar derin oyarsa, o kadar çok sevinç alabilirsiniz.",
    "basliklar": {
     "soru": "Seni en çok üzen şey, bir zamanlar en çok sevindiren şey miydi?",
-    "sonda": "Sevinciniz, maskesini çıkarmış kederinizdir (Halil Cibran)"
+    "sonda": "Sevinciniz, maskesini çıkarmış kederinizdir (Halil Cibran)",
+    "gore": "Halil Cibran'a göre seni en çok üzen şey, bir zamanlar en çok sevindiren şey miydi?"
    }
   },
   {
@@ -1628,7 +1693,8 @@
    "kaynak_metin": "Jiddu Krishnamurti 1929'da, başına geçirildiği Yıldız Tarikatı'nı kendi eliyle dağıtırken şunu söyledi: Hakikat, yolu olmayan bir ülkedir; ona hiçbir yoldan, hiçbir dinden, hiçbir mezhepten ulaşılamaz.",
    "basliklar": {
     "kissa": "Kendi tarikatını dağıtan adamın öyküsü: Krishnamurti ne gördü?",
-    "soru": "Peşinden gittiğin öğreti seni özgürleştiriyor mu, bağlıyor mu?"
+    "soru": "Peşinden gittiğin öğreti seni özgürleştiriyor mu, bağlıyor mu?",
+    "gore": "Krishnamurti'ye göre peşinden gittiğin öğreti seni özgürleştiriyor mu, bağlıyor mu?"
    }
   },
   {
@@ -1644,7 +1710,8 @@
    "kaynak_metin": "Jung psikolojisinde 'gölge', kişinin kendinde görmek istemediği, inkâr edip bastırdığı yanların toplamıdır. Jung'a göre gölgeden kaçılmaz; onunla yüzleşip onu tanımak kişiyi daha bütün kılar.",
    "basliklar": {
     "soru": "Kendinde en çok inkâr ettiğin yan hangisi?",
-    "seslenme": "Kaçtığın yanın peşini bırakmaz; ona dönüp bakmadıkça kurtulamazsın"
+    "seslenme": "Kaçtığın yanın peşini bırakmaz; ona dönüp bakmadıkça kurtulamazsın",
+    "gore": "Carl Jung'a göre kendinde en çok inkâr ettiğin yan hangisi?"
    }
   },
   {
@@ -1660,7 +1727,8 @@
    "kaynak_metin": "Jung psikolojisinde 'yansıtma', kişinin kendi içinde fark etmediği bir özelliği başkasında görmesi ve ona orada tepki vermesidir. Birinde bizi ölçüsüzce öfkelendiren şey, çoğu zaman kendimizde tanımadığımız bir yana işaret eder.",
    "basliklar": {
     "soru": "Onda seni bu kadar sinirlendiren şey sende de olabilir mi?",
-    "olunca": "Birine ölçüsüzce öfkelendiğinde aslında kime bakıyorsun?"
+    "olunca": "Birine ölçüsüzce öfkelendiğinde aslında kime bakıyorsun?",
+    "gore": "Carl Jung'a göre onda seni bu kadar sinirlendiren şey sende de olabilir mi?"
    }
   },
   {
@@ -1676,7 +1744,8 @@
    "kaynak_metin": "'Persona' Latincede tiyatro oyuncusunun maskesi demektir. Jung bu sözcüğü, insanın topluma uyum sağlamak için taktığı sosyal yüz için kullanır. Sorun maskenin varlığı değil, insanın kendini maskesiyle bir sanmasıdır.",
    "basliklar": {
     "soru": "Herkesin sevdiği o kişi gerçekten sen misin?",
-    "olunca": "Maskeni çok uzun süre takınca altındaki yüze ne olur?"
+    "olunca": "Maskeni çok uzun süre takınca altındaki yüze ne olur?",
+    "gore": "Carl Jung'a göre herkesin sevdiği o kişi gerçekten sen misin?"
    }
   },
   {
@@ -1708,7 +1777,8 @@
    "kaynak_metin": "Jung'a göre rüyalar çoğu zaman bilincin tek yanlı tutumunu dengeler; buna rüyanın telafi edici işlevi der. Gündüz görmezden geldiğimiz şey, gece rüyada karşımıza çıkabilir.",
    "basliklar": {
     "soru": "Gündüz görmezden geldiğin şey gece rüyana mı giriyor?",
-    "olunca": "Bir duyguyu gündüz bastırınca gece rüyanda ne olur?"
+    "olunca": "Bir duyguyu gündüz bastırınca gece rüyanda ne olur?",
+    "gore": "Carl Jung'a göre gündüz görmezden geldiğin şey gece rüyana mı giriyor?"
    }
   },
   {
@@ -1724,7 +1794,8 @@
    "kaynak_metin": "Bireyleşme, Jung psikolojisinde kişinin toplumun ve ailenin biçtiği rolleri aşarak bölünmemiş, bütün bir birey olma sürecidir. Bu yolculuk, gölgeyle yüzleşmeyi ve içindeki karşıtlıkları kabul etmeyi gerektirir.",
    "basliklar": {
     "soru": "Başkalarının beklediği kişi olmaktan ne zaman yorulacaksın?",
-    "seslenme": "Sana biçilen rolleri bir bir çıkardığında geriye kalan sensin"
+    "seslenme": "Sana biçilen rolleri bir bir çıkardığında geriye kalan sensin",
+    "gore": "Carl Jung'a göre başkalarının beklediği kişi olmaktan ne zaman yorulacaksın?"
    }
   },
   {
@@ -1740,7 +1811,8 @@
    "kaynak_metin": "Jung, kelime çağrışım deneylerinde bazı sözcüklere verilen tepkilerin geciktiğini ya da bozulduğunu gözlemledi ve bunu duygu yüklü 'kompleks'lere bağladı. Kompleks, tetiklendiğinde kişinin ölçüsüz tepki vermesine yol açan duygu yüklü bir düğümdür.",
    "basliklar": {
     "soru": "Küçücük bir söz seni neden bu kadar büyük sarsıyor?",
-    "olunca": "Bir kelime içindeki eski düğüme dokununca ne olur?"
+    "olunca": "Bir kelime içindeki eski düğüme dokununca ne olur?",
+    "gore": "Carl Jung'a göre küçücük bir söz seni neden bu kadar büyük sarsıyor?"
    }
   },
   {
@@ -1769,10 +1841,11 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Zeigarnik_etkisi",
    "atif": null,
-   "kaynak_metin": "Psikolog Bluma Zeigarnik 1927'de yayımladığı çalışmada, yarıda kesilen işlerin tamamlanmış işlerden daha iyi hatırlandığını gösterdi. Buna Zeigarnik etkisi denir: bitmemiş iş zihinde açık kalır.",
+   "kaynak_metin": "Psikolog Bluma Zeigarnik 1927'de yayımladığı çalışmada, yarıda kesilen işlerin tamamlanmış işlerden daha iyi hatırlandığını bildirdi; bu bulguya Zeigarnik etkisi denir. Ancak sonraki çalışmalar bu hafıza üstünlüğünü tutarlı biçimde tekrarlayamadı; 2025'te yayımlanan bir meta-analiz yarım işlerin daha iyi hatırlandığına dair genel bir etki bulmadı. Daha sağlam görünen bulgu, insanların yarıda kalan işe geri dönme eğilimidir.",
    "basliklar": {
     "soru": "Yarım bıraktığın işler gece neden aklına geliyor?",
-    "seslenme": "Zihnin bitirdiğini unutur, yarım bıraktığını saklar"
+    "seslenme": "Zihnin bitirdiğini unutur, yarım bıraktığını saklar",
+    "gore": "Bluma Zeigarnik'e göre yarım bıraktığın işler gece neden aklına geliyor?"
    }
   },
   {
@@ -1788,7 +1861,8 @@
    "kaynak_metin": "Leon Festinger 1957'de bilişsel çelişki kuramını ortaya koydu: İnsan, inancıyla davranışı çeliştiğinde rahatsızlık duyar ve çoğu zaman davranışını değil inancını değiştirerek bu rahatsızlığı giderir.",
    "basliklar": {
     "soru": "Yanlış olduğunu bildiğin şeye neden bahane buluyorsun?",
-    "olunca": "Yaptığın şey inandığın şeyle çelişince zihnin ne yapar?"
+    "olunca": "Yaptığın şey inandığın şeyle çelişince zihnin ne yapar?",
+    "gore": "Leon Festinger'e göre yanlış olduğunu bildiğin şeye neden bahane buluyorsun?"
    }
   },
   {
@@ -1801,10 +1875,11 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Kazan%C4%B1lm%C4%B1%C5%9F_ba%C5%9Far%C4%B1s%C4%B1zl%C4%B1k_sendromu",
    "atif": null,
-   "kaynak_metin": "Martin Seligman ve arkadaşlarının 1960'ların sonunda yaptığı deneyler şunu gösterdi: Kaçamayacağı olumsuz bir duruma tekrar tekrar maruz kalan canlı, sonradan kaçış mümkün olduğunda bile denemeyi bırakabiliyor. Buna öğrenilmiş çaresizlik denir.",
+   "kaynak_metin": "Martin Seligman ve Steven Maier'in 1967'de köpeklerle yaptığı deneylerde, kaçamayacakları elektrik şokuna maruz kalan hayvanlar sonradan kaçış mümkün olduğunda bile çoğu zaman denemedi. Buna öğrenilmiş çaresizlik dendi. Elli yıl sonra Maier ve Seligman, yeni sinirbilim bulgularıyla edilgenliğin öğrenilmediğini, varsayılan tepki olduğunu; asıl öğrenilenin kontrol edebilmek olduğunu yazdı.",
    "basliklar": {
     "soru": "Kapı artık açıkken neden hâlâ çıkmayı denemiyorsun?",
-    "seslenme": "Bir zamanlar çıkamadığın için bugün denemiyorsun bile"
+    "seslenme": "Bir zamanlar çıkamadığın için bugün denemiyorsun bile",
+    "gore": "Martin Seligman'a göre kapı artık açıkken neden hâlâ çıkmayı denemiyorsun?"
    }
   },
   {
@@ -1833,10 +1908,11 @@
    ],
    "url": "https://tr.wikipedia.org/wiki/Beyaz_ay%C4%B1_problemi",
    "atif": null,
-   "kaynak_metin": "Daniel Wegner'in 1987'de yayımlanan deneyinde katılımcılardan beyaz bir ayıyı düşünmemeleri istendi. Düşünceyi bastırmaya çalıştıkça beyaz ayı akıllarına daha sık geldi.",
+   "kaynak_metin": "Daniel Wegner ve arkadaşlarının 1987'de yayımlanan deneyinde katılımcılardan beş dakika boyunca beyaz bir ayıyı düşünmemeleri istendi; yine de ayı akıllarına dakikada bir kereden fazla geldi. Sonra ayıyı düşünmeleri serbest bırakılınca, önce bastırmaya çalışanlar onu baştan beri düşünenlerden daha sık düşündü. Bu geri tepme etkisi sonraki çalışmalarda her zaman aynı güçte çıkmadı.",
    "basliklar": {
     "soru": "Düşünmemeye çalıştığın şey neden aklından çıkmıyor?",
-    "olunca": "Bir düşünceyi bastırmaya çalışınca neden daha çok büyür?"
+    "olunca": "Bir düşünceyi bastırmaya çalışınca neden daha çok büyür?",
+    "gore": "Daniel Wegner'e göre düşünmemeye çalıştığın şey neden aklından çıkmıyor?"
    }
   },
   {
@@ -1900,7 +1976,8 @@
    "kaynak_metin": "Psikolog Mihaly Csikszentmihalyi 'akış' adını verdiği hâli tanımladı: Kişi, becerisine denk bir zorlukla uğraşırken kendini işe öyle kaptırır ki zamanın nasıl geçtiğini fark etmez.",
    "basliklar": {
     "soru": "En son ne zaman saatin nasıl geçtiğini anlamadın?",
-    "olunca": "İş ne çok kolay ne çok zor olduğunda zihnine ne olur?"
+    "olunca": "İş ne çok kolay ne çok zor olduğunda zihnine ne olur?",
+    "gore": "Mihaly Csikszentmihalyi'ye göre en son ne zaman saatin nasıl geçtiğini anlamadın?"
    }
   },
   {
@@ -1916,7 +1993,8 @@
    "kaynak_metin": "Psikolog Kristin Neff öz-şefkati üç bileşenle tanımlar: kendine nezaket, acının insan olmanın ortak bir parçası olduğunu görmek ve duygularını abartmadan fark etmek.",
    "basliklar": {
     "liste": "Öz-şefkatin üç bileşeni: sende hangisi eksik?",
-    "soru": "Arkadaşına söylemeyeceğin sözü kendine neden söylüyorsun?"
+    "soru": "Arkadaşına söylemeyeceğin sözü kendine neden söylüyorsun?",
+    "gore": "Kristin Neff'e göre arkadaşına söylemeyeceğin sözü kendine neden söylüyorsun?"
    }
   },
   {
@@ -1932,7 +2010,8 @@
    "kaynak_metin": "John Bowlby'nin bağlanma kuramına göre çocuğun bakım verenle kurduğu ilk bağ, sonraki ilişkilerinin örneği olur. Mary Ainsworth 'Yabancı Durum' deneyiyle güvenli, kaygılı ve kaçıngan bağlanma örüntülerini tanımladı.",
    "basliklar": {
     "soru": "Yakınlık sana neden bazen tehdit gibi geliyor?",
-    "olunca": "Biri sana yaklaşınca neden geri çekiliyorsun?"
+    "olunca": "Biri sana yaklaşınca neden geri çekiliyorsun?",
+    "gore": "John Bowlby'ye göre yakınlık sana neden bazen tehdit gibi geliyor?"
    }
   },
   {
@@ -1948,7 +2027,8 @@
    "kaynak_metin": "Psikolog Carl Rogers 'Kişi Olmaya Dair' kitabında şu paradoksu yazar: Kendimi olduğum gibi kabul ettiğimde değişebilirim.",
    "basliklar": {
     "soru": "Kendini sevmek için önce değişmen mi gerekiyor?",
-    "sonda": "Kendimi olduğum gibi kabul ettiğimde değişebilirim (Carl Rogers)"
+    "sonda": "Kendimi olduğum gibi kabul ettiğimde değişebilirim (Carl Rogers)",
+    "gore": "Carl Rogers'a göre kendini sevmek için önce değişmen mi gerekiyor?"
    }
   },
   {
@@ -2012,7 +2092,8 @@
    "kaynak_metin": "Roy Baumeister ve arkadaşlarının 2001 tarihli 'Kötü, iyiden güçlüdür' başlıklı derlemesi şunu ortaya koyar: Olumsuz olaylar, sözler ve duygular zihinde olumlu olanlardan daha güçlü ve kalıcı iz bırakır.",
    "basliklar": {
     "soru": "On övgüyü unutup tek eleştiriyi neden hatırlıyorsun?",
-    "seslenme": "Zihnin kötüyü iyiden daha yüksek sesle kaydeder; bunu bilirsen daha az kanarsın"
+    "seslenme": "Zihnin kötüyü iyiden daha yüksek sesle kaydeder; bunu bilirsen daha az kanarsın",
+    "gore": "Roy Baumeister'a göre on övgüyü unutup tek eleştiriyi neden hatırlıyorsun?"
    }
   },
   {
@@ -2028,7 +2109,8 @@
    "kaynak_metin": "Psikolog Susan Nolen-Hoeksema'nın araştırmaları, sorunu çözmeye yönelmeden aynı olumsuz düşünceyi tekrar tekrar evirip çevirmenin (ruminasyon) üzüntüyü uzattığını ve derinleştirdiğini gösterdi.",
    "basliklar": {
     "soru": "Aynı düşünceyi yüzüncü kez çevirmek sana ne kazandırdı?",
-    "olunca": "Bir düşünceyi çözmeden döndürüp durduğunda ne olur?"
+    "olunca": "Bir düşünceyi çözmeden döndürüp durduğunda ne olur?",
+    "gore": "Susan Nolen-Hoeksema'ya göre aynı düşünceyi yüzüncü kez çevirmek sana ne kazandırdı?"
    }
   },
   {
@@ -2044,7 +2126,1081 @@
    "kaynak_metin": "Nazi toplama kamplarından sağ çıkan psikiyatr Viktor Frankl 'İnsanın Anlam Arayışı'nda şunu yazar: İnsandan her şey alınabilir, bir şey dışında: hangi koşulda olursa olsun kendi tutumunu seçme özgürlüğü.",
    "basliklar": {
     "soru": "Her şeyin elinden alınsa geriye ne kalır?",
-    "sonda": "İnsandan her şey alınabilir, tutumunu seçme özgürlüğü dışında (Frankl)"
+    "sonda": "İnsandan her şey alınabilir, tutumunu seçme özgürlüğü dışında (Frankl)",
+    "gore": "Frankl'a göre insandan her şey alınabilir, tutumunu seçme özgürlüğü dışında"
+   }
+  },
+  {
+   "id": "tao-yetinmek",
+   "dusunur": "lao-tzu",
+   "ad": "Lao Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "yetinme"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+   "atif": {
+    "eser": "Tao Te Ching",
+    "birim": "bölüm",
+    "no": 46,
+    "ana_imge": "yetinmeyi bilmemekten büyük felaket yoktur"
+   },
+   "kaynak_metin": "Tao Te Ching'in 46. bölümünde, yetinmeyi bilmemekten büyük felaket, daha fazlasını istemekten büyük kusur olmadığı söylenir. Yetinmeyi bilen kişinin yetinmesi kalıcı bir doyumdur.",
+   "basliklar": {
+    "olunca": "Hep bir fazlasını isterken elindekini neden göremiyorsun?",
+    "seslenme": "Yetinmeyi bilmezsen hiçbir şey sana yetmez"
+   }
+  },
+  {
+   "id": "tao-zor-kolayken",
+   "dusunur": "lao-tzu",
+   "ad": "Lao Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "kucuk-adim"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+   "atif": {
+    "eser": "Tao Te Ching",
+    "birim": "bölüm",
+    "no": 63,
+    "ana_imge": "zoru kolayken, büyüğü küçükken ele al"
+   },
+   "kaynak_metin": "Tao Te Ching'in 63. bölümü, zor işin daha kolayken, büyük işin daha küçükken ele alınmasını öğütler. Bilge büyük işe girişmez gibi görünür ama büyüğü küçük parçalarla başarır.",
+   "basliklar": {
+    "soru": "Ertelediğin iş neden her gün biraz daha büyüyor?",
+    "seslenme": "Zor olanı kolayken yapmalısın; büyüğü küçükken",
+    "gore": "Lao Tzu'ya göre ertelediğin iş neden her gün biraz daha büyüyor?"
+   }
+  },
+  {
+   "id": "tao-geride-durmak",
+   "dusunur": "lao-tzu",
+   "ad": "Lao Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "alcakgonulluluk"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+   "atif": {
+    "eser": "Tao Te Ching",
+    "birim": "bölüm",
+    "no": 7,
+    "ana_imge": "bilge kendini geride tutar ve öne çıkar"
+   },
+   "kaynak_metin": "Tao Te Ching'in 7. bölümünde bilge kendini geride tutar ve böylece öne çıkar; kendini dışarıda bırakır ve böylece korunur. Bölüm bunu, kendisi için yaşamadığı için uzun süren gök ve yere benzetir.",
+   "basliklar": {
+    "soru": "Öne geçmeye çalışmayı bıraksan neden daha çok görünürsün?",
+    "olunca": "Kendini geri çektiğinde ne kazanırsın?",
+    "gore": "Lao Tzu'ya göre öne geçmeye çalışmayı bıraksan neden daha çok görünürsün?"
+   }
+  },
+  {
+   "id": "tao-deniz-vadiler",
+   "dusunur": "lao-tzu",
+   "ad": "Lao Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "liderlik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+   "atif": {
+    "eser": "Tao Te Ching",
+    "birim": "bölüm",
+    "no": 66,
+    "ana_imge": "deniz vadilerin hükümdarıdır çünkü aşağıda durur"
+   },
+   "kaynak_metin": "Tao Te Ching'in 66. bölümüne göre ırmaklar ve deniz yüzlerce vadinin hükümdarıdır, çünkü onların aşağısında durmayı bilirler. Halkın önünde olmak isteyen, kendini onların arkasına koyar.",
+   "basliklar": {
+    "soru": "Deniz bütün ırmakları neden kendine çekebiliyor?",
+    "seslenme": "Yükselmek istiyorsan önce aşağıda durmayı öğrenmelisin",
+    "gore": "Lao Tzu'ya göre deniz bütün ırmakları neden kendine çekebiliyor?"
+   }
+  },
+  {
+   "id": "chuang-kuyu-kurbagasi",
+   "dusunur": "chuang-tzu",
+   "ad": "Chuang Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "algi"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
+   "atif": null,
+   "kaynak_metin": "Zhuangzi'nin Güz Selleri bölümündeki benzetmeye göre kuyudaki kurbağaya denizden söz edemezsin, çünkü o yalnızca kuyusunu bilir. Yazın böceğine de buzu anlatamazsın, çünkü o yalnızca kendi mevsimini tanır.",
+   "basliklar": {
+    "kissa": "Kuyudaki kurbağanın öyküsü: denizi hiç görmeyen denize inanır mı?",
+    "soru": "Dünyayı tanıdığını sanıyorsun; peki hangi kuyunun içindesin?"
+   }
+  },
+  {
+   "id": "chuang-baliklarin-mutlulugu",
+   "dusunur": "chuang-tzu",
+   "ad": "Chuang Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "bakis"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
+   "atif": null,
+   "kaynak_metin": "Zhuangzi'de anlatılır: Zhuangzi ile dostu Huizi bir köprüden suya bakar. Zhuangzi balıkların keyifle yüzdüğünü söyler. Huizi sorar: sen balık değilsin, balıkların mutlu olduğunu nereden bilirsin? Zhuangzi de karşılık verir: sen ben değilsin, benim bilmediğimi nereden bilirsin?",
+   "basliklar": {
+    "kissa": "Köprüdeki iki dostun öyküsü: balıkların mutlu olduğunu kim bilebilir?",
+    "soru": "Başkasının içini bildiğinden nasıl bu kadar eminsin?",
+    "gore": "Chuang Tzu'ya göre başkasının içini bildiğinden nasıl bu kadar eminsin?"
+   }
+  },
+  {
+   "id": "chuang-esinin-olumu",
+   "dusunur": "chuang-tzu",
+   "ad": "Chuang Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "yas"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
+   "atif": null,
+   "kaynak_metin": "Zhuangzi'de anlatılır: Zhuangzi'nin eşi ölünce dostu Huizi taziyeye gelir ve onu bir çanağa vurup şarkı söylerken bulur. Zhuangzi önce kendisinin de yas tuttuğunu, sonra yaşamla ölümün mevsimler gibi birbirini izlediğini düşünüp ağlamayı bıraktığını anlatır.",
+   "basliklar": {
+    "kissa": "Eşinin ardından şarkı söyleyen filozofun öyküsü",
+    "soru": "Kaybı mevsimlerin dönüşü gibi görmek mümkün mü?",
+    "gore": "Chuang Tzu'ya göre kaybı mevsimlerin dönüşü gibi görmek mümkün mü?"
+   }
+  },
+  {
+   "id": "chuang-sabah-uc",
+   "dusunur": "chuang-tzu",
+   "ad": "Chuang Tzu",
+   "gelenek": "dogu",
+   "temalar": [
+    "tepki"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
+   "atif": null,
+   "kaynak_metin": "Zhuangzi'deki öyküde bir maymun bakıcısı maymunlara sabah üç, akşam dört kestane vereceğini söyler; maymunlar öfkelenir. Sabah dört, akşam üç deyince hepsi sevinir. Toplam değişmemiş, yalnızca bakışları değişmiştir.",
+   "basliklar": {
+    "kissa": "Sabah üç, akşam dört: kestaneye kızan maymunların öyküsü",
+    "soru": "Seni kızdıran şey gerçekten değişti mi, yoksa yalnız sırası mı?",
+    "gore": "Chuang Tzu'ya göre seni kızdıran şey gerçekten değişti mi, yoksa yalnız sırası mı?"
+   }
+  },
+  {
+   "id": "buda-tuz-avucu",
+   "dusunur": "buda",
+   "ad": "Buda",
+   "gelenek": "dogu",
+   "temalar": [
+    "aci-pisme"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+   "atif": null,
+   "kaynak_metin": "Lonaphala Sutta'daki benzetmeye göre bir avuç tuzu küçük bir kaba atarsan su içilmez olur; aynı avuç tuzu büyük bir ırmağa atarsan suyun tadı değişmez. Buda, aynı kötü eylemin dar bir gönülde ağır, geniş bir gönülde hafif sonuç verdiğini anlatır.",
+   "basliklar": {
+    "kissa": "Bir avuç tuz öyküsü: bardağa mı atarsın, ırmağa mı?",
+    "soru": "Acın mı çok büyük, yoksa onu koyduğun kap mı küçük?",
+    "gore": "Buda'ya göre acın mı çok büyük, yoksa onu koyduğun kap mı küçük?"
+   }
+  },
+  {
+   "id": "buda-kalama",
+   "dusunur": "buda",
+   "ad": "Buda",
+   "gelenek": "dogu",
+   "temalar": [
+    "sorgulama"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+   "atif": null,
+   "kaynak_metin": "Kalama Sutta'da Buda, Kalama halkına bir öğretiyi yalnızca gelenek olduğu, söylenti olduğu, bir metinde yazdığı ya da öğretmen saygın olduğu için kabul etmemelerini söyler. Ölçü, öğretinin kişide ve başkalarında zarara mı iyiliğe mi yol açtığını kendileri görmeleridir.",
+   "basliklar": {
+    "soru": "İnandığın şeyi gerçekten sınadın mı, yoksa sadece duydun mu?",
+    "gore": "Buda'ya göre bir öğreti, kendin sınamadan kabul edilmez"
+   }
+  },
+  {
+   "id": "buda-angulimala",
+   "dusunur": "buda",
+   "ad": "Buda",
+   "gelenek": "dogu",
+   "temalar": [
+    "degisim"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+   "atif": null,
+   "kaynak_metin": "Angulimala Sutta'da anlatılır: Korkulan haydut Angulimala yürüyen Buda'nın peşine düşer ama ne kadar koşsa ona yetişemez. Durması için bağırınca Buda, kendisinin çoktan durduğunu, asıl durması gerekenin Angulimala olduğunu söyler. Haydut silahını bırakıp keşiş olur.",
+   "basliklar": {
+    "kissa": "Haydut Angulimala'nın öyküsü: koşan mı durmalı, yürüyen mi?",
+    "olunca": "Kaçtığın şeyden değil de koşmaktan vazgeçtiğinde ne olur?"
+   }
+  },
+  {
+   "id": "buda-gecicilik",
+   "dusunur": "buda",
+   "ad": "Buda",
+   "gelenek": "dogu",
+   "temalar": [
+    "degisim"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+   "atif": null,
+   "kaynak_metin": "Dhammapada'nın bir dizesinde, koşullanmış her şeyin geçici olduğunu bilgelikle gören kişinin acıdan uzaklaştığı söylenir; arınmanın yolu budur. Budizmde bu geçicilik ilkesi anicca diye bilinir.",
+   "basliklar": {
+    "soru": "Hiçbir şeyin kalıcı olmadığını bilmek seni neden rahatlatsın?",
+    "seslenme": "Bu da geçecek; iyisi de kötüsü de sende kalmayacak",
+    "gore": "Buda'ya göre hiçbir şeyin kalıcı olmadığını bilmek seni neden rahatlatsın?"
+   }
+  },
+  {
+   "id": "buda-lavta-teli",
+   "dusunur": "buda",
+   "ad": "Buda",
+   "gelenek": "dogu",
+   "temalar": [
+    "denge"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+   "atif": null,
+   "kaynak_metin": "Sona Sutta'da Buda, aşırı zorlanan öğrencisi Sona'ya lavta çalmayı sorar: tel çok gerginse de çok gevşekse de iyi ses vermez, ancak doğru gerginlikte güzel çalar. Çabanın da böyle dengeli olması gerektiğini anlatır.",
+   "basliklar": {
+    "kissa": "Lavta teli öyküsü: çok gergin de çalmaz, çok gevşek de",
+    "soru": "Kendini ne zaman fazla geriyorsun, ne zaman fazla salıyorsun?",
+    "gore": "Buda'ya göre kendini ne zaman fazla geriyorsun, ne zaman fazla salıyorsun?"
+   }
+  },
+  {
+   "id": "zen-oyle-mi",
+   "dusunur": "zen",
+   "ad": "Zen",
+   "gelenek": "dogu",
+   "temalar": [
+    "kabul"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Zen",
+   "atif": null,
+   "kaynak_metin": "Zen öykülerinde anlatılır: Usta Hakuin'i köyde bir bebeğin babası olmakla suçlarlar. O yalnızca öyle mi, der ve bebeğe bakar. Yıllar sonra gerçek ortaya çıkıp özür dilediklerinde yine öyle mi, der ve çocuğu geri verir.",
+   "basliklar": {
+    "kissa": "Öyle mi diyen ustanın öyküsü: suçlandığında da aklandığında da",
+    "soru": "Hakkında söylenene hemen karşılık vermesen ne kaybedersin?",
+    "gore": "Zen'e göre hakkında söylenene hemen karşılık vermesen ne kaybedersin?"
+   }
+  },
+  {
+   "id": "zen-ryokan-ay",
+   "dusunur": "zen",
+   "ad": "Zen",
+   "gelenek": "dogu",
+   "temalar": [
+    "merhamet"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Zen",
+   "atif": null,
+   "kaynak_metin": "Zen öykülerinde anlatılır: Dağdaki kulübesine giren hırsız, keşiş Ryokan'ın evinde çalacak bir şey bulamaz. Ryokan ona üzerindeki giysiyi verir. Hırsız gidince ayı seyrederken ona bu güzel ayı da verebilmiş olmayı diler.",
+   "basliklar": {
+    "kissa": "Hırsıza ayı vermek isteyen keşişin öyküsü",
+    "soru": "Senden bir şey alan birine hâlâ ne verebilirsin?",
+    "gore": "Zen'e göre senden bir şey alan birine hâlâ ne verebilirsin?"
+   }
+  },
+  {
+   "id": "gita-kendi-yolu",
+   "dusunur": "gita",
+   "ad": "Bhagavad Gita",
+   "gelenek": "dogu",
+   "temalar": [
+    "kiyas"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Bhagavad_Gita",
+   "atif": null,
+   "kaynak_metin": "Bhagavad Gita'nın üçüncü bölümünde, kişinin kendi görevini kusurlu da olsa yapmasının, başkasının görevini kusursuz yapmasından daha iyi olduğu söylenir.",
+   "basliklar": {
+    "soru": "Başkasının yolunu izlemek neden seni hep yoruyor?",
+    "seslenme": "Kendi yolunu eksik yürüsen de o senin yolundur",
+    "gore": "Bhagavad Gita'ya göre başkasının yolunu izlemek neden seni hep yoruyor?"
+   }
+  },
+  {
+   "id": "gita-zihin-dost",
+   "dusunur": "gita",
+   "ad": "Bhagavad Gita",
+   "gelenek": "dogu",
+   "temalar": [
+    "dusunce"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Bhagavad_Gita",
+   "atif": null,
+   "kaynak_metin": "Bhagavad Gita'nın altıncı bölümüne göre kişi kendini kendi çabasıyla yükseltmeli, kendini aşağı çekmemelidir; çünkü zihin, kişinin hem dostu hem de düşmanı olabilir.",
+   "basliklar": {
+    "soru": "Zihnin bugün senin dostun mu, düşmanın mı?",
+    "olunca": "Kendi zihnin sana karşı döndüğünde ne yaparsın?",
+    "gore": "Bhagavad Gita'ya göre zihnin bugün senin dostun mu, düşmanın mı?"
+   }
+  },
+  {
+   "id": "patanjali-pratik",
+   "dusunur": "patanjali",
+   "ad": "Patanjali",
+   "gelenek": "dogu",
+   "temalar": [
+    "aliskanlik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Patanjali",
+   "atif": null,
+   "kaynak_metin": "Patanjali'nin Yoga Sutraları'na göre zihnin dalgalanmaları iki yolla durulur: sürekli uygulama ve bağlanmamak. Uygulama uzun süre, ara vermeden ve özenle sürdürüldüğünde sağlamlaşır.",
+   "basliklar": {
+    "soru": "Huzur bir anda mı gelir, yoksa her gün biraz biraz mı?",
+    "gore": "Patanjali'ye göre zihin uygulama ve bırakmayla durulur"
+   }
+  },
+  {
+   "id": "konfucyus-istemedigini",
+   "dusunur": "konfucyus",
+   "ad": "Konfüçyüs",
+   "gelenek": "dogu",
+   "temalar": [
+    "merhamet"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs",
+   "atif": null,
+   "kaynak_metin": "Konuşmalar'da (Lunyu) bir öğrenci ömür boyu uyulacak tek bir söz olup olmadığını sorar. Konfüçyüs karşılıklılığı gösterir: kendine yapılmasını istemediğin şeyi başkasına yapma.",
+   "basliklar": {
+    "soru": "Ömür boyu tek bir kurala uyacak olsan hangisi olurdu?",
+    "seslenme": "Sana yapılmasını istemediğini başkasına yapma; gerisi bunun açılımıdır",
+    "gore": "Konfüçyüs'e göre ömür boyu tek bir kurala uyacak olsan hangisi olurdu?"
+   }
+  },
+  {
+   "id": "konfucyus-hata",
+   "dusunur": "konfucyus",
+   "ad": "Konfüçyüs",
+   "gelenek": "dogu",
+   "temalar": [
+    "ogrenme"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs",
+   "atif": null,
+   "kaynak_metin": "Konuşmalar'da (Lunyu) Konfüçyüs'e göre asıl hata, bir hata yapıp onu düzeltmemektir.",
+   "basliklar": {
+    "soru": "Hata yapmaktan mı korkuyorsun, onu kabul etmekten mi?",
+    "olunca": "Hatanı düzeltmek yerine savunduğunda ne olur?",
+    "gore": "Konfüçyüs'e göre hata yapmaktan mı korkuyorsun, onu kabul etmekten mi?"
+   }
+  },
+  {
+   "id": "mevlana-musa-coban",
+   "dusunur": "mevlana",
+   "ad": "Mevlânâ",
+   "gelenek": "tasavvuf",
+   "temalar": [
+    "yargi"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Mesnevi",
+   "atif": null,
+   "kaynak_metin": "Mesnevi'de Musa, Tanrı'ya kendi sade diliyle seslenen bir çobanı bu sözlerin uygunsuz olduğu gerekçesiyle azarlar. Çoban üzülüp çöle gider. Ardından Musa'ya, kulların gönlünü ayırmak için değil birleştirmek için gönderildiği bildirilir; Musa çobanı arayıp bulur ve gönlünü alır.",
+   "basliklar": {
+    "kissa": "Musa ile çoban öyküsü: sözün mü önemli, gönlün mü?",
+    "soru": "Başkasının samimiyetini kendi kalıbınla mı ölçüyorsun?",
+    "gore": "Mevlânâ'ya göre başkasının samimiyetini kendi kalıbınla mı ölçüyorsun?"
+   }
+  },
+  {
+   "id": "mevlana-bakkal-papagan",
+   "dusunur": "mevlana",
+   "ad": "Mevlânâ",
+   "gelenek": "tasavvuf",
+   "temalar": [
+    "yansitma"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Mesnevi",
+   "atif": null,
+   "kaynak_metin": "Mesnevi'nin ilk öykülerinden birinde bir bakkalın konuşan papağanı dükkândaki yağ şişelerini döker; bakkal kızıp onun başına vurur, papağanın tüyleri dökülür ve susar. Bir gün başı kel bir dervişi görünce papağan yeniden konuşur: sen de mi yağ döktün? Mevlânâ, insanın başkasını kendine kıyaslayarak yanıldığını anlatır.",
+   "basliklar": {
+    "kissa": "Kel dervişe seslenen papağanın öyküsü: herkes senin gibi mi?",
+    "soru": "Başkasında gördüğün kusur senin aynan olabilir mi?",
+    "gore": "Mevlânâ'ya göre başkasında gördüğün kusur senin aynan olabilir mi?"
+   }
+  },
+  {
+   "id": "mevlana-uc-balik",
+   "dusunur": "mevlana",
+   "ad": "Mevlânâ",
+   "gelenek": "tasavvuf",
+   "temalar": [
+    "cesaret"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Mesnevi",
+   "atif": null,
+   "kaynak_metin": "Mesnevi'de bir gölde üç balık yaşar. Avcıların geldiğini görünce akıllısı hemen yola çıkıp denize ulaşır. İkincisi ölü taklidi yaparak kurtulur. Üçüncüsü oyalanır ve ağa takılır. Öykü, tehlikeyi görünce harekete geçmeyi öğütler.",
+   "basliklar": {
+    "soru": "Mesnevi'deki üç balık: sen hangisisin?",
+    "kissa": "Gölden kaçan balığın öyküsü: ne zaman yola çıkmalı?"
+   }
+  },
+  {
+   "id": "gazali-kendini-bilmek",
+   "dusunur": "gazali",
+   "ad": "Gazâlî",
+   "gelenek": "tasavvuf",
+   "temalar": [
+    "kendini-bilme"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Kimy%C3%A2-y%C4%B1_Sa%C3%A2det",
+   "atif": null,
+   "kaynak_metin": "Gazâlî, Kimyâ-yı Saâdet'e kendini bilmenin, Tanrı'yı bilmenin anahtarı olduğu düşüncesiyle başlar. Ona göre insan kendi hakikatini tanımadan başka bir şeyi gerçekten tanıyamaz.",
+   "basliklar": {
+    "soru": "Kendini tanımadan neyi tanıyabilirsin ki?",
+    "gore": "Gazâlî'ye göre her bilginin anahtarı kendini bilmektir"
+   }
+  },
+  {
+   "id": "attar-yedi-vadi",
+   "dusunur": "attar",
+   "ad": "Feridüddin Attâr",
+   "gelenek": "tasavvuf",
+   "temalar": [
+    "arayis"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Mant%C4%B1ku%27t-Tayr",
+   "atif": null,
+   "kaynak_metin": "Attâr'ın Mantıku't-Tayr'ında kuşların aşması gereken yedi vadi sayılır: talep, aşk, marifet, istiğna, tevhid, hayret ve fakr ile fena. Her vadi yolcudan bir şeyi bırakmasını ister.",
+   "basliklar": {
+    "liste": "Attâr'ın yedi vadisi: sen şu an hangisindesin?",
+    "soru": "Yolun sonunda neyi bırakmış olacaksın?",
+    "gore": "Feridüddin Attâr'a göre yolun sonunda neyi bırakmış olacaksın?"
+   }
+  },
+  {
+   "id": "marcus-simdiki-an",
+   "dusunur": "marcus-aurelius",
+   "ad": "Marcus Aurelius",
+   "gelenek": "bati",
+   "temalar": [
+    "simdi"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Kendime_D%C3%BC%C5%9F%C3%BCnceler",
+   "atif": null,
+   "kaynak_metin": "Marcus Aurelius Kendime Düşünceler'de, binlerce yıl yaşasan bile kimsenin şu an yaşadığı hayattan başkasını kaybetmediğini yazar. Geçmiş de gelecek de elimizden alınamaz, çünkü elimizde olan yalnız şimdiki andır.",
+   "basliklar": {
+    "soru": "Kaybetmekten korktuğun şey aslında elinde olan tek an mı?",
+    "seslenme": "Geçmişi de geleceği de kaybedemezsin; elinde yalnızca bu an var",
+    "gore": "Marcus Aurelius'a göre kaybetmekten korktuğun şey aslında elinde olan tek an mı?"
+   }
+  },
+  {
+   "id": "marcus-intikam",
+   "dusunur": "marcus-aurelius",
+   "ad": "Marcus Aurelius",
+   "gelenek": "bati",
+   "temalar": [
+    "ofke"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Kendime_D%C3%BC%C5%9F%C3%BCnceler",
+   "atif": null,
+   "kaynak_metin": "Marcus Aurelius Kendime Düşünceler'de, kendini korumanın en iyi yolunun sana kötülük edene benzememek olduğunu yazar.",
+   "basliklar": {
+    "olunca": "Sana kötülük edene karşılık verince kime benzersin?",
+    "gore": "Marcus Aurelius'a göre en iyi karşılık, ona benzememektir"
+   }
+  },
+  {
+   "id": "marcus-yataktan-kalk",
+   "dusunur": "marcus-aurelius",
+   "ad": "Marcus Aurelius",
+   "gelenek": "bati",
+   "temalar": [
+    "anlam"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Kendime_D%C3%BC%C5%9F%C3%BCnceler",
+   "atif": null,
+   "kaynak_metin": "Marcus Aurelius Kendime Düşünceler'in beşinci kitabını, sabah yataktan çıkmak istemediği anlarda kendine söylediklerle açar: bir insanın işini yapmak için kalkıyorum. Yorganın altında sıcak kalmak için mi yaratıldım?",
+   "basliklar": {
+    "soru": "Bir Roma imparatoru da sabah kalkmakta zorlanıyordu: sen neden kalkıyorsun?",
+    "olunca": "Sabah yataktan çıkmak istemediğinde kendine ne söylersin?"
+   }
+  },
+  {
+   "id": "marcus-on-bin-yil",
+   "dusunur": "marcus-aurelius",
+   "ad": "Marcus Aurelius",
+   "gelenek": "bati",
+   "temalar": [
+    "omur"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Kendime_D%C3%BC%C5%9F%C3%BCnceler",
+   "atif": null,
+   "kaynak_metin": "Marcus Aurelius Kendime Düşünceler'de kendine, on bin yıl yaşayacakmış gibi davranmamayı hatırlatır: ölüm yakındadır; yaşadığın ve elinde olduğu sürece iyi ol.",
+   "basliklar": {
+    "soru": "Ertelediğin iyilik için kaç yılın olduğunu sanıyorsun?",
+    "seslenme": "Sonsuza dek yaşayacakmış gibi ertelemeyi bırakmalısın",
+    "gore": "Marcus Aurelius'a göre ertelediğin iyilik için kaç yılın olduğunu sanıyorsun?"
+   }
+  },
+  {
+   "id": "epiktetos-testi",
+   "dusunur": "epiktetos",
+   "ad": "Epiktetos",
+   "gelenek": "bati",
+   "temalar": [
+    "baglanma"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Epiktetos",
+   "atif": null,
+   "kaynak_metin": "Epiktetos'un El Kitabı'nda, sevdiğin bir şeyin ne olduğunu kendine hatırlatman öğütlenir: bir testiyi seviyorsan, bir testiyi sevdiğini bil; kırıldığında sarsılmazsın.",
+   "basliklar": {
+    "soru": "Sevdiğin şeyin kırılabileceğini bilmek sevgini azaltır mı?",
+    "olunca": "Sevdiğin bir eşya kırıldığında içinde ne kırılır?",
+    "gore": "Epiktetos'a göre sevdiğin şeyin kırılabileceğini bilmek sevgini azaltır mı?"
+   }
+  },
+  {
+   "id": "epiktetos-geri-verdim",
+   "dusunur": "epiktetos",
+   "ad": "Epiktetos",
+   "gelenek": "bati",
+   "temalar": [
+    "birakma"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Epiktetos",
+   "atif": null,
+   "kaynak_metin": "Epiktetos'un El Kitabı'na göre hiçbir şey için kaybettim deme, geri verdim de. Sana verilmiş olanı, elinde olduğu sürece bir yolcunun konakladığı han gibi kullan.",
+   "basliklar": {
+    "soru": "Kaybettiğini sandığın şey hiç gerçekten senin miydi?",
+    "seslenme": "Bir şeyi kaybettiğinde kaybettim deme; geri verdim de",
+    "gore": "Epiktetos'a göre kaybettiğini sandığın şey hiç gerçekten senin miydi?"
+   }
+  },
+  {
+   "id": "epiktetos-sofra",
+   "dusunur": "epiktetos",
+   "ad": "Epiktetos",
+   "gelenek": "bati",
+   "temalar": [
+    "sabir"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Epiktetos",
+   "atif": null,
+   "kaynak_metin": "Epiktetos'un El Kitabı'nda hayat bir sofraya benzetilir: tabak sana gelince elini uzatıp ölçülü al; geçip gittiyse durdurma; henüz gelmediyse uzaktan arzulama, sıranı bekle.",
+   "basliklar": {
+    "kissa": "Epiktetos'un sofra meseli: tabak sana gelmeden uzanma",
+    "soru": "Henüz sırası gelmemiş şeye neden şimdiden uzanıyorsun?",
+    "gore": "Epiktetos'a göre henüz sırası gelmemiş şeye neden şimdiden uzanıyorsun?"
+   }
+  },
+  {
+   "id": "seneca-her-yerde",
+   "dusunur": "seneca",
+   "ad": "Seneca",
+   "gelenek": "bati",
+   "temalar": [
+    "dikkat"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca",
+   "atif": null,
+   "kaynak_metin": "Seneca, Lucilius'a yazdığı ikinci mektupta, her yerde olanın hiçbir yerde olmadığını söyler: sürekli yer değiştiren yolcunun çok tanıdığı olur ama dostu olmaz; durmadan kitap değiştiren de hiçbirinden beslenmez.",
+   "basliklar": {
+    "olunca": "Her şeye yetişmeye çalışırken hiçbir şeyde olmuyor musun?",
+    "seslenme": "Her yerde olmaya çalıştıkça hiçbir yerde olamazsın"
+   }
+  },
+  {
+   "id": "seneca-kendini-goturmek",
+   "dusunur": "seneca",
+   "ad": "Seneca",
+   "gelenek": "bati",
+   "temalar": [
+    "ice-donus"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca",
+   "atif": null,
+   "kaynak_metin": "Seneca'nın Lucilius'a mektuplarından birinde, yolculukların içindeki sıkıntıyı geçirmediğinden yakınan birine Sokrates'in verdiği cevap aktarılır: yolculuğun sana neden yaramadığına şaşırıyorsun, oysa her gittiğin yere kendini de götürüyorsun.",
+   "basliklar": {
+    "soru": "Şehir değiştirmek seni neden değiştirmedi?",
+    "seslenme": "Nereye gidersen git, kendini de yanında götürüyorsun",
+    "gore": "Seneca'ya göre şehir değiştirmek seni neden değiştirmedi?"
+   }
+  },
+  {
+   "id": "platon-at-arabasi",
+   "dusunur": "platon",
+   "ad": "Platon",
+   "gelenek": "bati",
+   "temalar": [
+    "denge"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Phaidros",
+   "atif": null,
+   "kaynak_metin": "Platon, Phaidros diyaloğunda ruhu iki kanatlı atın çektiği bir arabaya benzetir: atlardan biri soylu ve uysal, öteki dik başlı ve azgındır; arabacı ikisini birlikte yönetmeye çalışır.",
+   "basliklar": {
+    "kissa": "İki atlı arabanın öyküsü: dizginleri kim tutuyor?",
+    "soru": "İçindeki iki at farklı yönlere çekiyorsa dizgin kimde?",
+    "gore": "Platon'a göre içindeki iki at farklı yönlere çekiyorsa dizgin kimde?"
+   }
+  },
+  {
+   "id": "sokrates-bilmedigini",
+   "dusunur": "sokrates",
+   "ad": "Sokrates",
+   "gelenek": "bati",
+   "temalar": [
+    "alcakgonulluluk"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Sokrates%27in_Savunmas%C4%B1",
+   "atif": null,
+   "kaynak_metin": "Platon'un Sokrates'in Savunması'nda Sokrates, Delfi kâhininin kimseyi kendisinden bilge saymadığını duyunca şaşırır. Bilge sanılanları sorgulayınca şunu anlar: onlar bilmediklerini bildiklerini sanıyor, kendisi ise bilmediğini biliyordu.",
+   "basliklar": {
+    "kissa": "Kâhinin en bilge dediği adamın öyküsü: Sokrates neyi biliyordu?",
+    "soru": "Bildiğini sandığın şeylerin kaçını gerçekten sınadın?",
+    "gore": "Sokrates'e göre bildiğini sandığın şeylerin kaçını gerçekten sınadın?"
+   }
+  },
+  {
+   "id": "platon-gyges",
+   "dusunur": "platon",
+   "ad": "Platon",
+   "gelenek": "bati",
+   "temalar": [
+    "maske"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Devlet_(Platon)",
+   "atif": null,
+   "kaynak_metin": "Platon'un Devlet'inde Glaukon, Gyges'in yüzüğü öyküsünü anlatır: yüzüğü çevirince görünmez olan çoban bu gücü haksızlık için kullanır. Glaukon'un sorusu şudur: kimse görmeyecek olsa insanlar yine dürüst kalır mıydı?",
+   "basliklar": {
+    "kissa": "Görünmezlik yüzüğü öyküsü: kimse görmese ne yapardın?",
+    "soru": "Kimse görmese de aynı insan mı kalırdın?",
+    "gore": "Platon'a göre kimse görmese de aynı insan mı kalırdın?"
+   }
+  },
+  {
+   "id": "aristoteles-aliskanlik",
+   "dusunur": "aristoteles",
+   "ad": "Aristoteles",
+   "gelenek": "bati",
+   "temalar": [
+    "aliskanlik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Aristoteles",
+   "atif": null,
+   "kaynak_metin": "Aristoteles Nikomakhos'a Etik'te erdemin doğuştan değil alışkanlıkla edinildiğini söyler: adil işler yaparak adil, ölçülü davranarak ölçülü, cesur davranarak cesur oluruz. Ona sıkça atfedilen biz tekrar tekrar yaptığımız şeyiz cümlesi ise Will Durant'ın bu düşünceyi özetlemesidir.",
+   "basliklar": {
+    "soru": "Olmak istediğin kişi, bugün tekrarladığın şeyde mi saklı?",
+    "gore": "Aristoteles'e göre cesur olmanın yolu cesurca davranmaktır"
+   }
+  },
+  {
+   "id": "aristoteles-uc-dostluk",
+   "dusunur": "aristoteles",
+   "ad": "Aristoteles",
+   "gelenek": "bati",
+   "temalar": [
+    "baglanma"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Aristoteles",
+   "atif": null,
+   "kaynak_metin": "Aristoteles Nikomakhos'a Etik'te üç tür dostluk ayırır: yarar için kurulan, haz için kurulan ve iyilik için kurulan dostluk. İlk ikisi yarar ya da haz bitince sona erer; kalıcı olan, kişinin dostunu kendisi için sevdiği dostluktur.",
+   "basliklar": {
+    "liste": "Dostluğun üç hali: seninkiler hangisi?",
+    "soru": "Dostun sana yararlı olmasa da yanında kalır mıydın?",
+    "gore": "Aristoteles'e göre dostun sana yararlı olmasa da yanında kalır mıydın?"
+   }
+  },
+  {
+   "id": "epikuros-dostluk",
+   "dusunur": "epikuros",
+   "ad": "Epikuros",
+   "gelenek": "bati",
+   "temalar": [
+    "yalnizlik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Epik%C3%BCr",
+   "atif": null,
+   "kaynak_metin": "Epikuros'un Temel Öğretiler'inde bilgeliğin, bütün bir hayatın mutluluğu için sağladıkları içinde en büyüğünün dostluk olduğu söylenir.",
+   "basliklar": {
+    "olunca": "Mutluluğu ararken dostlarını nereye koydun?",
+    "gore": "Epikuros'a göre mutluluğun en büyük kaynağı dostluktur"
+   }
+  },
+  {
+   "id": "diogenes-fener",
+   "dusunur": "diogenes",
+   "ad": "Diogenes",
+   "gelenek": "bati",
+   "temalar": [
+    "arayis"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Diyojen",
+   "atif": null,
+   "kaynak_metin": "Diogenes Laertios'un aktarımına göre Diogenes gündüz vakti bir fener yakıp dolaşır, soranlara insan aradığını söyler.",
+   "basliklar": {
+    "kissa": "Gündüz fenerle dolaşan filozofun öyküsü: kimi arıyordu?",
+    "soru": "Kalabalığın içinde en son ne zaman gerçek bir insanla karşılaştın?",
+    "gore": "Diogenes'e göre kalabalığın içinde en son ne zaman gerçek bir insanla karşılaştın?"
+   }
+  },
+  {
+   "id": "diogenes-heykel",
+   "dusunur": "diogenes",
+   "ad": "Diogenes",
+   "gelenek": "bati",
+   "temalar": [
+    "cesaret"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Diyojen",
+   "atif": null,
+   "kaynak_metin": "Diogenes Laertios'un aktarımına göre Diogenes bir heykelden sadaka ister. Nedenini soranlara, reddedilmeye alışmak için çalıştığını söyler.",
+   "basliklar": {
+    "kissa": "Heykelden sadaka isteyen filozofun öyküsü",
+    "soru": "Reddedilmekten korkmasan neyi isterdin?",
+    "gore": "Diogenes'e göre reddedilmekten korkmasan neyi isterdin?"
+   }
+  },
+  {
+   "id": "pascal-kamis",
+   "dusunur": "pascal",
+   "ad": "Pascal",
+   "gelenek": "bati",
+   "temalar": [
+    "dusunce"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Blaise_Pascal",
+   "atif": null,
+   "kaynak_metin": "Pascal Düşünceler'de insanı doğanın en zayıf kamışına benzetir; ama o düşünen bir kamıştır. Evren onu ezse bile insan ezildiğini bildiği için onu ezenden daha soyludur.",
+   "basliklar": {
+    "soru": "Bu kadar kırılganken seni değerli kılan ne?",
+    "gore": "Pascal'a göre insan zayıf bir kamıştır ama düşünen bir kamış"
+   }
+  },
+  {
+   "id": "pascal-kalbin-nedenleri",
+   "dusunur": "pascal",
+   "ad": "Pascal",
+   "gelenek": "bati",
+   "temalar": [
+    "duygu"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Blaise_Pascal",
+   "atif": null,
+   "kaynak_metin": "Pascal Düşünceler'de kalbin, aklın bilmediği nedenleri olduğunu yazar. Ona göre bazı hakikatleri akıl yürüterek değil, kalple tanırız.",
+   "basliklar": {
+    "soru": "Mantığın hayır diyor, kalbin neden hâlâ evet diyor?",
+    "olunca": "Aklınla kalbin farklı şey söylediğinde hangisini dinlersin?",
+    "gore": "Pascal'a göre mantığın hayır diyor, kalbin neden hâlâ evet diyor?"
+   }
+  },
+  {
+   "id": "spinoza-conatus",
+   "dusunur": "spinoza",
+   "ad": "Spinoza",
+   "gelenek": "bati",
+   "temalar": [
+    "arzu"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Baruch_Spinoza",
+   "atif": null,
+   "kaynak_metin": "Spinoza Etika'nın üçüncü bölümünde her şeyin, kendi içinde olduğu ölçüde, kendi varlığını sürdürmeye çabaladığını söyler. Bu çabaya conatus denir; Spinoza insanın özünü de bu çaba olarak görür.",
+   "basliklar": {
+    "soru": "Bütün o çabanın altında aslında ne yatıyor?",
+    "gore": "Spinoza'ya göre her varlık kendi varlığını sürdürmeye çabalar"
+   }
+  },
+  {
+   "id": "kierkegaard-geriye",
+   "dusunur": "kierkegaard",
+   "ad": "Kierkegaard",
+   "gelenek": "bati",
+   "temalar": [
+    "anlam"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
+   "atif": null,
+   "kaynak_metin": "Kierkegaard günlüklerinde hayatın geriye doğru anlaşıldığını ama ileriye doğru yaşanmak zorunda olduğunu yazar. Bu yüzden insan hiçbir anı yaşarken tam olarak anlayamaz.",
+   "basliklar": {
+    "soru": "Bugünü anlamadan yaşamak zorunda olmak seni korkutuyor mu?",
+    "gore": "Kierkegaard'a göre hayat geriye bakınca anlaşılır, ileriye doğru yaşanır"
+   }
+  },
+  {
+   "id": "schopenhauer-istemek",
+   "dusunur": "schopenhauer",
+   "ad": "Schopenhauer",
+   "gelenek": "bati",
+   "temalar": [
+    "ozgurluk"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Arthur_Schopenhauer",
+   "atif": null,
+   "kaynak_metin": "Schopenhauer İrade Özgürlüğü Üzerine adlı denemesinde, insanın istediğini yapabileceğini ama neyi isteyeceğini isteyemeyeceğini öne sürer.",
+   "basliklar": {
+    "soru": "İstediğin şeyi gerçekten sen mi seçtin?",
+    "olunca": "Arzularının nereden geldiğini sorduğunda ne bulursun?",
+    "gore": "Schopenhauer'a göre istediğin şeyi gerçekten sen mi seçtin?"
+   }
+  },
+  {
+   "id": "nietzsche-ebedi-donus",
+   "dusunur": "nietzsche",
+   "ad": "Nietzsche",
+   "gelenek": "bati",
+   "temalar": [
+    "kader"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Friedrich_Nietzsche",
+   "atif": null,
+   "kaynak_metin": "Nietzsche Şen Bilim'de bir düşünce deneyi önerir: bir gün bir cin gelip bu hayatı tıpatıp aynısıyla sonsuz kez yeniden yaşayacağını söylese, onu lanetler miydin yoksa kutsar mıydın?",
+   "basliklar": {
+    "soru": "Bu hayatı aynen tekrar yaşayacak olsan neyi değiştirirdin?",
+    "olunca": "Bugünü sonsuz kez yaşayacağını bilince nasıl yaşardın?",
+    "gore": "Nietzsche'ye göre bu hayatı aynen tekrar yaşayacak olsan neyi değiştirirdin?"
+   }
+  },
+  {
+   "id": "nietzsche-ucurum",
+   "dusunur": "nietzsche",
+   "ad": "Nietzsche",
+   "gelenek": "bati",
+   "temalar": [
+    "golge"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/%C4%B0yinin_ve_K%C3%B6t%C3%BCn%C3%BCn_%C3%96tesinde",
+   "atif": null,
+   "kaynak_metin": "Nietzsche İyinin ve Kötünün Ötesinde'de, canavarlarla savaşan kişinin kendisinin bir canavara dönüşmemeye dikkat etmesi gerektiğini yazar; uçuruma uzun süre bakarsan uçurum da sana bakar.",
+   "basliklar": {
+    "soru": "Savaştığın şeye her gün biraz daha mı benziyorsun?",
+    "seslenme": "Uçuruma uzun bakarsan o da sana bakar",
+    "gore": "Nietzsche'ye göre savaştığın şeye her gün biraz daha mı benziyorsun?"
+   }
+  },
+  {
+   "id": "thoreau-sadelik",
+   "dusunur": "thoreau",
+   "ad": "Thoreau",
+   "gelenek": "bati",
+   "temalar": [
+    "sadelik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Henry_David_Thoreau",
+   "atif": null,
+   "kaynak_metin": "Thoreau Walden'da insanların çoğunun sessiz bir umutsuzluk içinde yaşadığını yazar ve çareyi sadelikte görür: işlerini ikiye üçe indir, yüze bine değil; sadeleş.",
+   "basliklar": {
+    "soru": "Hayatındaki şeylerin kaçı gerçekten gerekli?",
+    "seslenme": "İşlerini ikiye üçe indirmelisin, yüze bine değil",
+    "gore": "Thoreau'ya göre hayatındaki şeylerin kaçı gerçekten gerekli?"
+   }
+  },
+  {
+   "id": "camus-yenilmez-yaz",
+   "dusunur": "camus",
+   "ad": "Albert Camus",
+   "gelenek": "bati",
+   "temalar": [
+    "cesaret"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Albert_Camus",
+   "atif": null,
+   "kaynak_metin": "Albert Camus Tipasa'ya Dönüş denemesinde, kışın ortasında içinde yenilmez bir yaz olduğunu sonunda öğrendiğini yazar.",
+   "basliklar": {
+    "soru": "En karanlık kışında içinde hâlâ ne ısınıyor?",
+    "seslenme": "Kışın ortasında bile içinde yenilmez bir yaz taşıyorsun",
+    "gore": "Albert Camus'ye göre en karanlık kışında içinde hâlâ ne ısınıyor?"
+   }
+  },
+  {
+   "id": "tolstoy-ivan-ilyic",
+   "dusunur": "tolstoy",
+   "ad": "Tolstoy",
+   "gelenek": "bati",
+   "temalar": [
+    "anlam"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Lev_Tolstoy",
+   "atif": null,
+   "kaynak_metin": "Tolstoy'un İvan İlyiç'in Ölümü adlı uzun öyküsünde başarılı bir yargıç, hastalanıp yatağa düşünce ilk kez hayatını sorgular: ya bütün hayatım olması gerektiği gibi olmadıysa?",
+   "basliklar": {
+    "kissa": "İvan İlyiç'in öyküsü: doğru sandığı hayat gerçekten doğru muydu?",
+    "soru": "Herkesin onayladığı hayat seninki mi?",
+    "gore": "Tolstoy'a göre herkesin onayladığı hayat seninki mi?"
+   }
+  },
+  {
+   "id": "hesse-yumurta",
+   "dusunur": "hesse",
+   "ad": "Hermann Hesse",
+   "gelenek": "bati",
+   "temalar": [
+    "degisim"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Hermann_Hesse",
+   "atif": null,
+   "kaynak_metin": "Hermann Hesse'nin Demian romanında Demian, Sinclair'e şu notu yollar: kuş yumurtadan çıkmak için savaşır; yumurta dünyadır; doğmak isteyen bir dünyayı yıkmak zorundadır.",
+   "basliklar": {
+    "soru": "Doğmak için hangi dünyayı yıkman gerekiyor?",
+    "seslenme": "Kabuğun dar geliyorsa büyüyorsun demektir",
+    "gore": "Hermann Hesse'ye göre doğmak için hangi dünyayı yıkman gerekiyor?"
+   }
+  },
+  {
+   "id": "gibran-is-sevgi",
+   "dusunur": "gibran",
+   "ad": "Halil Cibran",
+   "gelenek": "modern",
+   "temalar": [
+    "ask"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
+   "atif": null,
+   "kaynak_metin": "Halil Cibran Ermiş'in İş üzerine bölümünde işin görünür kılınmış sevgi olduğunu söyler; sevgiyle değil isteksizce çalışan, işini bırakıp tapınağın kapısında oturmalıdır.",
+   "basliklar": {
+    "soru": "Yaptığın işte sevgin görünüyor mu?",
+    "gore": "Cibran'a göre iş, görünür kılınmış sevgidir"
+   }
+  },
+  {
+   "id": "gibran-tapinak-sutunlari",
+   "dusunur": "gibran",
+   "ad": "Halil Cibran",
+   "gelenek": "modern",
+   "temalar": [
+    "mesafe"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
+   "atif": null,
+   "kaynak_metin": "Halil Cibran Ermiş'in evlilik üzerine bölümünde birlikteliğin içinde aralık bırakılmasını öğütler: tapınağın sütunları ayrı ayrı durur; meşe ile servi de birbirinin gölgesinde büyümez.",
+   "basliklar": {
+    "soru": "Sevdiğine yer açmak için ne kadar uzakta durmalısın?",
+    "seslenme": "Sevdiğine yer açmalısın: tapınağın sütunları ayrı durur",
+    "gore": "Halil Cibran'a göre sevdiğine yer açmak için ne kadar uzakta durmalısın?"
+   }
+  },
+  {
+   "id": "frankl-anlamin-yollari",
+   "dusunur": "frankl",
+   "ad": "Viktor Frankl",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "anlam"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Viktor_Frankl",
+   "atif": null,
+   "kaynak_metin": "Viktor Frankl İnsanın Anlam Arayışı'nda anlamın üç yoldan bulunabileceğini anlatır: bir iş yaparak ya da bir şey yaratarak, bir şeyi yaşayarak ya da birini severek ve kaçınılmaz bir acı karşısında takınılan tutumla.",
+   "basliklar": {
+    "liste": "Anlamın üç kaynağı: sende hangisi eksik?",
+    "soru": "Değiştiremediğin bir acıya nasıl bir anlam verebilirsin?",
+    "gore": "Viktor Frankl'a göre değiştiremediğin bir acıya nasıl bir anlam verebilirsin?"
+   }
+  },
+  {
+   "id": "fromm-sahip-olmak",
+   "dusunur": "fromm",
+   "ad": "Erich Fromm",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "sahiplik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Erich_Fromm",
+   "atif": null,
+   "kaynak_metin": "Erich Fromm Sahip Olmak ya da Olmak kitabında iki varoluş biçimini karşılaştırır: sahip olma biçiminde insan kendini sahip olduklarıyla tanımlar; olma biçiminde ise yaşadığı, ürettiği ve paylaştığıyla.",
+   "basliklar": {
+    "soru": "Elindekiler gitse geriye kim kalır?",
+    "gore": "Fromm'a göre insan ya sahip olarak ya da olarak yaşar"
+   }
+  },
+  {
+   "id": "fromm-ozgurlukten-kacis",
+   "dusunur": "fromm",
+   "ad": "Erich Fromm",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "ozgurluk"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/%C3%96zg%C3%BCrl%C3%BCkten_Ka%C3%A7%C4%B1%C5%9F",
+   "atif": null,
+   "kaynak_metin": "Erich Fromm Özgürlükten Kaçış'ta, özgürlüğün getirdiği yalnızlık ve belirsizliğin bazı insanları bir otoriteye boyun eğmeye ya da kalabalığa uymaya ittiğini anlatır.",
+   "basliklar": {
+    "soru": "Özgür olmak istiyorsun da neden hep birinin karar vermesini bekliyorsun?",
+    "olunca": "Özgürlüğün ağırlığı omzuna binince neye sığınırsın?",
+    "gore": "Erich Fromm'a göre özgür olmak istiyorsun da neden hep birinin karar vermesini bekliyorsun?"
+   }
+  },
+  {
+   "id": "adler-topluluk-duygusu",
+   "dusunur": "adler",
+   "ad": "Alfred Adler",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "birlik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Alfred_Adler",
+   "atif": null,
+   "kaynak_metin": "Alfred Adler'in bireysel psikolojisinde topluluk duygusu merkezî bir kavramdır: kişinin başkalarına ait hissetmesi ve onlara katkıda bulunma isteği. Adler ruh sağlığını bu duygunun gelişmişliğiyle ilişkilendirir.",
+   "basliklar": {
+    "soru": "Kendini en son ne zaman bir yere ait hissettin?",
+    "gore": "Adler'e göre ruh sağlığının ölçüsü başkalarına katkıdır"
+   }
+  },
+  {
+   "id": "rogers-kosulsuz-kabul",
+   "dusunur": "rogers",
+   "ad": "Carl Rogers",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "deger"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Carl_Rogers",
+   "atif": null,
+   "kaynak_metin": "Carl Rogers'ın danışan merkezli yaklaşımında koşulsuz olumlu saygı, kişiyi düşünce ve duygularından bağımsız olarak değerli kabul etmek demektir. Rogers, insanın en çok böyle bir kabul ortamında değiştiğini savunur.",
+   "basliklar": {
+    "soru": "Sevilmek için hep bir şart mı yerine getirmen gerekiyordu?",
+    "olunca": "Hiçbir şart koşulmadan kabul edildiğinde ne değişir?",
+    "gore": "Carl Rogers'a göre sevilmek için hep bir şart mı yerine getirmen gerekiyordu?"
+   }
+  },
+  {
+   "id": "winnicott-yalniz-kalabilmek",
+   "dusunur": "winnicott",
+   "ad": "Winnicott",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "yalnizlik"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Donald_Winnicott",
+   "atif": null,
+   "kaynak_metin": "Donald Winnicott yalnız kalabilme yetisi üzerine yazısında bir paradoks anlatır: çocuk yalnız kalabilmeyi ilk kez güvendiği birinin yanındayken öğrenir.",
+   "basliklar": {
+    "soru": "Yalnız kalabilmeyi kimin yanında öğrendin?",
+    "olunca": "Kendinle baş başa kalınca huzur mu buluyorsun, kaygı mı?",
+    "gore": "Winnicott'a göre yalnız kalabilmeyi kimin yanında öğrendin?"
+   }
+  },
+  {
+   "id": "seligman-aciklama-tarzi",
+   "dusunur": "seligman",
+   "ad": "Martin Seligman",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "dusunce"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Kazan%C4%B1lm%C4%B1%C5%9F_ba%C5%9Far%C4%B1s%C4%B1zl%C4%B1k_sendromu",
+   "atif": null,
+   "kaynak_metin": "Martin Seligman'ın açıklama tarzı çalışmalarına göre insanlar kötü olayları üç boyutta yorumlar: kalıcı mı geçici mi, her şeye mi yayılıyor yoksa tek bir alana mı ait, kendinden mi kaynaklanıyor yoksa koşullardan mı. Kötümser tarz kalıcı, yaygın ve kişisel açıklamaları öne çıkarır.",
+   "basliklar": {
+    "liste": "Kötü bir günü yorumlamanın üç yolu: sen hangisinde takılıyorsun?",
+    "soru": "Tek bir kötü olay neden bütün hayatına yayılıyor?",
+    "gore": "Martin Seligman'a göre tek bir kötü olay neden bütün hayatına yayılıyor?"
+   }
+  },
+  {
+   "id": "festinger-karsilastirma",
+   "dusunur": "festinger",
+   "ad": "Leon Festinger",
+   "gelenek": "psikoloji",
+   "temalar": [
+    "kiyas"
+   ],
+   "url": "https://tr.wikipedia.org/wiki/Sosyal_kar%C5%9F%C4%B1la%C5%9Ft%C4%B1rma_kuram%C4%B1",
+   "atif": null,
+   "kaynak_metin": "Leon Festinger'in sosyal karşılaştırma kuramına göre nesnel bir ölçü bulamadığımızda kendimizi başkalarıyla karşılaştırarak değerlendiririz.",
+   "basliklar": {
+    "soru": "Kendini en çok kiminle kıyaslıyorsun ve neden o?",
+    "olunca": "Kıyas yapacak kimse olmayınca kendini nasıl ölçersin?",
+    "gore": "Leon Festinger'e göre kendini en çok kiminle kıyaslıyorsun ve neden o?"
    }
   }
  ]

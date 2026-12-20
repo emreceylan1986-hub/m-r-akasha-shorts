@@ -18,6 +18,32 @@ from pathlib import Path
 
 PANEL_KOK = Path(__file__).parent
 
+# 19 Ara (denetim): eski ayrıştırma yanıttaki İLK rakamı alıyordu (r"(\d+)\s*\|?\s*(.*)"):
+# 'The 1st frame shows a calm lake. 7|Serene' → 1 → video REDDEDİLİYORDU; '85|x' → 85,
+# '-1|x' → 1 (t3_hook). Hook reddi artık tam koşuyu (senaryo+TTS+montaj) çöpe attığı için
+# yanlış düşük puan pahalı. Kural: (1) yanıt 'N|' (ops. **N**, N/10) ile başlıyorsa o;
+# (2) değilse metindeki SON 'N|' (N 1-2 hane, önünde rakam/eksi/nokta yok);
+# (3) 0-10 dışı ya da kalıpsız → (None, 'parse fail') = ölçülemedi, override yok.
+import re as _re
+_PUAN_BAS = _re.compile(r"^\s*\**\s*(\d{1,2})\s*\**\s*(?:/\s*10)?\s*\|\s*(.*)$", _re.S)
+_PUAN_HER = _re.compile(r"(?<![\d.\-\w])(\d{1,2})\s*(?:/\s*10)?\s*\|\s*([^\n]*)")
+
+
+def puan_ayristir(cevap: str):
+    """Model yanıtından (skor, sebep). Okunamazsa (None, 'parse fail: …')."""
+    cevap = (cevap or "").strip()
+    m = _PUAN_BAS.match(cevap)
+    if m:
+        skor, sebep = int(m.group(1)), m.group(2)
+    else:
+        hepsi = _PUAN_HER.findall(cevap)
+        if not hepsi:
+            return None, f"parse fail: {cevap[:80]}"
+        skor, sebep = int(hepsi[-1][0]), hepsi[-1][1]
+    if not 0 <= skor <= 10:
+        return None, f"parse fail (aralık dışı {skor}): {cevap[:80]}"
+    return skor, (sebep.strip().strip("*").strip() or "—")
+
 
 def hook_qc(mp4_yolu: Path, baslik: str = "", konu_keyword: str = "") -> tuple[int, str]:
     """Returns (skor 0-10, sebep). Skor <5 yayında flag açar."""
@@ -80,13 +106,7 @@ def hook_qc(mp4_yolu: Path, baslik: str = "", konu_keyword: str = "") -> tuple[i
             ),
         )
         cevap = (resp.text or "").strip()
-        import re
-        m = re.search(r"(\d+)\s*\|?\s*(.*)", cevap)
-        if not m:
-            return None, f"parse fail: {cevap[:80]}"
-        skor = int(m.group(1))
-        sebep = m.group(2).strip() or "—"
-        return skor, sebep
+        return puan_ayristir(cevap)
     except Exception as h:
         # 18 Tem FIX: eskiden 10 donuyordu -> Gemini kota/503 hatasinda
         # kalite kapisi "mukemmel" sanip zayif hook'lu videoyu hic filtrelemeden

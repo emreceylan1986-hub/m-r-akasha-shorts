@@ -172,45 +172,110 @@ def _api_anahtari_var_mi() -> bool:
     return False
 
 
-def _puanlari_ayikla(metin: str, adet: int) -> list:
-    """'{"1":7,"2":3}' / '1: 7\n2: 3' / '[7,3]' biçimlerinden puan listesi.
-    Okunamayan sıra None kalır (çağıran 'ölçülemedi' sayar)."""
+def kare_kimligi(i: int) -> str:
+    """1-tabanlı kare sırası → kimlik ('F03'). 19 Ara (denetim): toplu vision
+    yanıtı yalnız bu kimliklerle eşlenir (konuma göre değil)."""
+    return f"F{int(i):02d}"
+
+
+def _puanlari_ayikla(metin: str, adet: int, gecerli: list | None = None) -> list:
+    """Toplu vision yanıtından puan listesi (uzunluk `adet`, okunamayan None).
+
+    19 Ara (denetim) — SIRA KAYMASI SAĞLAMASI. Eski ayrıştırıcı dizi yanıtını
+    KONUMA göre atıyordu ve '0' anahtarını, eksik/fazla elemanlı diziyi,
+    'frame' alanlı nesne listesini sorgusuz kabul ediyordu. Ölçüm (d_vision.py,
+    doğru puan [9,2,8,3,7,1]): 0-tabanlı anahtar → [2,8,3,7,1,None] (yanlış
+    onay 2 kare), 1 eksik dizi → aynı kayma, 1 fazla dizi → yanlış onay 3 kare,
+    gönderilmeyen kare + dizi → 3. karenin 8'i 3 oldu. Artık:
+      - nesne: her anahtar GÖNDERİLEN bir kimlik olmalı ('F03' ya da '3');
+        tek bir yabancı anahtar ('0', adet dışı, gönderilmeyen kare) → tüm
+        yanıt okunamadı (None) sayılır;
+      - nesne listesi: 'frame'/'id'/'no' alanı varsa ona göre, yoksa düz dizi
+        kuralı;
+      - düz dizi: yalnız uzunluğu GÖNDERİLEN kare sayısına EŞİTSE, gönderilen
+        kareler sırasıyla eşlenir; değilse tümü None;
+      - kesik JSON: yalnız tırnaklı '"F03": 7' çiftleri; satır yedeği yalnız
+        satırın TAMAMI 'Frame 3: 7' / 'F03: 7' biçimindeyse.
+    `gecerli`: kare gönderilen 0-tabanlı sıralar (verilmezse hepsi)."""
     import re, json
+    gecerli = list(range(adet)) if gecerli is None else [i for i in gecerli if 0 <= i < adet]
+    kume = set(gecerli)
+    bos = [None] * adet
     puanlar: list = [None] * adet
     metin = (metin or "").strip()
+
+    def _puan(v):
+        try:
+            if isinstance(v, bool):
+                return None
+            return max(0, min(10, int(round(float(v)))))
+        except (ValueError, TypeError):
+            return None
+
+    def _sira(k):
+        """'F03' / 'Frame 3' / '3' / 3 → 0-tabanlı sıra; biçim dışı → None."""
+        m = re.fullmatch(r"\s*(?:frame\s*|f)?0*(\d{1,3})\s*", str(k), re.IGNORECASE)
+        if not m:
+            return None
+        i = int(m.group(1)) - 1
+        return i if i in kume else None
+
     # 1) JSON nesnesi / dizi
-    try:
-        m = re.search(r"\{.*\}|\[.*\]", metin, re.DOTALL)
-        if m:
+    veri = None
+    m = re.search(r"\{.*\}|\[.*\]", metin, re.DOTALL)
+    if m:
+        try:
             veri = json.loads(m.group(0))
-            # {"scores": [7, 3, ...]} gibi sarmalanmış dizi → diziyi al
-            if isinstance(veri, dict) and len(veri) == 1 and isinstance(
-                    next(iter(veri.values())), list):
-                veri = next(iter(veri.values()))
-            if isinstance(veri, dict):
-                for k, v in veri.items():
-                    try:
-                        i = int(re.sub(r"\D", "", str(k))) - 1
-                        if 0 <= i < adet:
-                            puanlar[i] = max(0, min(10, int(float(v))))
-                    except (ValueError, TypeError):
-                        continue
-            elif isinstance(veri, list):
-                for i, v in enumerate(veri[:adet]):
-                    try:
-                        puanlar[i] = max(0, min(10, int(float(
-                            v.get("skor", v.get("score")) if isinstance(v, dict) else v))))
-                    except (ValueError, TypeError, AttributeError):
-                        continue
-            if any(p is not None for p in puanlar):
+        except Exception:
+            veri = None
+    if veri is not None:
+        # {"scores": [...]} / {"scores": {...}} gibi tek anahtarlı sarmalama
+        if isinstance(veri, dict) and len(veri) == 1 and isinstance(
+                next(iter(veri.values())), (list, dict)) and _sira(next(iter(veri))) is None:
+            veri = next(iter(veri.values()))
+        if isinstance(veri, dict):
+            for k, v in veri.items():
+                i = _sira(k)
+                if i is None:
+                    return bos          # yabancı anahtar: sıra güvenilmez
+                puanlar[i] = _puan(v)
+            return puanlar
+        if isinstance(veri, list):
+            kimlikli = [v for v in veri if isinstance(v, dict) and any(
+                a in v for a in ("frame", "id", "no", "kimlik"))]
+            if kimlikli and len(kimlikli) == len(veri):
+                for v in veri:
+                    k = next(v[a] for a in ("frame", "id", "no", "kimlik") if a in v)
+                    i = _sira(k)
+                    if i is None:
+                        return bos
+                    puanlar[i] = _puan(v.get("score", v.get("skor")))
                 return puanlar
-    except Exception:
-        pass
-    # 2) "n: skor" satırları (JSON kesik geldiyse de işe yarar)
-    for k, v in re.findall(r'"?(\d{1,2})"?\s*[:=\-]\s*"?(\d{1,2})', metin):
-        i = int(k) - 1
-        if 0 <= i < adet and puanlar[i] is None:
-            puanlar[i] = max(0, min(10, int(v)))
+            if len(veri) != len(gecerli):
+                print(f"  [vision] dizi yanıtı {len(veri)} eleman, gönderilen kare "
+                      f"{len(gecerli)} → sıra güvenilmez, hepsi ölçülemedi")
+                return bos
+            for i, v in zip(gecerli, veri):
+                puanlar[i] = _puan(v.get("score", v.get("skor")) if isinstance(v, dict) else v)
+            return puanlar
+    # 2) Kesik JSON: tırnaklı kimlik çiftleri
+    ciftler = re.findall(r'"((?:F|Frame\s*)?\d{1,3})"\s*:\s*(\d{1,2})', metin, re.IGNORECASE)
+    if ciftler:
+        for k, v in ciftler:
+            i = _sira(k)
+            if i is None:
+                return bos
+            if puanlar[i] is None:
+                puanlar[i] = _puan(v)
+        return puanlar
+    # 3) Satır yedeği: satırın TAMAMI 'Frame 3: 7' / 'F03 = 7'
+    for k, v in re.findall(r"(?im)^\s*((?:frame\s*|f)?\d{1,3})\s*[:=]\s*(\d{1,2})\s*(?:/\s*10)?\s*$",
+                           metin):
+        i = _sira(k)
+        if i is None:
+            return bos
+        if puanlar[i] is None:
+            puanlar[i] = _puan(v)
     return puanlar
 
 
@@ -249,18 +314,25 @@ def toplu_puanla(ogeler: list[dict]) -> list:
             "require a bright, striking, clearly readable subject (close-up of a "
             "person, or a subject with strong motion). A dark, flat or generic "
             "landscape HOOK frame scores at most 5.\n\n"
-            f"There are {adet} numbered frames below. Each is preceded by its "
-            "narration line and search query.\n"
-            "Return ONLY a JSON object mapping frame number to an integer score, "
-            'for ALL frames, e.g. {"1":7,"2":3}. No other text.')))
+            # 19 Ara (denetim): sıra kayması sağlaması — her kare KİMLİKLE
+            # (F01, F02…) etiketlenir, kimlik görselin altındaki şeritte de
+            # yazılıdır; yanıt yalnız kimlikle eşlenir (_puanlari_ayikla).
+            f"There are {adet} frames below, each with an ID (F01, F02, ...). Each "
+            "frame is preceded by a text label with its ID, narration line and "
+            "search query; the SAME ID is also printed in the black strip we added "
+            "UNDER each image. That strip is ours: IGNORE it when judging (it is "
+            "not 'visible text' in the footage).\n"
+            "Return ONLY a JSON object mapping each frame ID to an integer score, "
+            'for ALL frames, e.g. {"F01":7,"F02":3}. No other text.')))
         for i, o in enumerate(ogeler, 1):
             yol = Path(o.get("kare") or "")
             if not yol.exists() or yol.stat().st_size < 500:
                 continue
-            veri = _kucuk_jpeg(yol)
+            kimlik = kare_kimligi(i)
+            veri = _kucuk_jpeg(yol, kimlik=kimlik)
             if not veri:
                 continue
-            etiket = (f"Frame {i}{' [HOOK]' if o.get('hook') else ''} — "
+            etiket = (f"Frame ID {kimlik}{' [HOOK]' if o.get('hook') else ''} — "
                       f"line: '{str(o.get('cumle', ''))[:160]}' — "
                       f"query: '{str(o.get('sorgu', ''))[:60]}'")
             parcalar.append(gtypes.Part.from_text(text=etiket))
@@ -274,15 +346,20 @@ def toplu_puanla(ogeler: list[dict]) -> list:
 
     try:
         from vision_ortak import vision_uret
+        _ayar = dict(temperature=0.1, max_output_tokens=max(160, 16 * adet + 40),
+                     thinking_config=gtypes.ThinkingConfig(thinking_budget=0))
+        try:
+            # 19 Ara (denetim): JSON kipinde yanıt (düz metin/kesik satır riski azalır)
+            config = gtypes.GenerateContentConfig(response_mime_type="application/json",
+                                                  **_ayar)
+        except Exception:
+            config = gtypes.GenerateContentConfig(**_ayar)
         resp = vision_uret(
             contents=[gtypes.Content(role="user", parts=parcalar)],
-            config=gtypes.GenerateContentConfig(
-                temperature=0.1, max_output_tokens=max(120, 14 * adet + 40),
-                thinking_config=gtypes.ThinkingConfig(thinking_budget=0),
-            ),
+            config=config,
         )
         _sayac_artir()
-        puanlar = _puanlari_ayikla(getattr(resp, "text", "") or "", adet)
+        puanlar = _puanlari_ayikla(getattr(resp, "text", "") or "", adet, gecerli)
     except Exception as h:
         print(f"  [vision] toplu hata: {str(h)[:140]} — ölçülemedi")
         return bos
@@ -296,15 +373,33 @@ def toplu_puanla(ogeler: list[dict]) -> list:
     return puanlar
 
 
-def _kucuk_jpeg(yol: Path, azami: tuple[int, int] = (360, 640)) -> bytes:
+def _kucuk_jpeg(yol: Path, azami: tuple[int, int] = (360, 640), kimlik: str = "") -> bytes:
     """Kareyi ≤360×640 JPEG'e indirir. Pillow yoksa/bozulursa dosyayı olduğu gibi
-    (en çok 1,5 MB) yollar; o da olmazsa boş döner."""
+    (en çok 1,5 MB) yollar; o da olmazsa boş döner.
+    19 Ara (denetim): `kimlik` verilirse görselin ALTINA ayrı siyah şerit eklenip
+    kimlik (F03) yazılır — görüntünün kendisine yazı binmez. Şerit çizilemezse
+    kare şeritsiz gider (metin etiketi yine kimliği taşır)."""
     try:
         from PIL import Image
         import io
         with Image.open(yol) as im:
             im = im.convert("RGB")
             im.thumbnail(azami)
+            if kimlik:
+                try:
+                    from PIL import ImageDraw, ImageFont
+                    serit = 44
+                    tuval = Image.new("RGB", (im.width, im.height + serit), (0, 0, 0))
+                    tuval.paste(im, (0, 0))
+                    try:
+                        yazi = ImageFont.truetype(str(PANEL_KOK / "fonts" / "Anton-Regular.ttf"), 30)
+                    except Exception:
+                        yazi = ImageFont.load_default()
+                    ImageDraw.Draw(tuval).text((10, im.height + 5), kimlik,
+                                               fill=(255, 255, 255), font=yazi)
+                    im = tuval
+                except Exception:
+                    pass
             tampon = io.BytesIO()
             im.save(tampon, format="JPEG", quality=80)
             return tampon.getvalue()

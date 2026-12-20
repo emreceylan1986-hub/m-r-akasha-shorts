@@ -314,9 +314,11 @@ def zenginlestir(haber: dict, ag: bool = True, oturum=None) -> dict:
             if sonuc["durum"] == "var":
                 h["url"], h["url_dogrulandi"] = sonuc["url"], True
                 if sonuc["ozet"]:
+                    # 19 Ara (denetim): özet artık kaynak_metin'e YAZILMAZ. Biyografi girişi
+                    # ("Mevlânâ … 13. yüzyılda yaşamış …") seslendiricide "düşünceyi buradan
+                    # al" diye veriliyordu, oysa başlıktaki fikir orada yok. Yalnız
+                    # 'vikipedi_ozet' alanında kalır; seslendirici onu ARKA PLAN diye verir.
                     h["vikipedi_ozet"] = sonuc["ozet"]
-                    if not str(h.get("kaynak_metin", "")).strip() and len(sonuc["ozet"]) >= 80:
-                        h["kaynak_metin"] = f"Vikipedi özeti: {sonuc['ozet']}"
             elif sonuc["durum"] in ("yok", "ag-hatasi"):
                 # yok → sayfa yok; ag-hatasi → doğrulanamadı. İkisinde de model üretimi
                 # adres "kaynak" diye verilmez.

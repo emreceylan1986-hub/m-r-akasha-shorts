@@ -273,7 +273,8 @@ aynı cümleyi 115 kez gördü. Artık kalıbı KULLANICI MESAJI söyler; ona uy
   liste     → "Tolstoy'un üç sorusu: en önemli zaman, en önemli insan, en önemli iş"
               (YALNIZ kaynakta gerçekten sayılan maddeler için)
   gore      → "Epiktetos'a göre huzurun ilk adımı: elinde olanla olmayanı ayırmak"
-              (en çok dört başlıkta bir; kullanıcı mesajı izin vermediyse HİÇ)
+              (yalnız kullanıcı mesajındaki plan izin verirse; 19 Ara denetim: kanalın
+              en çok izlenen kalıbı, hedef payı %35-45 — plan bunu kendisi ayarlar)
 Başlık "-dır/-dir" ile biten bir TANIM cümlesi olmasın ("Sabır ... güçtür" gibi).
 
 ═══ ZORUNLU KURAL — KAYNAK DOĞRULUĞU (19 Ara) ═══
@@ -474,7 +475,18 @@ def _havuz_konusu(azami_seviye: int = 2) -> dict | None:
         havuz = _kd.havuz_oku(HAVUZ_DOSYASI)
         if not havuz:
             return None
-        secim = _kd.havuzdan_sec(havuz, _olaylar(), _simdi_utc(),
+        olaylar = _olaylar()
+        # 19 Ara (denetim): havuz tükenmesi görünür olsun (eskiden log yoktu; havuz 30
+        # günde aynen başa sarıyordu). Uyarı yalnız log — akışı değiştirmez.
+        try:
+            bos = _kd.havuz_durumu(havuz, olaylar, _simdi_utc(), 30)
+            uyari = getattr(_kd, "HAVUZ_AZ_UYARI", 20)
+            print(f"[haberci] havuz: {len(havuz)} konu · son 30 günde kullanılmamış {bos}"
+                  + (f"  ⚠️ {uyari}'nin altında — havuza yeni konu eklenmeli" if bos < uyari else ""),
+                  flush=True)
+        except Exception:
+            pass
+        secim = _kd.havuzdan_sec(havuz, olaylar, _simdi_utc(),
                                  ogrenilen=_ogrenilen_sinyal(), azami_seviye=azami_seviye)
         if secim:
             print(f"[haberci] 📚 KONU HAVUZU ({len(havuz)} konu) → {secim['anahtar']} · "
@@ -527,6 +539,13 @@ def _gemini_aday_degerlendir(kayitlar: list, olaylar: list[dict], simdi: datetim
                 if degisti and len(temiz) >= 12:
                     print(f"[haberci] doğrulanmamış numara/yıl başlıktan çıkarıldı: {baslik[:50]} → {temiz[:50]}")
                     baslik = temiz
+            # 19 Ara (denetim — yayın paketinin isteği): haberler[0].baslik DOĞRUDAN
+            # YouTube başlığı olur; 12-100 karakter olmalı ve daha önce AYNEN
+            # yayınlanmamış olmalı. Tutmazsa yukleyici +1 ana model çağrısıyla başlık
+            # yazdırıyor — o yüzden böyle aday en sona itilir (yine de atılmaz).
+            baslik_uygun = 12 <= len(baslik) <= 100 and not (
+                hasattr(_kd, "_tum_yayin_basliklari")
+                and _kd._baslik_anahtar(baslik) in _kd._tum_yayin_basliklari(YUKLEMELER_DOSYASI))
             kalip = _kd.kalip_bul(baslik)
             if kalip not in sira and kalip == "gore":
                 cevrik = _kd.gore_cevir(baslik)      # "X'e göre Y" → "Y (X)"
@@ -547,6 +566,8 @@ def _gemini_aday_degerlendir(kayitlar: list, olaylar: list[dict], simdi: datetim
                         "gelenek": g, "temalar": sorted(temalar), "baslik_kalibi": kalip,
                         "secim_seviyesi": seviye})
             kalip_ceza = sira.index(kalip) if kalip in sira else len(sira) + 3
+            if not baslik_uygun:
+                kalip_ceza += 50
             sonuc.append((seviye, kalip_ceza, i, oge))
         except Exception as hata:   # tek adayın hatası diğerlerini düşürmesin
             print(f"[haberci] aday değerlendirilemedi ({str(hata)[:60]}) → süzgeçsiz eklendi")
@@ -585,7 +606,7 @@ def gemini_konu_uret(blokli_url: set[str], adet: int = GEMINI_ADAY_ADET) -> list
     tema_blok = kaynak_blok = kalip_blok = ""
     if _kd is not None:
         try:
-            sira = _kd.kalip_sirasi(olaylar, _ogrenilen_sinyal().get("kalip"))
+            sira = _kd.kalip_sirasi(olaylar, _ogrenilen_sinyal().get("kalip"), simdi)
             bugun = sorted(_kd.bugunun_temalari(olaylar, simdi))
             if bugun:
                 tema_blok = ("\nBUGÜN İŞLENEN TEMALAR (bugün bir daha OLMAZ): "

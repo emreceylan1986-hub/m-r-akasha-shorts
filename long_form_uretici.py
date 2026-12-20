@@ -390,6 +390,7 @@ def thumbnail_uret(baslik: str, ilk_gorsel: Path, hedef: Path):
 
 
 # ── YOUTUBE ──────────────────────────────────────────────────────────────────
+KAPAK_YAZIMI_KAPALI = True   # 19 Ara (denetim) — gerekçe yukle() içinde
 def yt_istemci():
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
@@ -439,11 +440,19 @@ def yukle(final: Path, kapak: Path, senaryo: dict, seg_sureler: list, kunyeler: 
             json.dumps(KALITE, ensure_ascii=False), encoding="utf-8")
     except Exception:
         pass
-    try:
-        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(kapak))).execute()
-        log("  ✓ kapak")
-    except Exception as h:
-        log(f"  ✗ kapak: {str(h)[:80]}")
+    # 19 Ara (denetim, yönetici kararı): canlı videoya kapak YAZAN yol kapalı —
+    # thumbnail_ab.KAPAK_YAZIMI_KAPALI ile aynı mantık (denetimsiz görselden üretilen kapak
+    # yazılmaz; YouTube videonun kendi karesini kullanır). kapak.jpg yerelde üretilmeye
+    # devam eder (thumbnail_uret), yalnız thumbnails().set çağrılmaz. Uzun videonun
+    # üretimi/yüklemesi ve cron DEĞİŞMEDİ.
+    if KAPAK_YAZIMI_KAPALI:
+        log("  · kapak yazımı KAPALI (KAPAK_YAZIMI_KAPALI) — YouTube kendi karesini kullanır")
+    else:
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(kapak))).execute()
+            log("  ✓ kapak")
+        except Exception as h:
+            log(f"  ✗ kapak: {str(h)[:80]}")
     try:
         yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid,
             "topLevelComment": {"snippet": {"textOriginal": "Bu hikâyede kendinden ne buldun? 👇"}}}}).execute()

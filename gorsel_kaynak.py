@@ -194,22 +194,50 @@ def adaylari_sirala(adaylar: list[dict], hafiza: dict[str, str],
     return taze, bayat
 
 
-def onizleme_indir(aday: dict, hedef: Path, istek_yap, zaman_asimi: int = 20) -> bool:
+# 19 Ara (denetim) — ÖNİZLEME DEVRE KESİCİSİ. Ölçüm (d_butce.py, sanal saat):
+# önizleme CDN'i asılı kalınca aday başına 2×20 sn + 3 sn, 24 aday = ~17 dk.
+# Art arda ONIZLEME_COKUK_ESIGI ağ hatasından sonra kalan önizlemeler atlanır
+# (adaylar 'QC ölçülemedi' ile devam eder); bağlantı/okuma zaman aşımı (5, 15).
+ONIZLEME_COKUK_ESIGI = 3
+_ONIZLEME_ARDISIK_HATA = 0
+
+
+def onizleme_sifirla() -> None:
+    global _ONIZLEME_ARDISIK_HATA
+    _ONIZLEME_ARDISIK_HATA = 0
+
+
+def onizleme_indir(aday: dict, hedef: Path, istek_yap, zaman_asimi=(5, 15)) -> bool:
     """Adayın önizleme karesini indirir. Olmazsa False (aday yine kullanılabilir,
     yalnız vision/parlaklık ölçümü yapılamaz)."""
+    global _ONIZLEME_ARDISIK_HATA
     url = aday.get("onizleme") or ""
     if not url:
+        return False
+    if _ONIZLEME_ARDISIK_HATA >= ONIZLEME_COKUK_ESIGI:
         return False
     try:
         y = istek_yap(url, timeout=zaman_asimi, _denemeler=2)
         y.raise_for_status()
         veri = y.content
+        _ONIZLEME_ARDISIK_HATA = 0
         if not veri or len(veri) < 1500:
             return False
         hedef.write_bytes(veri)
         return True
     except Exception as h:
-        print(f"   ↳ önizleme alınamadı ({str(h)[:60]})", flush=True)
+        try:
+            import requests as _rq
+            asili = isinstance(h, (_rq.Timeout, _rq.ConnectionError))
+        except Exception:
+            asili = True
+        if not asili:       # 403/404 gibi kalıcı yanıt: CDN asılı değil, sayaç artmaz
+            print(f"   ↳ önizleme alınamadı ({str(h)[:60]})", flush=True)
+            return False
+        _ONIZLEME_ARDISIK_HATA += 1
+        print(f"   ↳ önizleme alınamadı ({str(h)[:60]})"
+              + (f" → art arda {ONIZLEME_COKUK_ESIGI} hata, kalan önizlemeler atlanıyor"
+                 if _ONIZLEME_ARDISIK_HATA == ONIZLEME_COKUK_ESIGI else ""), flush=True)
         return False
 
 

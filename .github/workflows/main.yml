@@ -142,6 +142,11 @@ jobs:
       # Bu "pipeline bozuldu" değil "kalite kapısı çalıştı"dır; en alttaki hata
       # bildirimi ikisini ayrı başlıkla açar. Telafi: yuklemeler.json'a kayıt düşmediği
       # için slot açık kalır, sonraki tetik (saatlik cron + Mac/Hetzner) yeni konuyla dener.
+      # 19 Ara (denetim): çıkış 5 artık işi KIRMIZIYA düşürmüyor (yönetici kararı: "video
+      # yok ama hata değil"). Eskiden `exit $kod` ile iş failure oluyordu → GitHub'ın kendi
+      # 'run failed' maili + kırmızı koşu. Şimdi kod=5 çıktıya yazılır, adım 0 döner;
+      # montaj/yükleme `kod == '0'` koşuluyla atlanır; state commit (always) yine koşar;
+      # bilgi issue'su aşağıdaki "Ses süresi kapısı" adımında. Başka sıfır-dışı kod = arıza.
       - name: 2) Seslendirici — Gemini senaryo + edge-tts MP3 (hook+CTA güçlendirilmiş)
         id: ses
         run: |
@@ -149,10 +154,38 @@ jobs:
           python seslendirici.py
           kod=$?
           echo "kod=$kod" >> "$GITHUB_OUTPUT"
+          if [ "$kod" = "5" ]; then
+            echo "::notice::VIDEO YOK (hata değil): ses süresi kapısı (seslendirici çıkış 5) — montaj/yükleme atlandı, slot açık."
+            exit 0
+          fi
+          # 20 Ara (son doğrulama): çıkış 6 = ana + yedek Gemini kotası birlikte bitti
+          # (seslendirici.CIKIS_KODU_KOTA). Arıza değil, günlük kota durumu: video yok,
+          # slot açık, sonraki tetik kota dönünce dener. Kırmızı koşu + FAIL issue'su açılmaz.
+          if [ "$kod" = "6" ]; then
+            echo "::notice::VIDEO YOK (hata değil): Gemini kotası (ana + yedek) bitti (seslendirici çıkış 6) — montaj/yükleme atlandı, slot açık."
+            exit 0
+          fi
           exit $kod
 
+      # 19 Ara (denetim): montaj çıktısı montaj.log'a da yazılır ve sonunda TEK satırlık
+      # yol özeti basılır (montaj paketinin isteği: ilk canlı koşuda "fontsdir'li altyazı
+      # düştü" / "yeni ses zinciri düştü" gibi yedeğe düşüşler aranabilsin). Çıkış kodu
+      # montajci'nin kendi kodu (PIPESTATUS); özet satırı hiçbir şeyi değiştirmez.
       - name: 3) Montajcı — Pexels + Wikimedia + Suno fallback → 1080×1920 MP4
-        run: python montajci.py
+        if: steps.ses.outputs.kod == '0'
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set +e
+          python montajci.py 2>&1 | tee montaj.log
+          kod=${PIPESTATUS[0]}
+          dus=$(grep -c "düştü" montaj.log 2>/dev/null)
+          yol_alt=$(grep -q "fontsdir'li altyazı düştü" montaj.log && echo "ESKİ yol (fontsdir düştü)" || echo "fontsdir")
+          yol_ses=$(grep -q "yeni ses zinciri düştü" montaj.log && echo "ESKİ karışım (yeni zincir düştü)" || echo "yeni zincir")
+          yol_klip=$(grep -q "yeni klip yolu düştü" montaj.log && echo "ESKİ yol (yeni klip yolu düştü)" || echo "yeni")
+          echo "::notice::MONTAJ YOLU: altyazı=$yol_alt · ses=$yol_ses · klip=$yol_klip · 'düştü' satırı=${dus:-0} · çıkış=$kod"
+          grep "düştü" montaj.log | head -12 | sed 's/^/  [düşüş] /' || true
+          exit $kod
 
       # 19 Ara: yukleyici artık hook QC eşiğin altındaysa YÜKLEMEDEN 0 ile çıkabilir
       # (günde en çok 2 kez; .hook_ret bayrağı + hook_ret.json sayacı). O koşuda yeni
@@ -161,6 +194,7 @@ jobs:
       # önceki videoyu yeniden ölçerdi.
       - name: 4) Yükleyici — YouTube Shorts upload + affiliate açıklama
         id: yukle
+        if: steps.ses.outputs.kod == '0'
         env:
           GIZLILIK: ${{ github.event.inputs.gizlilik || 'public' }}
         run: |
@@ -172,6 +206,8 @@ jobs:
           fi
           if [ -f .hook_ret ]; then
             echo "hook_ret=1" >> "$GITHUB_OUTPUT"
+            # 19 Ara (denetim): tek satır, aranabilir
+            echo "::notice::VIDEO YOK (hata değil): hook QC reddi — $(head -1 .hook_ret | cut -c1-160)"
           fi
 
       # 19 Ara: KAPAK ADIMI KALDIRILDI (post_upload.py başındaki nota bak). Ölçüm:
@@ -186,23 +222,44 @@ jobs:
           IG_AKASHA_USER_ID: ${{ secrets.IG_AKASHA_USER_ID }}
         run: python post_upload.py
 
+      # 19 Ara (denetim): post_upload artık IG belirtecini videoyu dışarı yüklemeden ÖNCE
+      # yokluyor; geçersizse .ig_belirtec_gecersiz bırakır. Her koşuda issue açmamak için
+      # yalnız AÇIK bir uyarı issue'su yoksa bir tane açılır.
+      - name: 4c) Instagram belirteci geçersizse uyar (tek açık issue)
+        if: always() && steps.yukle.outputs.yuklendi == '1'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [ -f .ig_belirtec_gecersiz ] || exit 0
+          NEDEN=$(head -c 200 .ig_belirtec_gecersiz)
+          echo "::warning::Instagram belirteci geçersiz — story atlandı, video dışarı yüklenmedi ($NEDEN)"
+          ACIK=$(gh issue list --state open --search "Instagram belirteci geçersiz in:title" --json number --jq 'length' 2>/dev/null || echo 0)
+          if [ "${ACIK:-0}" = "0" ]; then
+            gh issue create --title "🔑 Akasha Instagram belirteci geçersiz — story paylaşımı durdu" \
+              --body "post_upload.py belirteç yoklaması (GET graph.instagram.com/me) başarısız: $NEDEN
+
+          Video hiçbir üçüncü taraf siteye yüklenmedi. IG_AKASHA_TOKEN yenilenince bu issue'yu kapat." || true
+          fi
+          rm -f .ig_belirtec_gecersiz
+
       - name: 5) Pattern Detector — viral öğrenme loop
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python pattern_detector.py --esik 500
 
       - name: 5b) Retention Learner — drop-off feedback → seslendirici
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python retention_learner.py
 
       - name: 6) Analytics çek — retention + CTR + traffic source
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python analytics.py --gun 14
 
       - name: 7) Dashboard üret — lokal HTML KPI panel
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python dashboard.py
 
@@ -217,22 +274,22 @@ jobs:
       # Bu adımları geri EKLEME.
 
       - name: 9) YPP Eligibility Tracker — para yolu durumu
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python ypp_tracker.py
 
       - name: 10) Sponsor Media Kit — outreach raporu
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python sponsor_kit.py
 
       - name: 11) Yorum Yanıt Bot — kanaldaki yeni yorumlara cevap (cron yedek)
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python yorum_yanit_bot.py --max-cevap 3 --min-yas 5
 
       - name: 12) Schedule Optimizer — optimum yayın saatleri (rapor)
-        if: success()
+        if: success() && steps.ses.outputs.kod != '5'
         continue-on-error: true
         run: python schedule_optimizer.py
 
@@ -264,114 +321,16 @@ jobs:
           esac
           exit 0
 
-      # 19 Ara — EK DURUM DOSYALARI (iki adım: state_push'tan ÖNCE yedek, SONRA commit).
-      # state_push.sh yalnız 7 dosyayı commit ediyor ve başında `git reset --hard
-      # origin/main` yapıyor; listede olmayan her durum dosyası koşu bitince kayboluyordu:
-      #   kullanilan_klipler.json  (montaj: klip tekrar hafızası)
-      #   muzik_gecmisi.json       (montaj: müzik tekrar yasağı + açıklamadaki müzik atfı)
-      #   senaryo_durum.json       (senaryo: iskelet/kanca dönüşümü)
-      #   viral_patterns.json, retention_feedback.json (konu/senaryo: öğrenme dosyaları —
-      #       repoda izleniyorlardı ama koşuda yazılan hali reset ile siliniyordu)
-      #   hook_ret.json            (yayın: günlük hook-ret sayacı; commit edilmezse
-      #       "günde en çok 2 ret" tavanı çalışmaz, her koşu sayacı 0 görür)
-      # state_push.sh bu paketin dosya listesinde olmadığı için ona DOKUNULMADI; aynı iş
-      # burada, ayrı ve küçük bir commit ile yapılıyor. İkisi de continue-on-error:
-      # bu adımlar patlarsa koşu ve asıl state commit ETKİLENMEZ (eski davranış).
-      - name: Ek durum dosyalarını yedekle (state_push öncesi)
-        if: always()
-        continue-on-error: true
-        run: |
-          mkdir -p "$RUNNER_TEMP/ek_durum"
-          for f in kullanilan_klipler.json muzik_gecmisi.json senaryo_durum.json viral_patterns.json retention_feedback.json hook_ret.json; do
-            if [ -f "$f" ]; then cp -f "$f" "$RUNNER_TEMP/ek_durum/$f"; fi
-          done
-          ls -la "$RUNNER_TEMP/ek_durum" || true
-
+      # 19 Ara (denetim): ek durum dosyaları (kullanilan_klipler, muzik_gecmisi,
+      # senaryo_durum, viral_patterns, retention_feedback, hook_ret) artık state_push.sh'ın
+      # TEK commit'inde (yönetici kararı). Eski "Ek durum yedekle" + "state-ek commit"
+      # adımları kaldırıldı: ikinci commit ikinci push yarışı demekti ve ek adım,
+      # bekleyen state commit'ini push etmeden "değişmedi" diye çıkabiliyordu.
       - name: State commit (JSON-aware merge + push retry)
         if: always()
         env:
           GITHUB_RUN_NUMBER: ${{ github.run_number }}
         run: bash state_push.sh
-
-      - name: Ek durum dosyalarını commit et (birleştir + push, en çok 4 deneme)
-        if: always()
-        continue-on-error: true
-        env:
-          GITHUB_RUN_NUMBER: ${{ github.run_number }}
-        run: |
-          set +e
-          export EK_YEDEK="$RUNNER_TEMP/ek_durum"
-          if [ ! -d "$EK_YEDEK" ] || [ -z "$(ls -A "$EK_YEDEK" 2>/dev/null)" ]; then
-            echo "Ek durum yedeği yok — atlandı."; exit 0
-          fi
-          git config user.name  "M-R Otonom Bot"
-          git config user.email "actions@github.com"
-          DOSYALAR="kullanilan_klipler.json muzik_gecmisi.json senaryo_durum.json viral_patterns.json retention_feedback.json hook_ret.json"
-          git fetch origin main 2>&1 | tail -1
-          # state_push.sh push edemediyse yerelde gönderilmemiş commit kalır; o durumda
-          # reset YAPILMAZ (commit silinmesin), ek dosyalar üstüne eklenip tek kez denenir.
-          ONDE=$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)
-          for deneme in 1 2 3 4; do
-            if [ "$ONDE" = "0" ]; then git reset --hard origin/main 2>&1 | tail -1; fi
-            python3 - <<'EK_MERGE_PY'
-          import json, os, shutil
-          Y = os.environ["EK_YEDEK"]
-          def oku(yol):
-              try:
-                  with open(yol, encoding="utf-8") as f:
-                      return json.load(f)
-              except Exception:
-                  return None
-          def yaz(yol, veri):
-              with open(yol, "w", encoding="utf-8") as f:
-                  f.write(json.dumps(veri, ensure_ascii=False, indent=1) + "\n")
-          def birlestir(ad, liste_anahtari, kimlik, azami):
-              """uzak (repodaki) + koşucu listelerini kimliğe göre birleştir (aynı kimlikte
-              koşucu kazanır), zamana göre sırala, son `azami` kaydı tut."""
-              kosucu = oku(os.path.join(Y, ad))
-              if kosucu is None:
-                  return
-              uzak = oku(ad)
-              def liste(v):
-                  if isinstance(v, dict): v = v.get(liste_anahtari, [])
-                  return [k for k in (v or []) if isinstance(k, dict)]
-              sozluk = {}
-              for k in liste(uzak) + liste(kosucu):
-                  anahtar = kimlik(k)
-                  if anahtar:
-                      sozluk[anahtar] = k
-              kayitlar = sorted(sozluk.values(), key=lambda k: str(k.get("t", "")))[-azami:]
-              govde = dict(kosucu) if isinstance(kosucu, dict) else {}
-              govde[liste_anahtari] = kayitlar
-              yaz(ad, govde)
-              print(f"  {ad}: uzak {len(liste(uzak))} + koşucu {len(liste(kosucu))} → {len(kayitlar)}")
-          for ad, anahtar, kimlik, azami in [
-              ("kullanilan_klipler.json", "klipler", lambda k: str(k.get("id") or ""), 200),
-              ("muzik_gecmisi.json", "parcalar", lambda k: str(k.get("id") or ""), 40),
-              ("hook_ret.json", "retler", lambda k: f"{k.get('t','')}|{k.get('kaynak_dosya','')}".strip("|"), 60),
-          ]:
-              try:
-                  birlestir(ad, anahtar, kimlik, azami)
-              except Exception as h:
-                  print(f"  {ad}: birleştirilemedi ({h}) — atlandı")
-          for ad in ("senaryo_durum.json", "viral_patterns.json", "retention_feedback.json"):
-              kaynak = os.path.join(Y, ad)
-              if os.path.exists(kaynak) and oku(kaynak) is not None:   # bozuk JSON commit edilmez
-                  shutil.copy(kaynak, ad); print(f"  {ad}: koşucu sürümü")
-          EK_MERGE_PY
-            EKLE=""
-            for f in $DOSYALAR; do if [ -f "$f" ]; then EKLE="$EKLE $f"; fi; done
-            if [ -n "$EKLE" ]; then git add -- $EKLE 2>/dev/null; fi
-            if git diff --cached --quiet; then echo "Ek durum değişmedi, commit yok."; exit 0; fi
-            git commit -q -m "state-ek: $(date -u +'%Y-%m-%dT%H:%MZ') run #${GITHUB_RUN_NUMBER:-?}" || true
-            if git push 2>&1; then echo "✓ Ek durum push OK (deneme $deneme)"; exit 0; fi
-            echo "Ek durum push reddedildi (deneme $deneme/4)"
-            if [ "$ONDE" != "0" ]; then break; fi
-            git fetch origin main 2>&1 | tail -1
-            sleep 2
-          done
-          echo "::warning::Ek durum dosyaları push edilemedi — bu koşunun klip/müzik/hook-ret kaydı kayboldu, sonraki koşu yeniden yazar."
-          exit 0
 
       # 19 Ara: hook QC reddinde reddedilen video 1 gün saklanır (neyin reddedildiği
       # görülebilsin diye; hata durumundaki mevcut artifact ile aynı süre).
@@ -381,8 +340,11 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: hook-ret-${{ github.run_number }}
-          path: shorts_ciktilari/*.mp4
-          retention-days: 1
+          # 19 Ara (denetim): senaryo metni de saklanır (neyin reddedildiği okunabilsin), 3 gün
+          path: |
+            shorts_ciktilari/*.mp4
+            ses_ciktilari/senaryo_*.txt
+          retention-days: 3
           if-no-files-found: ignore
 
       - name: Hook QC reddi bildirimi (video yüklenmedi → issue + mail)
@@ -417,8 +379,11 @@ jobs:
           retention-days: 1
           if-no-files-found: ignore
 
+      # 19 Ara (denetim): success() yerine "video gerçekten yüklendi" koşulu. Eskiden video
+      # yüklendikten sonra iş zaman aşımına uğrarsa / sonraki bir adım düşerse başarı
+      # bildirimi atlanıyordu (17 Ara örneği).
       - name: Başarılı yayın bildirimi (issue + mail)
-        if: success()
+        if: always() && steps.yukle.outputs.yuklendi == '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -453,8 +418,10 @@ jobs:
 
       # 30 Ağu: Leda 503 alınca video SESSİZCE Emel sesiyle çıkıyordu (son 8 koşunun
       # 3'ünde oldu, kimse fark etmedi). Artık yedek sese düşüldüyse issue açılır.
+      # 19 Ara (denetim): yalnız video GERÇEKTEN yüklendiyse. Seslendirici 5 ile çıkıp
+      # bayrağı diskte bırakınca video yokken "YEDEK SESLE yayınlandı" açılıyordu.
       - name: Ses yedeğe düştüyse uyar (Leda → Emel)
-        if: always()
+        if: always() && steps.yukle.outputs.yuklendi == '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -485,32 +452,61 @@ jobs:
             rm -f .denetim_uyari
           fi
 
-      - name: Hata bildirimi (fail durumunda issue aç → mail tetiklenir)
-        if: failure()
+      # 19 Ara (denetim): ses süresi kapısı (çıkış 5) artık iş hatası değil; bilgi issue'su
+      # burada açılır (eskiden hata adımının içindeydi).
+      - name: Ses süresi kapısı bildirimi (video üretilmedi — hata değil)
+        if: always() && steps.ses.outputs.kod == '5'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "⏱️ Ses süresi kapısı — video üretilmedi — run #${{ github.run_number }} ($(date -u +'%Y-%m-%d %H:%MZ'))" \
+            --body "Seslendirme hedef süreye sığmadığı için bu koşuda video ÜRETİLMEDİ (seslendirici çıkış kodu 5). Arıza değil, kalite kapısı; koşu yeşil bitti, state commit edildi.
+
+          https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+          Telafi: yuklemeler.json'a kayıt düşmedi, slot açık. Sonraki tetik (saatlik cron + Mac/Hetzner) yeni konuyla dener. Aynı gün birkaç kez tekrarlarsa senaryo uzunluk ayarına bakılmalı." || true
+
+      # 19 Ara (denetim): `failure()` → `failure() || cancelled()`. 35 dk zaman aşımıyla
+      # iptal edilen 5 gerçek koşunun (50368363342, 50134804920, 49138678338, 48601237292,
+      # 46597807064) hepsinde bu adım 'skipped' idi: slot videosuz geçiyor, kimse duymuyordu.
+      # İptalde ayrı başlık; video yüklenmişse "video yayında, sonrası kesildi".
+      - name: Hata bildirimi (fail/iptal durumunda issue aç → mail tetiklenir)
+        if: failure() || cancelled()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SES_KOD: ${{ steps.ses.outputs.kod }}
+          IPTAL: ${{ cancelled() }}
+          YUKLENDI: ${{ steps.yukle.outputs.yuklendi }}
         run: |
-          # 19 Ara: seslendirici 5 ile çıktıysa bu bir arıza değil, SES SÜRESİ KAPISI:
-          # anlatım hedef süreye sığmadı, video üretilmedi. Ayrı başlıkla bildirilir.
-          if [ "$SES_KOD" = "5" ]; then
-            gh issue create \
-              --title "⏱️ Ses süresi kapısı — video üretilmedi — run #${{ github.run_number }} ($(date -u +'%Y-%m-%d %H:%MZ'))" \
-              --body "Seslendirme hedef süreye sığmadığı için bu koşuda video ÜRETİLMEDİ (seslendirici çıkış kodu 5). Arıza değil, kalite kapısı.
+          ZAMAN=$(date -u +'%Y-%m-%d %H:%MZ')
+          RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ "$IPTAL" = "true" ]; then
+            if [ "$YUKLENDI" = "1" ]; then
+              BASLIK="⏳ Koşu iptal/zaman aşımı — video YÜKLENDİ, sonrası kesildi — run #${{ github.run_number }} ($ZAMAN)"
+              GOVDE="Video YouTube'a yüklendi; ardından iş iptal edildi ya da 35 dk sınırına takıldı (yan adımlar eksik kalmış olabilir)."
+            else
+              BASLIK="⏳ Koşu zaman aşımına uğradı / iptal edildi — video YOK — run #${{ github.run_number }} ($ZAMAN)"
+              GOVDE="İş iptal edildi ya da 35 dk sınırına takıldı; bu slotta video yüklenmedi. yuklemeler.json'a kayıt düşmediği için slot açık, sonraki tetik yeniden dener."
+            fi
+            gh issue create --title "$BASLIK" --body "$GOVDE
 
-          https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          $RUN_URL
 
-          Telafi: yuklemeler.json'a kayıt düşmedi, slot açık. Sonraki tetik (saatlik cron + Mac/Hetzner) yeni konuyla dener. Aynı gün birkaç kez tekrarlarsa senaryo uzunluk ayarına bakılmalı."
+          - Tetikleyici: ${{ github.event_name }}
+          - Zaman: $ZAMAN" || true
             exit 0
           fi
           gh issue create \
-            --title "🚨 Pipeline FAIL — run #${{ github.run_number }} ($(date -u +'%Y-%m-%d %H:%MZ'))" \
+            --title "🚨 Pipeline FAIL — run #${{ github.run_number }} ($ZAMAN)" \
             --body "Workflow başarısız oldu. Detaylar için run sayfasını aç:
 
-          https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          $RUN_URL
 
           - Run number: ${{ github.run_number }}
           - Tetikleyici: ${{ github.event_name }}
           - Bittiği zaman: $(date -u +'%Y-%m-%dT%H:%M:%SZ')
+          - Video yüklendi mi: ${YUKLENDI:-hayır}
 
           Bu issue otomatik açıldı. Sorunu çözünce close et."

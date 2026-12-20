@@ -234,12 +234,17 @@ def gemini_cevap_uret(yorum: str, video_baslik: str = "") -> str | None:
         f"Şimdi cevabını yaz (1 cümle, en fazla 12 kelime, SADECE TÜRKÇE):"
     )
     try:
-        cevap = bridge.gemini_metin_uret(
-            prompt=prompt,
-            sistem_promptu=SISTEM_PROMPTU,
-            sicaklik=0.85,
-            max_token=80,
-        ).strip()
+        # 19 Ara (denetim): yardımcı çağrı → oncelik="dusuk" (yedek model, ayrı kota
+        # kovası). Stub ölçümü: önceden 'normal' = ana model; koşu başına ≤3 çağrı
+        # senaryonun ana model kotasını yiyordu. bridge eski imzadaysa eski çağrı.
+        kw = dict(prompt=prompt, sistem_promptu=SISTEM_PROMPTU, sicaklik=0.85, max_token=80)
+        try:
+            import inspect
+            if "oncelik" in inspect.signature(bridge.gemini_metin_uret).parameters:
+                kw["oncelik"] = "dusuk"
+        except Exception:
+            pass
+        cevap = bridge.gemini_metin_uret(**kw).strip()
         # Tırnak/format temizle
         cevap = cevap.strip('"').strip("'").strip()
         # Hashtag/link varsa kes

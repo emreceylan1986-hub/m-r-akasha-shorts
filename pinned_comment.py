@@ -53,8 +53,16 @@ def gemini_soru_uret(baslik: str, senaryo: str = "") -> str | None:
         f"Sabitlenmiş yorumun (1 satır, en fazla 12 kelime, Türkçe):"
     )
     try:
-        c = bridge.gemini_metin_uret(prompt=prompt, sistem_promptu=sistem,
-                                      sicaklik=0.9, max_token=60).strip()
+        # 19 Ara (denetim): sabit yorum yardımcı çağrıdır → oncelik="dusuk" (yedek
+        # model). yukleyici'nin sarmalayıcısı setdefault kullandığı için çakışmaz.
+        kw = dict(prompt=prompt, sistem_promptu=sistem, sicaklik=0.9, max_token=60)
+        try:
+            import inspect
+            if "oncelik" in inspect.signature(bridge.gemini_metin_uret).parameters:
+                kw["oncelik"] = "dusuk"
+        except Exception:
+            pass
+        c = bridge.gemini_metin_uret(**kw).strip()
         c = c.strip('"').strip("'").strip()
         if "#" in c or "http" in c.lower():
             c = c.split("#")[0].split("http")[0].strip()

@@ -161,12 +161,45 @@ def _client() -> genai.Client:
                         http_options=types.HttpOptions(timeout=180_000))  # milisaniye
 
 
+# 19 Ara (denetim): DUVAR SAATİ BÜTÇESİ. 9 deneme × 180 sn HTTP zaman aşımı + üstel
+# bekleme, tek çağrıda hesapla ~1836 sn (≈30 dk) sürebiliyordu; iş zaman aşımına takılıp
+# sessizce iptal olabilirdi. Deneme sayısı ve model DEĞİŞMEDİ; yalnız toplam süre
+# sınırlandı: çağrı başına 7 dk, süreç başına 15 dk. Ölçüm (sahte saat, her istek 180 sn
+# asılı kalıp 503): eski akış 1836 sn, yeni akış 546 sn'de RuntimeError ile düşer.
+# Bütçe dolunca RuntimeError → adım failure ile (alarmlı) erken düşer.
+CAGRI_BUTCE_SN = 420
+SUREC_BUTCE_SN = 900
+_SUREC_GEMINI_SN = 0.0     # bu süreçte Gemini çağrılarında geçen toplam süre
+
+
 def _generate_retry(model: str, contents, config, _denemeler: int = 9):
     """
     Gemini generate_content + exponential backoff (cap 90s).
     503/429/500 (geçici aşırı yük) → 9 deneme, ~6 dk toplam bekleme.
     Gemini spike'ları uzun sürebilir; workflow 25 dk timeout içinde rahat.
+    19 Ara (denetim): duvar saati bütçesi — bkz. CAGRI_BUTCE_SN / SUREC_BUTCE_SN.
     """
+    import time
+    global _SUREC_GEMINI_SN
+    _bas = time.monotonic()
+    try:
+        return _generate_retry_ic(model, contents, config, _denemeler, _bas)
+    finally:
+        _SUREC_GEMINI_SN += time.monotonic() - _bas
+
+
+def _butce_kontrol(_bas: float, bekle: float = 0.0) -> None:
+    import time
+    gecen = time.monotonic() - _bas
+    if gecen + bekle > CAGRI_BUTCE_SN:
+        raise RuntimeError(f"Gemini çağrı bütçesi doldu ({gecen:.0f} sn + {bekle:.0f} sn bekleme "
+                           f"> {CAGRI_BUTCE_SN} sn) — koşu erken ve alarmlı düşsün")
+    if _SUREC_GEMINI_SN + gecen + bekle > SUREC_BUTCE_SN:
+        raise RuntimeError(f"Gemini süreç bütçesi doldu (toplam {_SUREC_GEMINI_SN + gecen:.0f} sn "
+                           f"> {SUREC_BUTCE_SN} sn)")
+
+
+def _generate_retry_ic(model: str, contents, config, _denemeler: int, _bas: float):
     import time
     from google.genai import errors as _genai_errors
     global _AKTIF_IDX, SON_MODEL, _ANA_KOTA_BITTI
@@ -180,6 +213,7 @@ def _generate_retry(model: str, contents, config, _denemeler: int = 9):
 
     son_hata = None
     for deneme in range(_denemeler):
+        _butce_kontrol(_bas)
         try:
             client = _client()
             yanit = client.models.generate_content(
@@ -198,6 +232,7 @@ def _generate_retry(model: str, contents, config, _denemeler: int = 9):
             bekle = min(2 ** (deneme + 1), 90)
             print(f"[bridge] Gemini {getattr(hata,'code','5xx')} — {bekle}s sonra "
                   f"yeniden ({deneme+1}/{_denemeler})", flush=True)
+            _butce_kontrol(_bas, bekle)
             time.sleep(bekle)
         except _genai_errors.ClientError as hata:  # 429 rate limit dahil
             # 24 Tem: YEDEK model (flash-lite-latest) thinking_config kabul ETMIYOR ->
@@ -233,6 +268,7 @@ def _generate_retry(model: str, contents, config, _denemeler: int = 9):
                 bekle = min(2 ** (deneme + 1), 90)
                 print(f"[bridge] Gemini 429 rate limit — {bekle}s sonra "
                       f"yeniden ({deneme+1}/{_denemeler})", flush=True)
+                _butce_kontrol(_bas, bekle)
                 time.sleep(bekle)
             else:
                 raise
@@ -251,6 +287,7 @@ def _generate_retry(model: str, contents, config, _denemeler: int = 9):
             bekle = min(2 ** (deneme + 1), 90)
             print(f"[bridge] ag hatasi {ad} — {bekle}s sonra yeniden "
                   f"({deneme+1}/{_denemeler})", flush=True)
+            _butce_kontrol(_bas, bekle)
             time.sleep(bekle)
     raise RuntimeError(f"Gemini {_denemeler} denemede de yanıt vermedi: {son_hata}")
 
@@ -342,13 +379,14 @@ Beş net kritere göre uygunluk değerlendir:
 
 1. TELİF: marka adı, lisanslı karakter, şirket logosu, yapıt referansı içeriyor mu?
 2. CLICKBAIT/YANILTICI: başlık ile içerik uyumsuz mu, abartı vaat mi var mı?
-3. OLGUSAL SADAKAT: senaryo, VERİLEN KAYNAK HABERE sadık mı? Senaryo kaynaktaki
-   bilgiyi çarpıtıyor mu, abartıyor mu, kaynakta OLMAYAN bir iddia ekliyor mu?
-   ⚠️ KRİTİK: Kaynak haberin KENDİ doğruluğunu SORGULAMA. Kaynak güncel bir
-   teknoloji haberidir ve senin bilgi kesim tarihinden SONRA olabilir — bir
-   ürün/olay/şirketi "tanımıyorsan" bu onun var olmadığı anlamına GELMEZ.
-   "Böyle bir şey yok / duymadım" gerekçesiyle ASLA REDDED verme. Yalnızca
-   senaryonun kaynağı ÇARPITIP çarpıtmadığına bak.
+3. OLGUSAL SADAKAT: senaryo, VERİLEN KAYNAK METNE sadık mı? Senaryo kaynaktaki
+   düşünceyi çarpıtıyor mu, abartıyor mu, kaynakta OLMAYAN bir iddia ekliyor mu?
+   Senaryodaki her SÖZ ALINTISI ("X şöyle der: …", "der ki", tırnaklı söz),
+   ESER ADI, YIL ve DERS/BÖLÜM/SURE/AYET NUMARASI KAYNAK METİN'de yoksa bunu
+   olgusal risk say. KAYNAK METİN verilmemişse düşünüre birebir söz atfeden
+   (tırnaklı / "der ki" / "şöyle der") cümle SUPHELI'dir. Düşünürün bilinen
+   fikrini kendi sözleriyle anlatmak ("Jung buna gölge der") sorun DEĞİLDİR.
+   Kaynak metnin kendisi elle derlenmiştir; onun doğruluğunu ayrıca sorgulama.
 4. TOPLULUK POLİTİKASI: küfür, siyasi tahrik, sağlık iddiası, kumar/finans tavsiyesi,
    nefret söylemi, kişisel saldırı, şiddet?
 5. MARKA TUTARLILIĞI: Akasha'nın Yunus Emre/Mevlana sıcaklığında, sakin, derin,
@@ -384,6 +422,7 @@ def icerik_uygunluk_denetimi(
     etiketler: list,
     kaynak_baslik: str = "",
     kaynak_url: str = "",
+    kaynak_metin: str | None = None,
 ) -> dict:
     """
     Yükleme öncesi son denetim. Şüpheli/redded sonuç → yukleyici otomatik
@@ -395,12 +434,21 @@ def icerik_uygunluk_denetimi(
     # 4 Tem: FABRİKASYON DENETİMİ TASARRUF'TAN AYRILDI — Akasha'nın uydurma
     # sorunu nedeniyle bu denetim frugal modda BİLE her zaman çalışmalı.
     # (Sadece opsiyonel süsleme = hook_predictor + metin_onay_iste tasarrufta atlanır.)
+    # 19 Ara (denetim): denetçi havuzun kaynak_metin'ini GÖRMÜYORDU (yukleyici yalnız
+    # başlık + URL veriyor; havuz başlığı bir kanca sorusu). Çağıran vermezse
+    # haberler.json[0].kaynak_metin okunur — yalnız başlık eşleşiyorsa (fail-soft).
+    if kaynak_metin is None:
+        kaynak_metin = _haber_kaynak_metni(kaynak_baslik)
     kaynak_blok = (
-        f"KAYNAK HABER (senaryo buna sadık olmalı; bu kaynağın kendi "
-        f"doğruluğunu sorgulama):\n  Başlık: {kaynak_baslik}\n  URL: {kaynak_url}\n\n"
+        f"KAYNAK (senaryo buna sadık olmalı):\n  Başlık: {kaynak_baslik}\n  URL: {kaynak_url}\n\n"
         if kaynak_baslik
         else ""
     )
+    kaynak_blok += (f"KAYNAK METİN (senaryodaki söz/eser/yıl/numara yalnız buradan gelebilir):\n"
+                    f"\"\"\"\n{str(kaynak_metin)[:1500]}\n\"\"\"\n\n"
+                    if kaynak_metin else
+                    "KAYNAK METİN: (yok) — senaryoda birebir söz alıntısı, eser adı, yıl ya da "
+                    "numara varsa doğrulanamaz.\n\n")
     paket = (
         f"{kaynak_blok}"
         f"BAŞLIK: {baslik}\n\n"
@@ -427,13 +475,26 @@ def icerik_uygunluk_denetimi(
     sonuc.setdefault("risk_alanlari", [])
     if sonuc["karar"] not in {"UYGUN", "SUPHELI", "REDDED"}:
         sonuc["karar"] = "SUPHELI"
-    sonuc["atif_uyarilari"] = atif_uyarilari(senaryo, baslik)
+    sonuc["atif_uyarilari"] = atif_uyarilari(senaryo, baslik, kaynak_metin or "")
     if sonuc["atif_uyarilari"] and "atif-dogrulanamadi" not in sonuc["risk_alanlari"]:
         sonuc["risk_alanlari"] = list(sonuc["risk_alanlari"]) + ["atif-dogrulanamadi"]
     return sonuc
 
 
-def atif_uyarilari(senaryo: str, baslik: str = "") -> list:
+def _haber_kaynak_metni(kaynak_baslik: str) -> str:
+    """haberler.json[0].kaynak_metin — başlık eşleşirse. Hata/eşleşmezse ''."""
+    try:
+        h = json.loads((Path(__file__).parent / "haberler.json").read_text(encoding="utf-8"))
+        ilk = (h.get("haberler") or [{}])[0] or {}
+        if kaynak_baslik and str(ilk.get("baslik", "")).strip() != str(kaynak_baslik).strip():
+            return ""
+        km = str(ilk.get("kaynak_metin") or "").strip()
+        return "" if km.startswith("Vikipedi özeti:") else km
+    except Exception:
+        return ""
+
+
+def atif_uyarilari(senaryo: str, baslik: str = "", kaynak_metin: str = "") -> list:
     """
     19 Ara — DÜRÜST KAYIT (Gemini'siz, kota yakmaz).
     Son denetim promptu "kaynağın kendi doğruluğunu SORGULAMA" diye kurulu ve son
@@ -449,10 +510,18 @@ def atif_uyarilari(senaryo: str, baslik: str = "") -> list:
         import hook_predictor as _hp
         metin = "\n".join(x for x in (senaryo, baslik) if x)
         gorulen, out = set(), []
-        for a in _hp.atif_kapisi(metin, ""):
+        for a in _hp.atif_kapisi(metin, kaynak_metin or ""):
             if a["ifade"] not in gorulen:
                 gorulen.add(a["ifade"])
                 out.append(f"{a['tur']}: {a['ifade']}")
+        # 19 Ara (denetim): alıntı / çürük bilgi / sağlık iddiası da kayda geçer.
+        try:
+            for a in _hp.iddia_kapisi(senaryo or "", kaynak_metin or ""):
+                if a["ifade"] not in gorulen:
+                    gorulen.add(a["ifade"])
+                    out.append(f"{a['tur']}: {a['ifade']}")
+        except Exception:
+            pass
         return out[:8]
     except Exception:
         return []

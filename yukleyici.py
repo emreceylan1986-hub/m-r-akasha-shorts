@@ -184,6 +184,10 @@ def _etiket_temizle(etiketler) -> list:
     """Etiket listesini YouTube'un kabul edeceği hale getir: metin, '#'/'<>' yok,
     tekrar yok, toplam ≤ 450 karakter (API sınırı 500; aşılırsa invalidTags → yükleme
     ölür). Liste değilse boş liste."""
+    # 19 Ara (denetim): Gemini 'tags' alanını bazen tek dize veriyor ('rüya, jung, gölge');
+    # eskiden bu 0 etiket demekti (t9_cesitli C: dize → 0). Dize artık virgülden bölünür.
+    if isinstance(etiketler, str):
+        etiketler = etiketler.split(",")
     if not isinstance(etiketler, (list, tuple)):
         return []
     out, gorulen, toplam = [], set(), 0
@@ -335,10 +339,24 @@ _GELENEK_ETIKET = {"dogu": "doğu felsefesi", "bati": "batı felsefesi", "psikol
 _SAPKA = str.maketrans("âîûÂÎÛ", "aiuAİU")
 
 
+_TR_HARF = set("çğıöşüÇĞÖŞÜâîûÂÎÛ")
+
+
 def _hashtag(ad: str) -> str:
-    """'Hacı Bektâş-ı Velî' → 'hacıbektaşıveli' (harf dışı her şey atılır)."""
-    ad = (ad or "").translate(_SAPKA).replace("İ", "i").replace("I", "ı").lower()
-    return re.sub(r"[^a-zçğıöşü0-9]", "", ad)
+    """'Hacı Bektâş-ı Velî' → 'hacıbektaşveli' (harf dışı her şey atılır).
+    19 Ara (denetim): t2_havuz_tumu dökümünde '#sadiişirazi', '#niyaziimısri',
+    '#clanceveımes', '#brickmanvecampbell' çıkıyordu. (1) Farsça izafet eki '-i/-ı'
+    atılır (Sâdî-i Şîrâzî → sadişirazi). (2) İki kişilik adlarda ('X ve Y') yalnız ilki.
+    (3) 'I' yalnız sözcükte Türkçe harf varsa 'ı' olur (Imes → imes; Işık → ışık)."""
+    ad = (ad or "").translate(_SAPKA)
+    ad = re.split(r"\s+(?:ve|and|&)\s+", ad, maxsplit=1)[0]
+    ad = re.sub(r"-[ıiIİ](?=\s|$)", "", ad)
+    sozcukler = []
+    for s in ad.split():
+        turkce = any(h in _TR_HARF for h in s)
+        s = s.replace("İ", "i").replace("I", "ı" if turkce else "i")
+        sozcukler.append(s.lower())
+    return re.sub(r"[^a-zçğıöşü0-9]", "", "".join(sozcukler))
 
 
 def _ilk_cumleler(metin: str, adet: int = 2, azami: int = 320) -> str:
@@ -486,8 +504,23 @@ def metadata_uret(senaryo: str, konu: dict | None = None) -> dict:
             pass
         temizlenen = _atif_suz(veri, kaynak, senaryo, baslik_sabit=bool(sabit))
         veri = _metadata_dogrula(veri)
+        # 19 Ara (denetim): Gemini etiket vermezse / dize / tek etiket verirse video 0-1
+        # etiketle gidiyordu (t9_cesitli C). 5'ten azsa düşünür + gelenek + yedek listeyle
+        # tamamlanır (Gemini çağrısı yok).
+        try:
+            if len(veri.get("tags") or []) < 5:
+                _ek = [str(konu.get("dusunur_adi") or "").strip().lower(),
+                       _GELENEK_ETIKET.get(str(konu.get("gelenek") or ""), "")]
+                veri["tags"] = _etiket_temizle(list(veri.get("tags") or []) + _ek + list(_METADATA_YEDEK))
+        except Exception:
+            pass
         veri["_baslik_kaynagi"] = "haberci" if sabit else baslik_kaynagi
-        veri["_baslik_kalibi"] = kalip or _baslik_kalibi({}, veri.get("title", ""))
+        # 19 Ara (denetim): kayıttaki kalıp eskiden konu başlığından (ya da haberci'nin
+        # istediği kalıptan) yazılıyordu; başlığı Gemini/yedek yazınca yanlıştı
+        # (t9_cesitli A: kayıt 'gore', gerçek 'soru'). Artık NİHAİ başlıktan hesaplanır;
+        # haberci'nin istediği ayrı alanda.
+        veri["_baslik_kalibi"] = _baslik_kalibi({}, veri.get("title", ""))
+        veri["_istenen_kalip"] = kalip
         veri["_metadata_yolu"] = yol
         veri["_atif_temizlendi"] = temizlenen
         return veri
@@ -536,10 +569,34 @@ def metadata_uret(senaryo: str, konu: dict | None = None) -> dict:
         # 19 Ara: yedek başlık "Did You Know?" (İngilizce) idi; açıklama senaryonun ilk
         # 400 karakterini cümle ortasından kesiyordu. Artık: haberci başlığı (varsa),
         # açıklama = senaryonun ilk iki TAM cümlesi.
-        _ilk = (senaryo or "").strip().split("\n")[0].strip()
-        _ilk = _baslik_kisalt(_ilk_cumleler(_ilk, adet=1, azami=95), 95)
-        return _bitir({"title": sabit or _ilk, "description": _ilk_cumleler(senaryo),
+        return _bitir({"title": sabit or _yedek_baslik(konu, senaryo),
+                       "description": _ilk_cumleler(senaryo),
                        "tags": list(_METADATA_YEDEK)}, "yedek-senaryo", "yedek")
+
+
+def _yedek_baslik(konu: dict, senaryo: str) -> str:
+    """
+    19 Ara (denetim): Gemini'siz yedek başlık. Eskiden senaryonun İLK cümlesiydi:
+    'Dur.' (4 krk) ya da 95. karakterden kelime ortasında kesik başlık public çıktı
+    (t9_cesitli B). Sıra: (1) haberci'nin başlığı 12-100 karakterse — daha önce
+    yayınlanmış olsa da (aynı başlık, 4 harflik başlıktan iyidir); (2) senaryonun
+    cümleleri en az 20 karaktere ulaşana dek eklenir, 95'i aşan kısım kelime
+    sınırında kesilir. Hata → eski davranış (ilk satır).
+    """
+    try:
+        b = re.sub(r"\s+", " ", str((konu or {}).get("baslik") or "")).strip().strip('"').strip()
+        if 12 <= len(b) <= 100:
+            return b
+        out = ""
+        for c in re.split(r"(?<=[.!?…])\s+", re.sub(r"\s+", " ", (senaryo or "").strip())):
+            if not c:
+                continue
+            out = (out + " " + c).strip()
+            if len(out) >= 20:
+                break
+        return _baslik_kisalt(out, 95) if out else ""
+    except Exception:
+        return _baslik_kisalt((senaryo or "").strip().split("\n")[0].strip(), 95)
 
 
 def metadatayi_denetlet(veri: dict, senaryo: str) -> dict:
@@ -706,6 +763,67 @@ def _sira_sayisi_koru(once: str, sonra: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# 19 Ara (denetim) — uygunluk denetimi sonucunu normalleştir
+# ---------------------------------------------------------------------------
+def _denetim_normallestir(denetim: dict, senaryo: str, baslik: str, kaynak_metin: str) -> dict:
+    """
+    (1) risk_alanlari / atif_uyarilari / sebep tiplerini düzeltir. t11_fuzz: model
+        {"risk_alanlari": null} ya da [null] / [{...}] döndürünce ', '.join TypeError
+        atıyordu; TypeError main()'in except listesinde yok → senaryo+TTS+montajdan
+        SONRA koşu ölüyordu (yükleme yok).
+    (2) Okunamayan yanıt: bridge parse edilemeyen yanıtta karar'ı 'SUPHELI', sebep'i ''
+        bırakıyor (t5_kayit: yanıt '' ya da yarım JSON → video PRIVATE). Model gerçekten
+        şüphe bildirseydi gerekçe yazardı. SUPHELI + boş sebep + atıf dışında risk alanı
+        yok → 'DENETLENMEDI' (public kalır, kayıt dürüst). Gerçek SUPHELI/REDDED hâlâ gizler.
+    (3) Atıf uyarıları konunun kaynak_metin'iyle süzülür: bridge atif_kapisi'nı BOŞ
+        kaynakla çağırıyor; t5_kayit'ta 'Tao Te Ching 15. bölüm' kaynakta yazılı olduğu
+        hâlde 'doğrulanmamış atıf' diye kayda/issue'ya geçiyordu. Kaynakta geçen atıf
+        listeden düşer; liste boşalırsa 'atif-dogrulanamadi' riski de kalkar.
+    Hata olursa girdi (tip düzeltmesi yapılmış hâliyle) döner — fail-soft.
+    """
+    def _liste(x):
+        if not isinstance(x, (list, tuple)):
+            return []
+        return [str(e) for e in x if isinstance(e, (str, int, float)) and str(e).strip()]
+    try:
+        denetim = dict(denetim)
+        denetim["karar"] = str(denetim.get("karar") or "DENETLENMEDI").strip().upper()
+        denetim["sebep"] = str(denetim.get("sebep") or "").strip()
+        denetim["risk_alanlari"] = _liste(denetim.get("risk_alanlari"))
+        denetim["atif_uyarilari"] = _liste(denetim.get("atif_uyarilari"))
+        if denetim["karar"] not in {"UYGUN", "SUPHELI", "REDDED", "DENETLENMEDI"}:
+            # okunamayan karar (liste/sözlük/bilinmeyen sözcük) = denetim yapılamadı
+            denetim["sebep"] = f"Denetim kararı okunamadı ({denetim['karar'][:40]})"
+            denetim["karar"] = "DENETLENMEDI"
+            denetim["risk_alanlari"] = denetim["risk_alanlari"] + ["denetim-yapilamadi"]
+    except Exception:
+        return {"karar": "DENETLENMEDI", "sebep": "Denetim sonucu okunamadı",
+                "risk_alanlari": ["denetim-yapilamadi"], "atif_uyarilari": []}
+    try:
+        if denetim["atif_uyarilari"] and kaynak_metin.strip():
+            import hook_predictor as _hp
+            metin = "\n".join(x for x in (senaryo, baslik) if x)
+            # Yalnız KAYNAKTA DOĞRULANAN atıf düşer (kaynaksız bulunup kaynakla bulunmayan);
+            # tanınmayan biçimdeki uyarılar olduğu gibi kalır (temkinli taraf).
+            hepsi = {a["ifade"] for a in _hp.atif_kapisi(metin, "")}
+            kalan = {a["ifade"] for a in _hp.atif_kapisi(metin, kaynak_metin)}
+            dogrulanan = hepsi - kalan
+            denetim["atif_uyarilari"] = [u for u in denetim["atif_uyarilari"]
+                                         if u.split(": ", 1)[-1] not in dogrulanan]
+        if not denetim["atif_uyarilari"]:
+            denetim["risk_alanlari"] = [r for r in denetim["risk_alanlari"] if r != "atif-dogrulanamadi"]
+    except Exception as h:
+        print(f"[yukleyici] atıf süzgeci atlandı ({str(h)[:80]})", flush=True)
+    gercek_risk = [r for r in denetim["risk_alanlari"] if r != "atif-dogrulanamadi"]
+    if denetim["karar"] == "SUPHELI" and not denetim["sebep"] and not gercek_risk:
+        print("[yukleyici] uygunluk denetimi yanıtı okunamadı (SUPHELI, gerekçesiz) → DENETLENMEDI", flush=True)
+        denetim["karar"] = "DENETLENMEDI"
+        denetim["sebep"] = "Denetim yanıtı okunamadı (boş/yarım) — içerik riski DEĞİL, public kalır"
+        denetim["risk_alanlari"] = denetim["risk_alanlari"] + ["denetim-yapilamadi"]
+    return denetim
+
+
+# ---------------------------------------------------------------------------
 # 19 Ara — HOOK RET SAYACI (hook_ret.json) + karar
 # ---------------------------------------------------------------------------
 def _utc_simdi() -> datetime:
@@ -763,6 +881,28 @@ def hook_karari(hook_skor, istenen_gizlilik: str, bugunku_ret: int) -> str:
 # ---------------------------------------------------------------------------
 # 19 Ara — MÜZİK ATFI (CC lisansı şartı) + yardımcı Gemini çağrıları için düşük öncelik
 # ---------------------------------------------------------------------------
+def gorsel_atfi(mp4: Path | None) -> str:
+    """20 Ara: montajcının yazdığı shorts_<damga>.atif.json → açıklama satırları.
+    Dosya yoksa/bozuksa '' (fail-soft). Biçim: 📷 Görsel: <ad> — <yazar> (<lisans>, Wikimedia Commons)."""
+    try:
+        if mp4 is None:
+            return ""
+        yol = Path(mp4).with_suffix(".atif.json")
+        if not yol.exists():
+            return ""
+        liste = json.loads(yol.read_text(encoding="utf-8"))
+        satirlar = []
+        for k in liste[:8]:
+            ad = re.sub(r"^File:", "", str(k.get("title") or "")).rsplit(".", 1)[0].strip()
+            yazar = re.sub(r"\s+", " ", str(k.get("yazar") or "")).strip() or "bilinmeyen yazar"
+            lisans = str(k.get("lisans") or "").strip() or "lisans belirtilmemiş"
+            if ad:
+                satirlar.append(f"📷 Görsel: {ad} — {yazar} ({lisans}, Wikimedia Commons)")
+        return "\n".join(satirlar)
+    except Exception:
+        return ""
+
+
 def muzik_atfi(mp4: Path | None = None, pencere_sn: int = 1800) -> str:
     """
     muzik_gecmisi.json'daki SON kayıt bu videonun müziğiyse atıf satırı döndürür.
@@ -868,13 +1008,20 @@ def main() -> int:
         # çağrısı harcamak boşa kotaydı (eski sıra: metadata → denetim → hook QC).
         # QC'ye başlık olarak haberci'nin başlığı verilir (final başlık da odur).
         _adim("1b", "Hook QC (ilk kare, Gemini Vision) — yüklemeden ÖNCE...")
-        hook_skor, hook_sebep, hook_uyari = None, "", None
+        hook_skor, hook_sebep, hook_uyari, hook_model = None, "", None, ""
         try:
             import pre_publish_qc
             _qc_baslik = str(konu.get("baslik") or "") or _ilk_cumleler(senaryo, adet=1, azami=95)
             _qc_anahtar = str(konu.get("dusunur_adi") or "") or " ".join(konu.get("temalar") or [])
             hook_skor, hook_sebep = pre_publish_qc.hook_qc(mp4, _qc_baslik, _qc_anahtar)
             hook_sebep = str(hook_sebep or "")
+            # 19 Ara (denetim): puanı hangi model verdi (kota bitince yedek model verir)
+            if hook_skor is not None:
+                hook_model = str(getattr(bridge, "SON_MODEL", "") or "")
+            # Puan 0-10 dışıysa ölçülemedi say (override yok).
+            if hook_skor is not None and not (isinstance(hook_skor, int) and 0 <= hook_skor <= 10):
+                hook_sebep = f"geçersiz puan {hook_skor!r}: {hook_sebep}"
+                hook_skor = None
             if hook_skor is None:
                 # 18 Tem FIX: QC olculemedi (Gemini kota/503/parse hatasi) — eskiden
                 # bu durumda skor=10 donup "mukemmel" sayilip hic filtrelenmiyordu.
@@ -989,7 +1136,8 @@ def main() -> int:
             denetim = {"karar": "DENETLENMEDI", "sebep": "Denetim yapılamadı (Gemini kota/hata) — içerik riski DEĞİL, public kalır", "risk_alanlari": ["denetim-yapilamadi"]}
         if not isinstance(denetim, dict) or not denetim.get("karar"):
             denetim = {"karar": "DENETLENMEDI", "sebep": "Denetim sonucu okunamadı", "risk_alanlari": ["denetim-yapilamadi"]}
-        denetim.setdefault("sebep", "")
+        denetim = _denetim_normallestir(denetim, senaryo, veri.get("title", ""),
+                                        str(konu.get("kaynak_metin") or ""))
         if denetim.get("denetlendi") is False and denetim["karar"] == "UYGUN":
             # denetim işlevi "atlandı ama UYGUN" derse (tasarruf kısayolu) kayda UYGUN yazılmaz
             denetim["karar"] = "DENETLENMEDI"
@@ -1027,6 +1175,13 @@ def main() -> int:
         # 19 Ara: MÜZİK ATFI — Jamendo parçaları CC lisanslı (ad + sanatçı + bağlantı +
         # lisans şart). Montajcı son parçayı muzik_gecmisi.json'a yazıyor; açıklamanın
         # EN SONUNA eklenir ki ilk satırlar izleyiciye kalsın.
+        # 20 Ara (son doğrulama): GÖRSEL ATFI — montajcı atıf isteyen Wikimedia
+        # görsellerini shorts_<damga>.atif.json'a yazar (CC BY: başlık + yazar + lisans).
+        gorsel_atif = gorsel_atfi(mp4)
+        if gorsel_atif and gorsel_atif not in veri["description"] \
+                and len(veri["description"]) + len(gorsel_atif) < 4800:
+            veri["description"] = veri["description"].rstrip() + "\n\n" + gorsel_atif
+            _alt(f"Görsel atfı eklendi: {gorsel_atif[:90]}")
         muzik = muzik_atfi(mp4)
         if muzik and muzik not in veri["description"] and len(veri["description"]) + len(muzik) < 4900:
             veri["description"] = veri["description"].rstrip() + "\n\n" + muzik
@@ -1104,7 +1259,13 @@ def main() -> int:
         try:
             kayit["hook_skor"] = hook_skor
             kayit["baslik_kaynagi"] = veri.get("_baslik_kaynagi")
-            kayit["baslik_kalibi"] = veri.get("_baslik_kalibi")
+            # 19 Ara (denetim): kalıp YAYINLANAN başlıktan (imla/denetim sonrası) yeniden
+            # hesaplanır; haberci'nin istediği kalıp ayrı alanda.
+            kayit["baslik_kalibi"] = _baslik_kalibi({}, veri["title"]) or veri.get("_baslik_kalibi")
+            if veri.get("_istenen_kalip"):
+                kayit["istenen_kalip"] = veri["_istenen_kalip"]
+            if hook_model:
+                kayit["hook_model"] = hook_model
             kayit["metadata_yolu"] = veri.get("_metadata_yolu")
             kayit["aciklama_ilk_satir"] = veri["description"].split("\n")[0][:200]
             if denetim.get("atif_uyarilari"):

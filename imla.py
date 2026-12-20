@@ -66,10 +66,21 @@ def ayrik_ekleri_birlestir(metin: str) -> str:
     return metin
 
 
+# 19 Ara (denetim): "kuran" aynı zamanda "kurmak" fiilinin sıfat-fiilidir. Büyük/küçük
+# harf duyarsız eşleşme "Hayal kuran sensin" → "Hayal Kur'an sensin", "Yuva kuran
+# sen değil misin?" → "Yuva Kur'an sen…" yapıyordu (ölçüldü; senaryo TXT'si, altyazı
+# ve TTS metni bu işlevden geçiyor). Bu adlar YALNIZ özgün metinde büyük harfle ya da
+# kesmeyle yazılmışsa özel ad sayılır.
+_ESADLI = {"kuran": r"(?:Kuran|KURAN|[Kk]uran(?=['’]))"}
+
+
 def ozel_adlari_duzelt(metin: str) -> str:
     for sade, dogru in _uzun_once(OZEL_ADLAR):
         # Özel ad + (isteğe bağlı ek) — ek varsa kesme işaretiyle ayrılır
-        kalip = re.compile(rf"\b{re.escape(sade)}({_EK})?\b", re.IGNORECASE)
+        if sade in _ESADLI:
+            kalip = re.compile(rf"\b{_ESADLI[sade]}({_EK})?\b")
+        else:
+            kalip = re.compile(rf"\b{re.escape(sade)}({_EK})?\b", re.IGNORECASE)
 
         def _yaz(m):
             ek = m.group(1)
@@ -82,6 +93,10 @@ def ozel_adlari_duzelt(metin: str) -> str:
     return metin
 
 
+_SIRA_NOKTA = re.compile(r"(?:^|[\s(])\d{1,3}\.$")
+_KISALTMA = re.compile(r"(?:^|[\s(])(?:Hz|hz|vb|vs|Dr|dr|Prof|prof|bkz|Bkz|Sn|sn|St|Av|Doç|doç|Yrd|örn|Örn)\.$")
+
+
 def cumle_basi_buyut(metin: str) -> str:
     """Metnin ve her cümlenin ilk harfini büyüt (Türkçe i→İ dahil)."""
     def _buyut(s: str) -> str:
@@ -89,9 +104,21 @@ def cumle_basi_buyut(metin: str) -> str:
 
     # 17 Eyl: eskiden tüm metni \s+ ile bölüp " " ile birleştiriyordu → açıklamanın
     # paragraf yapısı (satır sonları) SİLİNİYORDU. Artık satır satır.
+    # 19 Ara (denetim): sıra sayısı ("15. bölümünde", "13. yüzyılda") ve kısaltma
+    # ("Hz.", "vb.") noktası cümle sonu sayılıp sonraki kelime büyütülüyordu:
+    # "Tao Te Ching'in 15. Bölümünde", "Saat 3. Uyandın", "vb. Şeyler" (ölçüldü).
+    # Havuzun kaynak_metin'leri tam bu biçimi taşıyor ve senaryo TXT/altyazı bu
+    # işlevden geçiyor. Önceki parça bunlarla bitiyorsa sonraki parça BÜYÜTÜLMEZ.
     def _satir(satir: str) -> str:
-        parcalar = re.split(r"(?<=[.!?…])[ \t]+", satir)
-        return " ".join(_buyut(p.strip()) for p in parcalar if p.strip())
+        parcalar = [p.strip() for p in re.split(r"(?<=[.!?…])[ \t]+", satir) if p.strip()]
+        out = []
+        for i, p in enumerate(parcalar):
+            onceki = parcalar[i - 1] if i else ""
+            if i and (_SIRA_NOKTA.search(onceki) or _KISALTMA.search(onceki)):
+                out.append(p)
+            else:
+                out.append(_buyut(p))
+        return " ".join(out)
 
     return "\n".join(_satir(l) if l.strip() else "" for l in metin.split("\n"))
 
@@ -152,6 +179,11 @@ _OZ_TEST = [
     ("carl jung un gölgesi", "Carl Jung'un gölgesi"),
     ("jung da bunu söyler", "Jung da bunu söyler"),
     ("Bu zaten düzgün.", "Bu zaten düzgün."),
+    # 19 Ara (denetim): sıra sayısı/kısaltma sonrası büyütme ve "kuran" fiili
+    ("Tao Te Ching'in 15. bölümünde şu soru sorulur.", "15. bölümünde"),
+    ("Hayal kuran sensin.", "Hayal kuran sensin."),
+    ("kuran'da yazar", "Kur'an'da"),
+    ("güzel. sonra bak.", "Güzel. Sonra bak."),
 ]
 
 

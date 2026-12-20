@@ -18000,5 +18000,48 @@
       "iskelet": "yanlis-inanc"
     },
     "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-20T20:15:22",
+    "video_id": "pMdjrO7FaEg",
+    "title": "Bildiğin her şeyden şüphe etmeye başladığında ne olur?",
+    "tags": [
+      "gazâlî",
+      "tasavvuf",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261220_201105.mp4",
+    "boyut_mb": 18.16,
+    "watch_url": "https://youtu.be/pMdjrO7FaEg",
+    "studio_url": "https://studio.youtube.com/video/pMdjrO7FaEg/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "olunca",
+    "istenen_kalip": "olunca",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Gazâlî, 'el-Munkız mine'd-Dalâl' adlı eserinde yaşadığı şüphe bunalımını anlatır. Bağdat'taki Nizamiye Medresesi'nin en itibarlı hocasıyken ders veremez hâle gelir, görevini bırakır ve yıllar süren bi",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 31.104,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

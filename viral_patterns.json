@@ -1,10 +1,10 @@
 {
-  "uretim": "2026-12-20T19:19:50Z",
+  "uretim": "2026-12-20T20:15:25Z",
   "esik_izlenme": 500,
   "viral": {
-    "video_sayisi": 41,
-    "ortalama_izlenme": 874.2682926829268,
-    "ortalama_baslik_uzunluk": 63.9,
+    "video_sayisi": 42,
+    "ortalama_izlenme": 871.1666666666666,
+    "ortalama_baslik_uzunluk": 63.6,
     "top_kelimeler": [
       [
         "jung",
@@ -90,27 +90,27 @@
     "top_tagler": [
       [
         "shorts",
-        41
+        42
       ],
       [
         "farkındalık",
-        37
+        38
       ],
       [
         "spiritüellik",
-        34
+        35
       ],
       [
         "felsefe",
-        33
+        34
       ],
       [
         "ruhsalgelişim",
-        32
+        33
       ],
       [
         "türkçe",
-        21
+        22
       ],
       [
         "içsel yolculuk",
@@ -122,7 +122,7 @@
       ],
       [
         "içselyolculuk",
-        10
+        11
       ],
       [
         "mindfulness",
@@ -145,7 +145,7 @@
         5
       ],
       [
-        "bireyleşme",
+        "psikoloji",
         5
       ]
     ],
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 366,
-    "ortalama_izlenme": 139.43715846994536,
+    "ortalama_izlenme": 138.58743169398906,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -254,7 +254,7 @@
       ],
       [
         "farkındalık",
-        328
+        327
       ],
       [
         "spiritüellik",
@@ -270,11 +270,11 @@
       ],
       [
         "içselyolculuk",
-        142
+        141
       ],
       [
         "içsel yolculuk",
-        120
+        121
       ],
       [
         "carljung",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        52
+        51
       ],
       [
         "mindfulness",
@@ -315,8 +315,8 @@
   },
   "dip": {
     "video_sayisi": 197,
-    "ortalama_izlenme": 27.527918781725887,
-    "ortalama_baslik_uzunluk": 62.2,
+    "ortalama_izlenme": 27.284263959390863,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,7 +402,7 @@
     "top_tagler": [
       [
         "shorts",
-        196
+        195
       ],
       [
         "farkındalık",
@@ -410,23 +410,23 @@
       ],
       [
         "felsefe",
-        174
+        173
       ],
       [
         "ruhsalgelişim",
-        170
+        169
       ],
       [
         "spiritüellik",
-        170
+        169
       ],
       [
         "türkçe",
-        115
+        114
       ],
       [
         "içsel yolculuk",
-        76
+        75
       ],
       [
         "içselyolculuk",
@@ -475,8 +475,8 @@
       "medyan_izlenme": 81.5
     },
     "duz": {
-      "adet": 34,
-      "medyan_izlenme": 63.5
+      "adet": 33,
+      "medyan_izlenme": 62.0
     },
     "seslenme": {
       "adet": 23,
@@ -497,8 +497,8 @@
       "medyan_izlenme": 72.0
     },
     "jung": {
-      "adet": 27,
-      "medyan_izlenme": 99.0
+      "adet": 26,
+      "medyan_izlenme": 98.0
     },
     "acim": {
       "adet": 22,
@@ -625,8 +625,8 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 76.0,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 75.0,
+  "istatistik_video_sayisi": 191,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

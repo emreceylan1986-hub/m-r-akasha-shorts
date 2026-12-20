@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-20T19:11:10.434655+00:00",
+  "uretim_zamani": "2026-12-20T20:11:04.655430+00:00",
   "haberler": [
     {
-      "baslik": "Bu da geçecek; iyisi de kötüsü de sende kalmayacak",
-      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+      "baslik": "Bildiğin her şeyden şüphe etmeye başladığında ne olur?",
+      "url": "https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "buda-gecicilik",
-      "dusunur": "buda",
-      "dusunur_adi": "Buda",
-      "gelenek": "dogu",
+      "anahtar": "gazali-suphe",
+      "dusunur": "gazali",
+      "dusunur_adi": "Gazâlî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "degisim"
+        "suphe"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Dhammapada'nın bir dizesinde, koşullanmış her şeyin geçici olduğunu bilgelikle gören kişinin acıdan uzaklaştığı söylenir; arınmanın yolu budur. Budizmde bu geçicilik ilkesi anicca diye bilinir.",
+      "baslik_kalibi": "olunca",
+      "kaynak_metin": "Gazâlî, 'el-Munkız mine'd-Dalâl' adlı eserinde yaşadığı şüphe bunalımını anlatır. Bağdat'taki Nizamiye Medresesi'nin en itibarlı hocasıyken ders veremez hâle gelir, görevini bırakır ve yıllar süren bir inzivaya çekilir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

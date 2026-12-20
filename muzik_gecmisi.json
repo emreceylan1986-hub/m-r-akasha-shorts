@@ -2,15 +2,6 @@
  "aciklama": "montajci.py muzik gecmisi — son 10 parca tekrar secilmez; son kayit = son videonun muzigi (atif icin)",
  "parcalar": [
   {
-   "id": "jamendo:1705713",
-   "ad": "Blissful Sky",
-   "sanatci": "AudioSphere",
-   "lisans": "http://creativecommons.org/licenses/by/3.0/",
-   "url": "https://www.jamendo.com/track/1705713",
-   "arama": "spiritual ambient",
-   "t": "2026-12-20T17:14:37+00:00"
-  },
-  {
    "id": "jamendo:2037708",
    "ad": "Guided Relaxation (Meditation ambient)",
    "sanatci": "Moonwalk",
@@ -18,6 +9,15 @@
    "url": "https://www.jamendo.com/track/2037708",
    "arama": "calm drone",
    "t": "2026-12-20T19:16:57+00:00"
+  },
+  {
+   "id": "jamendo:1705713",
+   "ad": "Blissful Sky",
+   "sanatci": "AudioSphere",
+   "lisans": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://www.jamendo.com/track/1705713",
+   "arama": "drone ambient",
+   "t": "2026-12-20T20:14:33+00:00"
   }
  ]
 }

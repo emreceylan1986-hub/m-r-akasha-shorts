@@ -18043,5 +18043,47 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-20T21:15:02",
+    "video_id": "gSVUn5mOTxc",
+    "title": "Başarını hep şansa bağlıyorsun; bunun psikolojide bir adı var",
+    "tags": [
+      "clance ve imes",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261220_211052.mp4",
+    "boyut_mb": 13.93,
+    "watch_url": "https://youtu.be/gSVUn5mOTxc",
+    "studio_url": "https://studio.youtube.com/video/gSVUn5mOTxc/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "seslenme",
+    "istenen_kalip": "seslenme",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Pauline Clance ve Suzanne Imes 1978'de 'sahtekârlık fenomeni'ni tanımladı: Başarılı insanların, başarılarını hak etmediklerine ve bir gün 'açığa çıkacaklarına' inanması.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 28.704,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

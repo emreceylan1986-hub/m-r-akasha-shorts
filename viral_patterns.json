@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-20T20:15:25Z",
+  "uretim": "2026-12-20T21:15:06Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 42,
-    "ortalama_izlenme": 871.1666666666666,
+    "ortalama_izlenme": 871.6428571428571,
     "ortalama_baslik_uzunluk": 63.6,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 366,
-    "ortalama_izlenme": 138.58743169398906,
+    "video_sayisi": 365,
+    "ortalama_izlenme": 138.83013698630137,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -246,11 +246,11 @@
     "top_tagler": [
       [
         "shorts",
-        366
+        365
       ],
       [
         "felsefe",
-        330
+        329
       ],
       [
         "farkındalık",
@@ -258,15 +258,15 @@
       ],
       [
         "spiritüellik",
-        288
+        287
       ],
       [
         "ruhsalgelişim",
-        282
+        281
       ],
       [
         "türkçe",
-        194
+        193
       ],
       [
         "içselyolculuk",
@@ -274,7 +274,7 @@
       ],
       [
         "içsel yolculuk",
-        121
+        120
       ],
       [
         "carljung",
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 197,
-    "ortalama_izlenme": 27.284263959390863,
+    "video_sayisi": 199,
+    "ortalama_izlenme": 27.266331658291456,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -402,35 +402,35 @@
     "top_tagler": [
       [
         "shorts",
-        195
+        198
       ],
       [
         "farkındalık",
-        176
+        178
       ],
       [
         "felsefe",
-        173
+        176
       ],
       [
         "ruhsalgelişim",
-        169
+        172
       ],
       [
         "spiritüellik",
-        169
+        172
       ],
       [
         "türkçe",
-        114
+        117
       ],
       [
         "içsel yolculuk",
-        75
+        76
       ],
       [
         "içselyolculuk",
-        54
+        56
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        47
       ],
       [
         "sufi",
@@ -457,8 +457,8 @@
         17
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ]
     ],
     "ornek_basliklar": [
@@ -471,16 +471,16 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 128,
-      "medyan_izlenme": 81.5
+      "adet": 129,
+      "medyan_izlenme": 82.0
     },
     "duz": {
       "adet": 33,
       "medyan_izlenme": 62.0
     },
     "seslenme": {
-      "adet": 23,
-      "medyan_izlenme": 91.0
+      "adet": 22,
+      "medyan_izlenme": 84.5
     },
     "tanim": {
       "adet": 5,
@@ -497,16 +497,16 @@
       "medyan_izlenme": 72.0
     },
     "jung": {
-      "adet": 26,
-      "medyan_izlenme": 98.0
+      "adet": 27,
+      "medyan_izlenme": 99.0
     },
     "acim": {
       "adet": 22,
       "medyan_izlenme": 48.0
     },
     "cakra": {
-      "adet": 20,
-      "medyan_izlenme": 118.5
+      "adet": 19,
+      "medyan_izlenme": 115.0
     },
     "mevlana": {
       "adet": 18,

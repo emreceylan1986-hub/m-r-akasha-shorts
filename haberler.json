@@ -1,24 +1,24 @@
 {
-  "uretim_zamani": "2026-12-20T20:11:04.655430+00:00",
+  "uretim_zamani": "2026-12-20T21:10:52.027022+00:00",
   "haberler": [
     {
-      "baslik": "Bildiğin her şeyden şüphe etmeye başladığında ne olur?",
-      "url": "https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE",
+      "baslik": "Başarını hep şansa bağlıyorsun; bunun psikolojide bir adı var",
+      "url": "",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gazali-suphe",
-      "dusunur": "gazali",
-      "dusunur_adi": "Gazâlî",
-      "gelenek": "tasavvuf",
+      "anahtar": "clance-sahtekar",
+      "dusunur": "clance",
+      "dusunur_adi": "Clance ve Imes",
+      "gelenek": "psikoloji",
       "temalar": [
-        "suphe"
+        "yetersizlik"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Gazâlî, 'el-Munkız mine'd-Dalâl' adlı eserinde yaşadığı şüphe bunalımını anlatır. Bağdat'taki Nizamiye Medresesi'nin en itibarlı hocasıyken ders veremez hâle gelir, görevini bırakır ve yıllar süren bir inzivaya çekilir.",
+      "baslik_kalibi": "seslenme",
+      "kaynak_metin": "Pauline Clance ve Suzanne Imes 1978'de 'sahtekârlık fenomeni'ni tanımladı: Başarılı insanların, başarılarını hak etmediklerine ve bir gün 'açığa çıkacaklarına' inanması.",
       "atif": null,
-      "url_dogrulandi": true,
+      "url_dogrulandi": false,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."
     }

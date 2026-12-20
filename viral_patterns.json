@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-20T21:15:06Z",
+  "uretim": "2026-12-20T22:16:29Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 42,
-    "ortalama_izlenme": 871.6428571428571,
+    "ortalama_izlenme": 871.3809523809524,
     "ortalama_baslik_uzunluk": 63.6,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 365,
-    "ortalama_izlenme": 138.83013698630137,
+    "video_sayisi": 367,
+    "ortalama_izlenme": 138.75476839237058,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -246,46 +246,46 @@
     "top_tagler": [
       [
         "shorts",
-        365
+        367
       ],
       [
         "felsefe",
-        329
+        331
       ],
       [
         "farkındalık",
-        327
+        328
       ],
       [
         "spiritüellik",
-        287
+        289
       ],
       [
         "ruhsalgelişim",
-        281
+        283
       ],
       [
         "türkçe",
-        193
+        195
       ],
       [
         "içselyolculuk",
-        141
+        142
       ],
       [
         "içsel yolculuk",
-        120
+        121
       ],
       [
         "carljung",
         77
       ],
       [
-        "bireyleşme",
-        71
+        "tasavvuf",
+        72
       ],
       [
-        "tasavvuf",
+        "bireyleşme",
         71
       ],
       [
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        51
+        52
       ],
       [
         "mindfulness",
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 199,
-    "ortalama_izlenme": 27.266331658291456,
+    "video_sayisi": 197,
+    "ortalama_izlenme": 27.309644670050762,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -402,35 +402,35 @@
     "top_tagler": [
       [
         "shorts",
-        198
+        196
       ],
       [
         "farkındalık",
-        178
+        177
       ],
       [
         "felsefe",
-        176
+        174
       ],
       [
         "ruhsalgelişim",
-        172
+        170
       ],
       [
         "spiritüellik",
-        172
+        170
       ],
       [
         "türkçe",
-        117
+        115
       ],
       [
         "içsel yolculuk",
-        76
+        75
       ],
       [
         "içselyolculuk",
-        56
+        55
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        47
+        46
       ],
       [
         "sufi",
@@ -457,8 +457,8 @@
         17
       ],
       [
-        "psikoloji",
-        17
+        "mucizelerkursu",
+        16
       ]
     ],
     "ornek_basliklar": [
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 129,
-      "medyan_izlenme": 82.0
+      "adet": 130,
+      "medyan_izlenme": 83.0
     },
     "duz": {
       "adet": 33,
@@ -493,8 +493,8 @@
   },
   "dusunur_istatistik": {
     "lao-tzu": {
-      "adet": 31,
-      "medyan_izlenme": 72.0
+      "adet": 32,
+      "medyan_izlenme": 73.5
     },
     "jung": {
       "adet": 27,
@@ -614,7 +614,7 @@
     },
     "musonius": {
       "adet": 1,
-      "medyan_izlenme": 75.0
+      "medyan_izlenme": 76.0
     },
     "ibrahim-hakki": {
       "adet": 1,
@@ -625,8 +625,8 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 75.0,
-  "istatistik_video_sayisi": 191,
+  "genel_medyan_izlenme": 76.5,
+  "istatistik_video_sayisi": 192,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

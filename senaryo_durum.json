@@ -1,18 +1,20 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 684,
-  "guncelleme": "2026-12-20T21:11:28Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 685,
+  "guncelleme": "2026-12-20T22:12:25Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
     "Zemin ayağının altından çekiliyor sanki.",
-    "Tebrik edilince bile suçlu hissediyorsun."
+    "Tebrik edilince bile suçlu hissediyorsun.",
+    "Neden sürekli acele ediyorsun?"
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
     "Şimdi tuttuğun o şeyi yavaşça serbest bırak.",
     "Zihnini susturup kalbini dinlemek için kanala abone ol.",
-    "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?"
+    "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?",
+    "Sıranı sükunetle beklemek de ikramın bir parçasıdır."
   ]
 }

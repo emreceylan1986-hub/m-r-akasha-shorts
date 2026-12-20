@@ -1,24 +1,24 @@
 {
-  "uretim_zamani": "2026-12-20T21:10:52.027022+00:00",
+  "uretim_zamani": "2026-12-20T22:10:46.377263+00:00",
   "haberler": [
     {
-      "baslik": "Başarını hep şansa bağlıyorsun; bunun psikolojide bir adı var",
-      "url": "",
+      "baslik": "Epiktetos'un sofra meseli: tabak sana gelmeden uzanma",
+      "url": "https://tr.wikipedia.org/wiki/Epiktetos",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "clance-sahtekar",
-      "dusunur": "clance",
-      "dusunur_adi": "Clance ve Imes",
-      "gelenek": "psikoloji",
+      "anahtar": "epiktetos-sofra",
+      "dusunur": "epiktetos",
+      "dusunur_adi": "Epiktetos",
+      "gelenek": "bati",
       "temalar": [
-        "yetersizlik"
+        "sabir"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Pauline Clance ve Suzanne Imes 1978'de 'sahtekârlık fenomeni'ni tanımladı: Başarılı insanların, başarılarını hak etmediklerine ve bir gün 'açığa çıkacaklarına' inanması.",
+      "baslik_kalibi": "kissa",
+      "kaynak_metin": "Epiktetos'un El Kitabı'nda hayat bir sofraya benzetilir: tabak sana gelince elini uzatıp ölçülü al; geçip gittiyse durdurma; henüz gelmediyse uzaktan arzulama, sıranı bekle.",
       "atif": null,
-      "url_dogrulandi": false,
+      "url_dogrulandi": true,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."
     }

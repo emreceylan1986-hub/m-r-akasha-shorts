@@ -17957,5 +17957,48 @@
     "studio_url": "https://studio.youtube.com/video/xkA-tsnY8h4/edit",
     "denetim_notu": null,
     "denetim_karari": "UYGUN"
+  },
+  {
+    "zaman": "2026-12-20T17:15:49",
+    "video_id": "UpIDroaNpFI",
+    "title": "Dostun sana yararlı olmasa da yanında kalır mıydın?",
+    "tags": [
+      "aristoteles",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261220_171107.mp4",
+    "boyut_mb": 19.63,
+    "watch_url": "https://youtu.be/UpIDroaNpFI",
+    "studio_url": "https://studio.youtube.com/video/UpIDroaNpFI/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "soru",
+    "istenen_kalip": "soru",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Aristoteles Nikomakhos'a Etik'te üç tür dostluk ayırır: yarar için kurulan, haz için kurulan ve iyilik için kurulan dostluk. İlk ikisi yarar ya da haz bitince sona erer; kalıcı olan, kişinin dostunu k",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 30.48,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

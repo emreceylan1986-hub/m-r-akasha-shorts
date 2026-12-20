@@ -1,300 +1,143 @@
 {
-  "uretim": "2026-06-26T21:20:56Z",
+  "uretim": "2026-12-20T17:15:55Z",
   "esik_izlenme": 500,
   "viral": {
-    "video_sayisi": 1,
-    "ortalama_izlenme": 914.0,
-    "ortalama_baslik_uzunluk": 50.0,
-    "top_kelimeler": [
-      [
-        "your",
-        1
-      ],
-      [
-        "brain",
-        1
-      ],
-      [
-        "confuses",
-        1
-      ],
-      [
-        "adrenaline",
-        1
-      ],
-      [
-        "attraction",
-        1
-      ]
-    ],
-    "top_tagler": [
-      [
-        "adrenaline",
-        1
-      ],
-      [
-        "attraction",
-        1
-      ],
-      [
-        "brainfacts",
-        1
-      ],
-      [
-        "emotions",
-        1
-      ],
-      [
-        "fyp",
-        1
-      ],
-      [
-        "humanbehavior",
-        1
-      ],
-      [
-        "misattributionofarousal",
-        1
-      ],
-      [
-        "perception",
-        1
-      ],
-      [
-        "psychology",
-        1
-      ],
-      [
-        "psychologyfacts",
-        1
-      ],
-      [
-        "shorts",
-        1
-      ]
-    ],
-    "ornek_basliklar": [
-      "Why Your Brain Confuses Adrenaline with Attraction"
-    ]
-  },
-  "orta": {
-    "video_sayisi": 2,
-    "ortalama_izlenme": 274.0,
-    "ortalama_baslik_uzunluk": 49.0,
-    "top_kelimeler": [
-      [
-        "decide",
-        1
-      ],
-      [
-        "trust",
-        1
-      ],
-      [
-        "seconds",
-        1
-      ],
-      [
-        "kalbinin",
-        1
-      ],
-      [
-        "kap",
-        1
-      ],
-      [
-        "neden",
-        1
-      ],
-      [
-        "kapal",
-        1
-      ],
-      [
-        "sevgiye",
-        1
-      ],
-      [
-        "lman",
-        1
-      ]
-    ],
-    "top_tagler": [
-      [
-        "shorts",
-        2
-      ],
-      [
-        "communication",
-        1
-      ],
-      [
-        "firstimpression",
-        1
-      ],
-      [
-        "fyp",
-        1
-      ],
-      [
-        "humanbehavior",
-        1
-      ],
-      [
-        "psychology",
-        1
-      ],
-      [
-        "psychologyfacts",
-        1
-      ],
-      [
-        "snapjudgments",
-        1
-      ],
-      [
-        "socialcues",
-        1
-      ],
-      [
-        "thin-slicing",
-        1
-      ],
-      [
-        "trust",
-        1
-      ],
-      [
-        "anahata",
-        1
-      ],
-      [
-        "farkındalık",
-        1
-      ],
-      [
-        "hintfelsefesi",
-        1
-      ],
-      [
-        "içselyolculuk",
-        1
-      ]
-    ],
-    "ornek_basliklar": [
-      "Kalbinin kapısı neden kapalı? Sevgiye açılmanın sırrı...",
-      "They decide if they trust you in 7 seconds"
-    ]
-  },
-  "dip": {
-    "video_sayisi": 7,
-    "ortalama_izlenme": 12.857142857142858,
-    "ortalama_baslik_uzunluk": 54.4,
+    "video_sayisi": 41,
+    "ortalama_izlenme": 874.2682926829268,
+    "ortalama_baslik_uzunluk": 63.9,
     "top_kelimeler": [
       [
         "jung",
-        4
-      ],
-      [
-        "ger",
-        2
+        9
       ],
       [
         "carl",
+        8
+      ],
+      [
+        "lao",
+        6
+      ],
+      [
+        "tzu",
+        6
+      ],
+      [
+        "ruhun",
+        6
+      ],
+      [
+        "ruhsal",
+        4
+      ],
+      [
+        "felsefesinde",
+        4
+      ],
+      [
+        "zihnin",
+        4
+      ],
+      [
+        "kalbin",
+        3
+      ],
+      [
+        "ardındaki",
         2
       ],
       [
-        "bilin",
+        "arzusu",
         2
       ],
       [
-        "yunus",
-        1
+        "sürekli",
+        2
       ],
       [
-        "emre",
-        1
+        "mevlana",
+        2
       ],
       [
-        "ben",
-        1
+        "sufi",
+        2
       ],
       [
-        "likten",
-        1
+        "mucizeler",
+        2
       ],
       [
-        "lahi",
-        1
+        "kursu",
+        2
       ],
       [
-        "yolculuk",
-        1
+        "gerçeği",
+        2
       ],
       [
-        "zihnini",
-        1
+        "gölge",
+        2
       ],
       [
-        "rak",
-        1
+        "sırrı",
+        2
       ],
       [
-        "ncelerin",
-        1
-      ],
-      [
-        "anlams",
-        1
-      ],
-      [
-        "huzur",
-        1
-      ],
-      [
-        "potansiyel",
-        1
-      ],
-      [
-        "bireyle",
-        1
-      ],
-      [
-        "yolculu",
-        1
-      ],
-      [
-        "masken",
-        1
-      ],
-      [
-        "topluma",
-        1
+        "mevlânâ",
+        2
       ]
     ],
     "top_tagler": [
       [
-        "farkındalık",
-        7
-      ],
-      [
-        "ruhsalgelişim",
-        7
-      ],
-      [
         "shorts",
-        7
+        41
+      ],
+      [
+        "farkındalık",
+        37
       ],
       [
         "spiritüellik",
-        7
+        34
+      ],
+      [
+        "felsefe",
+        33
+      ],
+      [
+        "ruhsalgelişim",
+        32
       ],
       [
         "türkçe",
-        7
+        21
+      ],
+      [
+        "içsel yolculuk",
+        18
+      ],
+      [
+        "tasavvuf",
+        13
       ],
       [
         "içselyolculuk",
+        10
+      ],
+      [
+        "mindfulness",
+        8
+      ],
+      [
+        "gölge",
+        6
+      ],
+      [
+        "mevlana",
+        6
+      ],
+      [
+        "sufi",
         6
       ],
       [
@@ -303,44 +146,527 @@
       ],
       [
         "bireyleşme",
-        2
-      ],
-      [
-        "gölge",
-        2
-      ],
-      [
-        "persona",
-        2
-      ],
-      [
-        "psikoloji",
-        2
-      ],
-      [
-        "benlik",
-        1
-      ],
-      [
-        "ilahiask",
-        1
-      ],
-      [
-        "sufi",
-        1
-      ],
-      [
-        "yunusemre",
-        1
+        5
       ]
     ],
     "ornek_basliklar": [
-      "Yunus Emre: 'Ben'likten İlahi Aşka Yolculuk",
-      "Jung'a göre en güçlü masken: Topluma sunduğun sosyal yüzün",
-      "Zihnini Özgür Bırak: Düşüncelerin Anlamsızlığı ve Huzur",
-      "Gerçek potansiyel: Carl Jung'un bireyleşme yolculuğu",
-      "İçsel denge: ruhunun anima ve animus seslerini keşfetmek"
+      "mevlananin hamuş felsefesi ve zihindeki gurultuyu susturmanin gucu",
+      "Gazzâlî'ye göre ruhun uyuşması ve kalbin katılaşma sebebi",
+      "mevlana ve ruhun genişlemeden önce yaşadığı o daralma sancısı",
+      "Carl Jung ve gölge yükü: Kendini başkalarının suçluluğuyla hapsetme",
+      "Rüyaların sadece sana mı ait? Jung'a göre kollektif bilinçaltı"
     ]
   },
-  "viral_ozel_kelimeler": []
+  "orta": {
+    "video_sayisi": 365,
+    "ortalama_izlenme": 138.81917808219177,
+    "ortalama_baslik_uzunluk": 62.2,
+    "top_kelimeler": [
+      [
+        "jung",
+        104
+      ],
+      [
+        "carl",
+        101
+      ],
+      [
+        "felsefesinde",
+        67
+      ],
+      [
+        "mucizeler",
+        31
+      ],
+      [
+        "kursu",
+        31
+      ],
+      [
+        "ruhun",
+        29
+      ],
+      [
+        "zihnin",
+        29
+      ],
+      [
+        "lao",
+        25
+      ],
+      [
+        "tzu",
+        25
+      ],
+      [
+        "içsel",
+        21
+      ],
+      [
+        "gücü",
+        21
+      ],
+      [
+        "sırrı",
+        19
+      ],
+      [
+        "gizli",
+        18
+      ],
+      [
+        "rüyadaki",
+        16
+      ],
+      [
+        "eşzamanlılık",
+        15
+      ],
+      [
+        "çakra",
+        13
+      ],
+      [
+        "mevlânâ",
+        13
+      ],
+      [
+        "tao",
+        12
+      ],
+      [
+        "mevlana",
+        12
+      ],
+      [
+        "yunus",
+        11
+      ]
+    ],
+    "top_tagler": [
+      [
+        "shorts",
+        365
+      ],
+      [
+        "felsefe",
+        329
+      ],
+      [
+        "farkındalık",
+        327
+      ],
+      [
+        "spiritüellik",
+        287
+      ],
+      [
+        "ruhsalgelişim",
+        281
+      ],
+      [
+        "türkçe",
+        193
+      ],
+      [
+        "içselyolculuk",
+        141
+      ],
+      [
+        "içsel yolculuk",
+        120
+      ],
+      [
+        "carljung",
+        77
+      ],
+      [
+        "bireyleşme",
+        71
+      ],
+      [
+        "tasavvuf",
+        71
+      ],
+      [
+        "gölge",
+        65
+      ],
+      [
+        "psikoloji",
+        51
+      ],
+      [
+        "mindfulness",
+        50
+      ],
+      [
+        "carl jung",
+        50
+      ]
+    ],
+    "ornek_basliklar": [
+      "Demeter'in Yası: Ruhun Kışı ve İçsel Dönüşüm",
+      "carl jung felsefesinde rüyada tekrarlanan sokak ve ruhun düğümü",
+      "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri",
+      "Bedeninde hissettiğin o ağrı zihninde sakladığın söylenmemiş sözlerdir",
+      "benjamin franklin etkisi ve insan ilişkilerindeki ters psikoloji"
+    ]
+  },
+  "dip": {
+    "video_sayisi": 198,
+    "ortalama_izlenme": 27.37878787878788,
+    "ortalama_baslik_uzunluk": 62.1,
+    "top_kelimeler": [
+      [
+        "mucizeler",
+        36
+      ],
+      [
+        "felsefesinde",
+        34
+      ],
+      [
+        "kursu",
+        33
+      ],
+      [
+        "lao",
+        20
+      ],
+      [
+        "tzu",
+        20
+      ],
+      [
+        "zihnin",
+        19
+      ],
+      [
+        "carl",
+        17
+      ],
+      [
+        "jung",
+        17
+      ],
+      [
+        "gücü",
+        13
+      ],
+      [
+        "çakrası",
+        13
+      ],
+      [
+        "yunus",
+        13
+      ],
+      [
+        "emre",
+        13
+      ],
+      [
+        "tao",
+        12
+      ],
+      [
+        "ruhun",
+        12
+      ],
+      [
+        "jing",
+        11
+      ],
+      [
+        "sessiz",
+        10
+      ],
+      [
+        "mevlânâ",
+        10
+      ],
+      [
+        "gizli",
+        9
+      ],
+      [
+        "sufi",
+        8
+      ],
+      [
+        "sırrı",
+        8
+      ]
+    ],
+    "top_tagler": [
+      [
+        "shorts",
+        196
+      ],
+      [
+        "farkındalık",
+        176
+      ],
+      [
+        "felsefe",
+        174
+      ],
+      [
+        "ruhsalgelişim",
+        170
+      ],
+      [
+        "spiritüellik",
+        170
+      ],
+      [
+        "türkçe",
+        115
+      ],
+      [
+        "içsel yolculuk",
+        76
+      ],
+      [
+        "içselyolculuk",
+        54
+      ],
+      [
+        "zihin",
+        48
+      ],
+      [
+        "tasavvuf",
+        46
+      ],
+      [
+        "sufi",
+        32
+      ],
+      [
+        "mindfulness",
+        27
+      ],
+      [
+        "mucizeler kursu",
+        23
+      ],
+      [
+        "bireyleşme",
+        17
+      ],
+      [
+        "mucizelerkursu",
+        16
+      ]
+    ],
+    "ornek_basliklar": [
+      "Dolunay ruhuna ne fısıldıyor? Bırakmanın gücü",
+      "Tasavvufta ilahi aşk: Varlığı Allah'ta eritmek ve birlik özlemi",
+      "sufizmde ayna sırrı ve başkasında gördüğün kusurun asıl kaynağı",
+      "mucizeler kursu zihinsel yansıtmalar ve acının gerçek kaynağı",
+      "sefer der vatan ve insanın kendi kalbine yaptığı büyük hicret"
+    ]
+  },
+  "kalip_istatistik": {
+    "gore": {
+      "adet": 127,
+      "medyan_izlenme": 81.0
+    },
+    "duz": {
+      "adet": 34,
+      "medyan_izlenme": 63.5
+    },
+    "seslenme": {
+      "adet": 23,
+      "medyan_izlenme": 91.0
+    },
+    "tanim": {
+      "adet": 5,
+      "medyan_izlenme": 44.0
+    },
+    "liste": {
+      "adet": 2,
+      "medyan_izlenme": 310.0
+    }
+  },
+  "dusunur_istatistik": {
+    "lao-tzu": {
+      "adet": 31,
+      "medyan_izlenme": 72.0
+    },
+    "jung": {
+      "adet": 27,
+      "medyan_izlenme": 99.0
+    },
+    "acim": {
+      "adet": 21,
+      "medyan_izlenme": 46.0
+    },
+    "cakra": {
+      "adet": 20,
+      "medyan_izlenme": 118.5
+    },
+    "mevlana": {
+      "adet": 18,
+      "medyan_izlenme": 72.5
+    },
+    "yunus-emre": {
+      "adet": 10,
+      "medyan_izlenme": 54.5
+    },
+    "ibn-arabi": {
+      "adet": 7,
+      "medyan_izlenme": 114.0
+    },
+    "suhreverdi": {
+      "adet": 6,
+      "medyan_izlenme": 98.0
+    },
+    "niyazi-misri": {
+      "adet": 4,
+      "medyan_izlenme": 88.0
+    },
+    "attar": {
+      "adet": 4,
+      "medyan_izlenme": 94.0
+    },
+    "marcus-aurelius": {
+      "adet": 4,
+      "medyan_izlenme": 65.0
+    },
+    "gazali": {
+      "adet": 4,
+      "medyan_izlenme": 868.0
+    },
+    "epiktetos": {
+      "adet": 2,
+      "medyan_izlenme": 85.5
+    },
+    "x-ibn-ataullah-el-iskenderi": {
+      "adet": 2,
+      "medyan_izlenme": 102.0
+    },
+    "x-ismail-hakki-bursevi": {
+      "adet": 1,
+      "medyan_izlenme": 42.0
+    },
+    "x-svapna-felsefesi-ve": {
+      "adet": 1,
+      "medyan_izlenme": 103.0
+    },
+    "x-ismail-ankaravi": {
+      "adet": 1,
+      "medyan_izlenme": 63.0
+    },
+    "x-ibn-haldun-ve-mukaddime": {
+      "adet": 1,
+      "medyan_izlenme": 2.0
+    },
+    "kuseyri": {
+      "adet": 1,
+      "medyan_izlenme": 131.0
+    },
+    "x-svapna": {
+      "adet": 1,
+      "medyan_izlenme": 55.0
+    },
+    "freud": {
+      "adet": 1,
+      "medyan_izlenme": 46.0
+    },
+    "stoa": {
+      "adet": 1,
+      "medyan_izlenme": 23.0
+    },
+    "x-ibn-sina": {
+      "adet": 1,
+      "medyan_izlenme": 869.0
+    },
+    "x-taskopruluzade": {
+      "adet": 1,
+      "medyan_izlenme": 81.0
+    },
+    "rabbani": {
+      "adet": 1,
+      "medyan_izlenme": 62.0
+    },
+    "hudayi": {
+      "adet": 1,
+      "medyan_izlenme": 51.0
+    },
+    "gestalt": {
+      "adet": 1,
+      "medyan_izlenme": 84.0
+    },
+    "leibniz": {
+      "adet": 1,
+      "medyan_izlenme": 134.0
+    },
+    "hallac": {
+      "adet": 1,
+      "medyan_izlenme": 174.0
+    },
+    "patanjali": {
+      "adet": 1,
+      "medyan_izlenme": 66.0
+    },
+    "musonius": {
+      "adet": 1,
+      "medyan_izlenme": 75.0
+    },
+    "ibrahim-hakki": {
+      "adet": 1,
+      "medyan_izlenme": 284.0
+    },
+    "tirmizi": {
+      "adet": 1,
+      "medyan_izlenme": 48.0
+    }
+  },
+  "genel_medyan_izlenme": 75.0,
+  "istatistik_video_sayisi": 191,
+  "viral_ozel_kelimeler": [
+    [
+      "ruhsal",
+      4,
+      0
+    ],
+    [
+      "kalbin",
+      3,
+      0
+    ],
+    [
+      "ardındaki",
+      2,
+      0
+    ],
+    [
+      "arzusu",
+      2,
+      0
+    ],
+    [
+      "sürekli",
+      2,
+      0
+    ],
+    [
+      "mevlana",
+      2,
+      0
+    ],
+    [
+      "gerçeği",
+      2,
+      0
+    ],
+    [
+      "gölge",
+      2,
+      0
+    ]
+  ]
 }

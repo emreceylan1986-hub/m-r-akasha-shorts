@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-20T23:22:22Z",
+  "uretim": "2026-12-21T00:17:25Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 43,
-    "ortalama_izlenme": 875.0,
+    "ortalama_izlenme": 875.3720930232558,
     "ortalama_baslik_uzunluk": 63.5,
     "top_kelimeler": [
       [
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 197,
-    "ortalama_izlenme": 27.294416243654823,
+    "video_sayisi": 198,
+    "ortalama_izlenme": 27.19191919191919,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        196
+        197
       ],
       [
         "farkındalık",
-        177
+        178
       ],
       [
         "felsefe",
-        174
+        175
       ],
       [
         "ruhsalgelişim",
-        170
+        171
       ],
       [
         "spiritüellik",
-        170
+        171
       ],
       [
         "türkçe",
-        115
+        116
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        56
       ],
       [
         "zihin",
@@ -457,8 +457,8 @@
         17
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ]
     ],
     "ornek_basliklar": [
@@ -475,8 +475,8 @@
       "medyan_izlenme": 84.0
     },
     "duz": {
-      "adet": 32,
-      "medyan_izlenme": 63.5
+      "adet": 31,
+      "medyan_izlenme": 65.0
     },
     "seslenme": {
       "adet": 22,
@@ -501,8 +501,8 @@
       "medyan_izlenme": 108.0
     },
     "acim": {
-      "adet": 22,
-      "medyan_izlenme": 48.0
+      "adet": 21,
+      "medyan_izlenme": 46.0
     },
     "cakra": {
       "adet": 19,
@@ -625,8 +625,8 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 77.5,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 78.0,
+  "istatistik_video_sayisi": 191,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

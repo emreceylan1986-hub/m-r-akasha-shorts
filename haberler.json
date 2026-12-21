@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-20T23:11:07.311835+00:00",
+  "uretim_zamani": "2026-12-21T00:13:48.062697+00:00",
   "haberler": [
     {
-      "baslik": "Halil Cibran'a göre sevdiğine yer açmak için ne kadar uzakta durmalısın?",
-      "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
+      "baslik": "Sabah üç, akşam dört: kestaneye kızan maymunların öyküsü",
+      "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gibran-tapinak-sutunlari",
-      "dusunur": "gibran",
-      "dusunur_adi": "Halil Cibran",
-      "gelenek": "modern",
+      "anahtar": "chuang-sabah-uc",
+      "dusunur": "chuang-tzu",
+      "dusunur_adi": "Chuang Tzu",
+      "gelenek": "dogu",
       "temalar": [
-        "mesafe"
+        "tepki"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Halil Cibran Ermiş'in evlilik üzerine bölümünde birlikteliğin içinde aralık bırakılmasını öğütler: tapınağın sütunları ayrı ayrı durur; meşe ile servi de birbirinin gölgesinde büyümez.",
+      "baslik_kalibi": "kissa",
+      "kaynak_metin": "Zhuangzi'deki öyküde bir maymun bakıcısı maymunlara sabah üç, akşam dört kestane vereceğini söyler; maymunlar öfkelenir. Sabah dört, akşam üç deyince hepsi sevinir. Toplam değişmemiş, yalnızca bakışları değişmiştir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

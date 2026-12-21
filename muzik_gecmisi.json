@@ -2,15 +2,6 @@
  "aciklama": "montajci.py muzik gecmisi — son 10 parca tekrar secilmez; son kayit = son videonun muzigi (atif icin)",
  "parcalar": [
   {
-   "id": "jamendo:2037708",
-   "ad": "Guided Relaxation (Meditation ambient)",
-   "sanatci": "Moonwalk",
-   "lisans": "http://creativecommons.org/licenses/by/3.0/",
-   "url": "https://www.jamendo.com/track/2037708",
-   "arama": "calm drone",
-   "t": "2026-12-20T19:16:57+00:00"
-  },
-  {
    "id": "jamendo:2037709",
    "ad": "Chakra Balance (Meditation ambient)",
    "sanatci": "Moonwalk",
@@ -36,6 +27,15 @@
    "url": "https://www.jamendo.com/track/2337269",
    "arama": "soft pads",
    "t": "2026-12-20T23:21:54+00:00"
+  },
+  {
+   "id": "jamendo:2037708",
+   "ad": "Guided Relaxation (Meditation ambient)",
+   "sanatci": "Moonwalk",
+   "lisans": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://www.jamendo.com/track/2037708",
+   "arama": "meditation ambient",
+   "t": "2026-12-21T00:15:56+00:00"
   }
  ]
 }

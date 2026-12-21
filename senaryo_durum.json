@@ -1,15 +1,16 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 685,
-  "guncelleme": "2026-12-20T23:12:22Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 686,
+  "guncelleme": "2026-12-21T00:14:13Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
     "Zemin ayağının altından çekiliyor sanki.",
     "Tebrik edilince bile suçlu hissediyorsun.",
     "Neden sürekli acele ediyorsun?",
-    "Sevdikçe daha çok sarılıyorsun."
+    "Sevdikçe daha çok sarılıyorsun.",
+    "Kestane hesabı karıştı yine."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -17,6 +18,7 @@
     "Zihnini susturup kalbini dinlemek için kanala abone ol.",
     "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?",
     "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
-    "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?"
+    "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?",
+    "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar."
   ]
 }

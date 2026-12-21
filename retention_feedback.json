@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-20T23:22:22+00:00",
+  "uretim": "2026-12-21T00:17:25+00:00",
   "video_analizi": {
     "BEAs34ngWk4": {
       "veri_nokta": 100,
@@ -217,48 +217,17 @@
           "saniye_yaklasik": 4.9
         }
       ]
-    },
-    "YlexV5T6Nyg": {
-      "veri_nokta": 100,
-      "ilk_5sn_watch": 1.235,
-      "son_5sn_watch": 0.431,
-      "top_3_drop": [
-        {
-          "ratio_baslangic": 0.16,
-          "ratio_son": 0.17,
-          "watch_baslangic": 1.039,
-          "watch_son": 0.922,
-          "drop": 0.118,
-          "saniye_yaklasik": 6.0
-        },
-        {
-          "ratio_baslangic": 0.13,
-          "ratio_son": 0.14,
-          "watch_baslangic": 1.137,
-          "watch_son": 1.078,
-          "drop": 0.059,
-          "saniye_yaklasik": 4.9
-        },
-        {
-          "ratio_baslangic": 0.18,
-          "ratio_son": 0.19,
-          "watch_baslangic": 0.882,
-          "watch_son": 0.823,
-          "drop": 0.059,
-          "saniye_yaklasik": 6.7
-        }
-      ]
     }
   },
   "ortalama_drop_noktalari": {
     "en_sik_kayb_saniyeleri": [
       [
         4,
-        12
+        11
       ],
       [
         6,
-        8
+        6
       ],
       [
         0,
@@ -269,8 +238,8 @@
         2
       ]
     ],
-    "toplam_video": 8
+    "toplam_video": 7
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (12 video), 6-8. sn (8 video), 0-2. sn (2 video), 2-4. sn (2 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (11 video), 6-8. sn (6 video), 0-2. sn (2 video), 2-4. sn (2 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

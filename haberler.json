@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-21T17:11:00.214305+00:00",
+  "uretim_zamani": "2026-12-21T19:11:06.524106+00:00",
   "haberler": [
     {
-      "baslik": "Hacı Bektâş-ı Velî'ye göre her ne ararsan kendinde ara",
-      "url": "https://tr.wikipedia.org/wiki/Hac%C4%B1_Bekta%C5%9F-%C4%B1_Veli",
+      "baslik": "Leon Festinger'e göre yanlış olduğunu bildiğin şeye neden bahane buluyorsun?",
+      "url": "https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_%C3%A7eli%C5%9Fki",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "bektas-kendinde-ara",
-      "dusunur": "haci-bektas",
-      "dusunur_adi": "Hacı Bektâş-ı Velî",
-      "gelenek": "tasavvuf",
+      "anahtar": "festinger-celiski",
+      "dusunur": "festinger",
+      "dusunur_adi": "Leon Festinger",
+      "gelenek": "psikoloji",
       "temalar": [
-        "arayis"
+        "celiski"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Hacı Bektâş-ı Velî'ye atfedilen söz: Her ne ararsan kendinde ara. Söz, insanın dışarıda aradığı cevaba önce kendi içine bakarak ulaşabileceğini öğütler.",
+      "kaynak_metin": "Leon Festinger 1957'de bilişsel çelişki kuramını ortaya koydu: İnsan, inancıyla davranışı çeliştiğinde rahatsızlık duyar ve çoğu zaman davranışını değil inancını değiştirerek bu rahatsızlığı giderir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

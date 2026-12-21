@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 687,
-  "guncelleme": "2026-12-21T17:12:34Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 688,
+  "guncelleme": "2026-12-21T19:13:46Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -11,7 +11,8 @@
     "Neden sürekli acele ediyorsun?",
     "Sevdikçe daha çok sarılıyorsun.",
     "Kestane hesabı karıştı yine.",
-    "Gözlerin yine dışarıda dolaşıyor."
+    "Gözlerin yine dışarıda dolaşıyor.",
+    "Yanlış yaptığını çok iyi biliyorsun."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -21,6 +22,7 @@
     "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
     "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?",
     "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar.",
-    "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl."
+    "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl.",
+    "Gerçeği eğip bükmek yerine, o acı gerçekle kalmayı seçebilir misin?"
   ]
 }

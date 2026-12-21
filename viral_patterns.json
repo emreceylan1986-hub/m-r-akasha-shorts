@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-21T17:19:19Z",
+  "uretim": "2026-12-21T19:21:13Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 880.5681818181819,
+    "ortalama_izlenme": 880.2272727272727,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 197,
-    "ortalama_izlenme": 27.3248730964467,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 198,
+    "ortalama_izlenme": 27.42929292929293,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -471,12 +471,12 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 130,
-      "medyan_izlenme": 83.0
+      "adet": 131,
+      "medyan_izlenme": 84.0
     },
     "duz": {
-      "adet": 31,
-      "medyan_izlenme": 65.0
+      "adet": 30,
+      "medyan_izlenme": 63.5
     },
     "seslenme": {
       "adet": 22,
@@ -505,12 +505,12 @@
       "medyan_izlenme": 46.0
     },
     "cakra": {
-      "adet": 19,
-      "medyan_izlenme": 115.0
+      "adet": 20,
+      "medyan_izlenme": 118.5
     },
     "mevlana": {
-      "adet": 18,
-      "medyan_izlenme": 72.5
+      "adet": 17,
+      "medyan_izlenme": 67.0
     },
     "yunus-emre": {
       "adet": 10,

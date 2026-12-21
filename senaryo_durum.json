@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
-  "yukleme_sayisi": 686,
-  "guncelleme": "2026-12-21T00:14:13Z",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
+  "yukleme_sayisi": 687,
+  "guncelleme": "2026-12-21T17:12:34Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -10,7 +10,8 @@
     "Tebrik edilince bile suçlu hissediyorsun.",
     "Neden sürekli acele ediyorsun?",
     "Sevdikçe daha çok sarılıyorsun.",
-    "Kestane hesabı karıştı yine."
+    "Kestane hesabı karıştı yine.",
+    "Gözlerin yine dışarıda dolaşıyor."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -19,6 +20,7 @@
     "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?",
     "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
     "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?",
-    "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar."
+    "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar.",
+    "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl."
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-21T00:13:48.062697+00:00",
+  "uretim_zamani": "2026-12-21T17:11:00.214305+00:00",
   "haberler": [
     {
-      "baslik": "Sabah üç, akşam dört: kestaneye kızan maymunların öyküsü",
-      "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
+      "baslik": "Hacı Bektâş-ı Velî'ye göre her ne ararsan kendinde ara",
+      "url": "https://tr.wikipedia.org/wiki/Hac%C4%B1_Bekta%C5%9F-%C4%B1_Veli",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "chuang-sabah-uc",
-      "dusunur": "chuang-tzu",
-      "dusunur_adi": "Chuang Tzu",
-      "gelenek": "dogu",
+      "anahtar": "bektas-kendinde-ara",
+      "dusunur": "haci-bektas",
+      "dusunur_adi": "Hacı Bektâş-ı Velî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "tepki"
+        "arayis"
       ],
-      "baslik_kalibi": "kissa",
-      "kaynak_metin": "Zhuangzi'deki öyküde bir maymun bakıcısı maymunlara sabah üç, akşam dört kestane vereceğini söyler; maymunlar öfkelenir. Sabah dört, akşam üç deyince hepsi sevinir. Toplam değişmemiş, yalnızca bakışları değişmiştir.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Hacı Bektâş-ı Velî'ye atfedilen söz: Her ne ararsan kendinde ara. Söz, insanın dışarıda aradığı cevaba önce kendi içine bakarak ulaşabileceğini öğütler.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

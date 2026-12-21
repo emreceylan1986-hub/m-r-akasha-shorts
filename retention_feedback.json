@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-21T00:17:25+00:00",
+  "uretim": "2026-12-21T17:19:19+00:00",
   "video_analizi": {
     "BEAs34ngWk4": {
       "veri_nokta": 100,
@@ -186,44 +186,13 @@
           "saniye_yaklasik": 6.0
         }
       ]
-    },
-    "iN3v_HIlvV4": {
-      "veri_nokta": 100,
-      "ilk_5sn_watch": 1.091,
-      "son_5sn_watch": 0.091,
-      "top_3_drop": [
-        {
-          "ratio_baslangic": 0.09,
-          "ratio_son": 0.1,
-          "watch_baslangic": 1.091,
-          "watch_son": 1,
-          "drop": 0.091,
-          "saniye_yaklasik": 3.5
-        },
-        {
-          "ratio_baslangic": 0.12,
-          "ratio_son": 0.13,
-          "watch_baslangic": 1,
-          "watch_son": 0.909,
-          "drop": 0.091,
-          "saniye_yaklasik": 4.5
-        },
-        {
-          "ratio_baslangic": 0.13,
-          "ratio_son": 0.14,
-          "watch_baslangic": 0.909,
-          "watch_son": 0.818,
-          "drop": 0.091,
-          "saniye_yaklasik": 4.9
-        }
-      ]
     }
   },
   "ortalama_drop_noktalari": {
     "en_sik_kayb_saniyeleri": [
       [
         4,
-        11
+        9
       ],
       [
         6,
@@ -235,11 +204,11 @@
       ],
       [
         2,
-        2
+        1
       ]
     ],
-    "toplam_video": 7
+    "toplam_video": 6
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (11 video), 6-8. sn (6 video), 0-2. sn (2 video), 2-4. sn (2 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (9 video), 6-8. sn (6 video), 0-2. sn (2 video), 2-4. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

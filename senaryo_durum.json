@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 688,
-  "guncelleme": "2026-12-21T19:13:46Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 689,
+  "guncelleme": "2026-12-21T20:11:31Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -12,7 +12,8 @@
     "Sevdikçe daha çok sarılıyorsun.",
     "Kestane hesabı karıştı yine.",
     "Gözlerin yine dışarıda dolaşıyor.",
-    "Yanlış yaptığını çok iyi biliyorsun."
+    "Yanlış yaptığını çok iyi biliyorsun.",
+    "Kimden kaçıyorsun böyle?"
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -23,6 +24,7 @@
     "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?",
     "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar.",
     "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl.",
-    "Gerçeği eğip bükmek yerine, o acı gerçekle kalmayı seçebilir misin?"
+    "Gerçeği eğip bükmek yerine, o acı gerçekle kalmayı seçebilir misin?",
+    "Dünyanın o ağır yükü sadece senin omuzlarında duruyor."
   ]
 }

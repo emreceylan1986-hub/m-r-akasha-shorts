@@ -18252,5 +18252,49 @@
       "iskelet": "his-ad-neden"
     },
     "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-21T20:15:05",
+    "video_id": "bTa8hULT0nk",
+    "title": "Herkes herkese karşı sorumludur (Dostoyevski)",
+    "tags": [
+      "dostoyevski",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261221_201100.mp4",
+    "boyut_mb": 29.37,
+    "watch_url": "https://youtu.be/bTa8hULT0nk",
+    "studio_url": "https://studio.youtube.com/video/bTa8hULT0nk/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "sonda",
+    "istenen_kalip": "sonda",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Dostoyevski'nin 'Karamazov Kardeşler' romanında Staretz Zosima şöyle der: Her birimiz herkese karşı ve her şeyden sorumluyuz.",
+    "senaryo": {
+      "model": "gemini-flash-lite-latest",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [
+        "uzunluk"
+      ],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 44.352,
+      "iskelet": "soru-cevap-dongu"
+    },
+    "muzik_atfi": "🎵 Müzik: “Waiting in the Cold” — Matthew C. Wright · https://www.jamendo.com/track/2337197 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

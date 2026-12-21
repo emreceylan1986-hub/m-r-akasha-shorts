@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-21T19:11:06.524106+00:00",
+  "uretim_zamani": "2026-12-21T20:10:59.578949+00:00",
   "haberler": [
     {
-      "baslik": "Leon Festinger'e göre yanlış olduğunu bildiğin şeye neden bahane buluyorsun?",
-      "url": "https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_%C3%A7eli%C5%9Fki",
+      "baslik": "Herkes herkese karşı sorumludur (Dostoyevski)",
+      "url": "https://tr.wikipedia.org/wiki/Fyodor_Dostoyevski",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "festinger-celiski",
-      "dusunur": "festinger",
-      "dusunur_adi": "Leon Festinger",
-      "gelenek": "psikoloji",
+      "anahtar": "dostoyevski-zosima",
+      "dusunur": "dostoyevski",
+      "dusunur_adi": "Dostoyevski",
+      "gelenek": "bati",
       "temalar": [
-        "celiski"
+        "sorumluluk"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Leon Festinger 1957'de bilişsel çelişki kuramını ortaya koydu: İnsan, inancıyla davranışı çeliştiğinde rahatsızlık duyar ve çoğu zaman davranışını değil inancını değiştirerek bu rahatsızlığı giderir.",
+      "baslik_kalibi": "sonda",
+      "kaynak_metin": "Dostoyevski'nin 'Karamazov Kardeşler' romanında Staretz Zosima şöyle der: Her birimiz herkese karşı ve her şeyden sorumluyuz.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -190,5 +190,47 @@
     "toplam_video": 606,
     "son7_view": 4935,
     "son7_ort": 164
+  },
+  {
+    "tarih": "2026-12-21T00:53+00:00",
+    "abone": 103,
+    "toplam_view": 91495,
+    "toplam_video": 631,
+    "son7_view": 9347,
+    "son7_ort": 293,
+    "son7_public_shorts": 24,
+    "son7_medyan": 117,
+    "son7_gizli": 5,
+    "son7_uzun": 1,
+    "sayim": "public-shorts",
+    "sayim_yas": "48sa+",
+    "kalip_medyan": {
+      "duz": [
+        10,
+        100.5
+      ],
+      "seslenme": [
+        17,
+        98
+      ],
+      "gore": [
+        108,
+        80.0
+      ],
+      "tanim": [
+        5,
+        44
+      ],
+      "liste": [
+        1,
+        44
+      ]
+    },
+    "iskelet_medyan": {
+      "(kayıt yok — 19 Ara öncesi)": [
+        141,
+        81
+      ]
+    }
   }
 ]

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-22T19:11:18.632379+00:00",
+  "uretim_zamani": "2026-12-22T20:10:49.605566+00:00",
   "haberler": [
     {
-      "baslik": "Epikuros'a göre biz varken ölüm yok, ölüm varken biz yokuz",
-      "url": "https://tr.wikipedia.org/wiki/Epik%C3%BCr",
+      "baslik": "İbn Arabî'ye göre kalbin kimleri içeri almıyor, neden?",
+      "url": "https://tr.wikipedia.org/wiki/Muhyiddin_%C4%B0bn%C3%BC'l-Arab%C3%AE",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "epikuros-olum",
-      "dusunur": "epikuros",
-      "dusunur_adi": "Epikuros",
-      "gelenek": "bati",
+      "anahtar": "ibnarabi-kalp",
+      "dusunur": "ibn-arabi",
+      "dusunur_adi": "İbn Arabî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "olum"
+        "ask"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Epikuros, Menoikeus'a Mektup'ta ölüm korkusu için şunu söyler: Biz varken ölüm yoktur; ölüm geldiğinde ise biz yokuz. Öyleyse ölüm, ne yaşayanları ne ölüleri ilgilendirir.",
+      "kaynak_metin": "İbn Arabî, Tercümânü'l-Eşvâk'taki şiirinde şöyle der: Kalbim her sureti kabul eder oldu; ceylanlara otlak, rahiplere manastır. Ben sevgi dinine bağlıyım; sevginin kervanı nereye yönelirse.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

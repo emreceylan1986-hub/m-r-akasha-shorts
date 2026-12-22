@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-22T19:21:20Z",
+  "uretim": "2026-12-22T20:21:36Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,21 +158,21 @@
     ]
   },
   "orta": {
-    "video_sayisi": 372,
-    "ortalama_izlenme": 138.4811827956989,
+    "video_sayisi": 373,
+    "ortalama_izlenme": 138.313672922252,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "jung",
-        104
+        105
       ],
       [
         "carl",
-        101
+        102
       ],
       [
         "felsefesinde",
-        67
+        68
       ],
       [
         "mucizeler",
@@ -184,7 +184,7 @@
       ],
       [
         "ruhun",
-        29
+        30
       ],
       [
         "zihnin",
@@ -215,12 +215,12 @@
         18
       ],
       [
-        "rüyadaki",
+        "eşzamanlılık",
         16
       ],
       [
-        "eşzamanlılık",
-        15
+        "rüyadaki",
+        16
       ],
       [
         "çakra",
@@ -246,23 +246,23 @@
     "top_tagler": [
       [
         "shorts",
-        372
+        373
       ],
       [
         "felsefe",
-        335
+        336
       ],
       [
         "farkındalık",
-        332
+        333
       ],
       [
         "spiritüellik",
-        294
+        295
       ],
       [
         "ruhsalgelişim",
-        288
+        289
       ],
       [
         "türkçe",
@@ -278,7 +278,7 @@
       ],
       [
         "carljung",
-        77
+        78
       ],
       [
         "tasavvuf",
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.405128205128204,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.314432989690722,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -324,7 +324,7 @@
       ],
       [
         "felsefesinde",
-        34
+        33
       ],
       [
         "kursu",
@@ -344,11 +344,11 @@
       ],
       [
         "carl",
-        17
+        16
       ],
       [
         "jung",
-        17
+        16
       ],
       [
         "gücü",
@@ -371,11 +371,11 @@
         12
       ],
       [
-        "ruhun",
-        12
+        "jing",
+        11
       ],
       [
-        "jing",
+        "ruhun",
         11
       ],
       [
@@ -402,23 +402,23 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        168
+        167
       ],
       [
         "spiritüellik",
-        168
+        167
       ],
       [
         "türkçe",
@@ -493,6 +493,10 @@
     "soru": {
       "adet": 1,
       "medyan_izlenme": 1019.0
+    },
+    "olunca": {
+      "adet": 1,
+      "medyan_izlenme": 216.0
     }
   },
   "dusunur_istatistik": {
@@ -606,7 +610,7 @@
     },
     "leibniz": {
       "adet": 1,
-      "medyan_izlenme": 134.0
+      "medyan_izlenme": 136.0
     },
     "hallac": {
       "adet": 1,
@@ -629,8 +633,8 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 79.0,
-  "istatistik_video_sayisi": 193,
+  "genel_medyan_izlenme": 80.0,
+  "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

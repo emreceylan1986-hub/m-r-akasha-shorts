@@ -18339,5 +18339,50 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Calming Royalty Free Piano - Memory Foam” — Matthew C. Wright · https://www.jamendo.com/track/2340352 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-22T20:21:33",
+    "video_id": "gaqcXKPr_4E",
+    "title": "İbn Arabî'ye göre kalbin kimleri içeri almıyor, neden?",
+    "tags": [
+      "i̇bn arabî",
+      "tasavvuf",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261222_201050.mp4",
+    "boyut_mb": 18.23,
+    "watch_url": "https://youtu.be/gaqcXKPr_4E",
+    "studio_url": "https://studio.youtube.com/video/gaqcXKPr_4E/edit",
+    "denetim_notu": "Pre-publish QC: hook skor 4/10 — Generic landscape background with text overlay that creates curiosity, but lacks visual novelty or a visible representation of İbn Arabî.",
+    "denetim_karari": "UYGUN",
+    "hook_skor": 4,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "İbn Arabî, Tercümânü'l-Eşvâk'taki şiirinde şöyle der: Kalbim her sureti kabul eder oldu; ceylanlara otlak, rahiplere manastır. Ben sevgi dinine bağlıyım; sevginin kervanı nereye yönelirse.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [
+        "acilis"
+      ],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 27.144,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Beautiful Piano - My Last Bit of Hope” — Matthew C. Wright · https://www.jamendo.com/track/2337185 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

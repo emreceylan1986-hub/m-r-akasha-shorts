@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-22T17:23:56Z",
+  "uretim": "2026-12-22T18:19:04Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 372,
-    "ortalama_izlenme": 138.4731182795699,
+    "ortalama_izlenme": 138.4811827956989,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -502,7 +502,7 @@
     },
     "jung": {
       "adet": 27,
-      "medyan_izlenme": 108.0
+      "medyan_izlenme": 109.0
     },
     "acim": {
       "adet": 22,

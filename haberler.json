@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-22T17:11:12.246601+00:00",
+  "uretim_zamani": "2026-12-22T18:11:07.740842+00:00",
   "haberler": [
     {
-      "baslik": "Bhagavad Gita'ya göre başkasının yolunu izlemek neden seni hep yoruyor?",
-      "url": "https://tr.wikipedia.org/wiki/Bhagavad_Gita",
+      "baslik": "Viktor Frankl'a göre değiştiremediğin bir acıya nasıl bir anlam verebilirsin?",
+      "url": "https://tr.wikipedia.org/wiki/Viktor_Frankl",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gita-kendi-yolu",
-      "dusunur": "gita",
-      "dusunur_adi": "Bhagavad Gita",
-      "gelenek": "dogu",
+      "anahtar": "frankl-anlamin-yollari",
+      "dusunur": "frankl",
+      "dusunur_adi": "Viktor Frankl",
+      "gelenek": "psikoloji",
       "temalar": [
-        "kiyas"
+        "anlam"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Bhagavad Gita'nın üçüncü bölümünde, kişinin kendi görevini kusurlu da olsa yapmasının, başkasının görevini kusursuz yapmasından daha iyi olduğu söylenir.",
+      "kaynak_metin": "Viktor Frankl İnsanın Anlam Arayışı'nda anlamın üç yoldan bulunabileceğini anlatır: bir iş yaparak ya da bir şey yaratarak, bir şeyi yaşayarak ya da birini severek ve kaçınılmaz bir acı karşısında takınılan tutumla.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -18384,5 +18384,47 @@
       "iskelet": "his-ad-neden"
     },
     "muzik_atfi": "🎵 Müzik: “Beautiful Piano - My Last Bit of Hope” — Matthew C. Wright · https://www.jamendo.com/track/2337185 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-22T21:20:37",
+    "video_id": "TbNs--uhxOU",
+    "title": "Peşinden gittiğin öğreti seni özgürleştiriyor mu, bağlıyor mu?",
+    "tags": [
+      "krishnamurti",
+      "felsefe",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261222_211050.mp4",
+    "boyut_mb": 18.21,
+    "watch_url": "https://youtu.be/TbNs--uhxOU",
+    "studio_url": "https://studio.youtube.com/video/TbNs--uhxOU/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "soru",
+    "istenen_kalip": "soru",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Jiddu Krishnamurti 1929'da, başına geçirildiği Yıldız Tarikatı'nı kendi eliyle dağıtırken şunu söyledi: Hakikat, yolu olmayan bir ülkedir; ona hiçbir yoldan, hiçbir dinden, hiçbir mezhepten ulaşılamaz",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 38.4,
+      "iskelet": "soru-cevap-dongu"
+    },
+    "muzik_atfi": "🎵 Müzik: “Relaxing Royalty Free Piano - Distant Trees Sway” — Matthew C. Wright · https://www.jamendo.com/track/2336893 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

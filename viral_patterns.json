@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-22T20:21:36Z",
+  "uretim": "2026-12-22T21:20:41Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 373,
-    "ortalama_izlenme": 138.313672922252,
+    "ortalama_izlenme": 138.31099195710456,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.314432989690722,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.174358974358974,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        194
       ],
       [
         "farkındalık",
-        175
+        176
       ],
       [
         "felsefe",
-        172
+        173
       ],
       [
         "ruhsalgelişim",
-        167
+        168
       ],
       [
         "spiritüellik",
-        167
+        168
       ],
       [
         "türkçe",
-        113
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        53
+        54
       ],
       [
         "zihin",
@@ -475,12 +475,12 @@
       "medyan_izlenme": 84.5
     },
     "duz": {
-      "adet": 31,
-      "medyan_izlenme": 67.0
+      "adet": 30,
+      "medyan_izlenme": 68.0
     },
     "seslenme": {
-      "adet": 22,
-      "medyan_izlenme": 84.5
+      "adet": 23,
+      "medyan_izlenme": 91.0
     },
     "tanim": {
       "adet": 5,
@@ -532,10 +532,6 @@
       "adet": 6,
       "medyan_izlenme": 98.0
     },
-    "attar": {
-      "adet": 4,
-      "medyan_izlenme": 94.5
-    },
     "marcus-aurelius": {
       "adet": 4,
       "medyan_izlenme": 65.0
@@ -543,6 +539,10 @@
     "gazali": {
       "adet": 4,
       "medyan_izlenme": 868.0
+    },
+    "attar": {
+      "adet": 3,
+      "medyan_izlenme": 137.0
     },
     "epiktetos": {
       "adet": 2,
@@ -614,7 +614,7 @@
     },
     "hallac": {
       "adet": 1,
-      "medyan_izlenme": 175.0
+      "medyan_izlenme": 176.0
     },
     "patanjali": {
       "adet": 1,
@@ -633,7 +633,7 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 80.0,
+  "genel_medyan_izlenme": 81.5,
   "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [

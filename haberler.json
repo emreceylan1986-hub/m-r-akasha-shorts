@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-22T21:10:49.471408+00:00",
+  "uretim_zamani": "2026-12-22T21:50:27.685230+00:00",
   "haberler": [
     {
-      "baslik": "Peşinden gittiğin öğreti seni özgürleştiriyor mu, bağlıyor mu?",
-      "url": "https://tr.wikipedia.org/wiki/Jiddu_Krishnamurti",
+      "baslik": "Tolstoy'un üç sorusu: en önemli zaman, en önemli insan, en önemli iş",
+      "url": "https://tr.wikipedia.org/wiki/Lev_Tolstoy",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "krishnamurti-yol",
-      "dusunur": "krishnamurti",
-      "dusunur_adi": "Krishnamurti",
-      "gelenek": "modern",
+      "anahtar": "tolstoy-uc-soru",
+      "dusunur": "tolstoy",
+      "dusunur_adi": "Tolstoy",
+      "gelenek": "bati",
       "temalar": [
-        "ozgurluk"
+        "simdi"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Jiddu Krishnamurti 1929'da, başına geçirildiği Yıldız Tarikatı'nı kendi eliyle dağıtırken şunu söyledi: Hakikat, yolu olmayan bir ülkedir; ona hiçbir yoldan, hiçbir dinden, hiçbir mezhepten ulaşılamaz.",
+      "baslik_kalibi": "liste",
+      "kaynak_metin": "Tolstoy'un 'Üç Soru' adlı öyküsünde bir kral şunları öğrenmek ister: Bir işe başlamanın en doğru zamanı hangisidir? En önemli insan kimdir? En önemli iş nedir? Bilge keşişin cevabı: En önemli zaman şimdidir, en önemli insan o an yanında olandır, en önemli iş ona iyilik etmektir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -18426,5 +18426,48 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Relaxing Royalty Free Piano - Distant Trees Sway” — Matthew C. Wright · https://www.jamendo.com/track/2336893 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-22T22:04:55",
+    "video_id": "LA97QxbyJNI",
+    "title": "Tolstoy'un üç sorusu: en önemli zaman, en önemli insan, en önemli iş",
+    "tags": [
+      "tolstoy",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261222_215028.mp4",
+    "boyut_mb": 15.0,
+    "watch_url": "https://youtu.be/LA97QxbyJNI",
+    "studio_url": "https://studio.youtube.com/video/LA97QxbyJNI/edit",
+    "denetim_notu": "Pre-publish QC: hook skor 3/10 — The visual does not relate clearly to Tolstoy, and the text overlay does not create a strong immediate hook.",
+    "denetim_karari": "UYGUN",
+    "hook_skor": 3,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "liste",
+    "istenen_kalip": "liste",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Tolstoy'un 'Üç Soru' adlı öyküsünde bir kral şunları öğrenmek ister: Bir işe başlamanın en doğru zamanı hangisidir? En önemli insan kimdir? En önemli iş nedir? Bilge keşişin cevabı: En önemli zaman şi",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 31.392,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Quiet Royalty Free Piano - The Pillow is Winning” — Matthew C. Wright · https://www.jamendo.com/track/2340349 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

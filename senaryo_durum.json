@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
-  "yukleme_sayisi": 692,
-  "guncelleme": "2026-12-22T21:13:40Z",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
+  "yukleme_sayisi": 693,
+  "guncelleme": "2026-12-22T21:54:16Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -18,7 +18,8 @@
     "Elindeki o kırık bardağa bakıyorsun.",
     "Gelecek korkusuyla nefesini tüketiyorsun.",
     "Biri senden farklı konuşunca hemen öfkeleniyorsun.",
-    "Arama ihtiyacın ne zaman bitecek?"
+    "Arama ihtiyacın ne zaman bitecek?",
+    "Zamanı sürekli gelecekte arıyorsun."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -35,6 +36,7 @@
     "Bugün o yaraya kızmak yerine, onun seni kim yaptığına sakince bakabilirsin.",
     "Bu sessiz farkındalık için Aydınlanmanın Doruk Noktası kanalına abone olabilirsin.",
     "Kalbin sadece sana benzeyenlere mi açık, yoksa her kervana durak olabiliyor mu?",
-    "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır."
+    "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır.",
+    "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?"
   ]
 }

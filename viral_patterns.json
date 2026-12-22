@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-22T21:20:41Z",
+  "uretim": "2026-12-22T22:04:57Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.5454545454545,
+    "ortalama_izlenme": 883.6136363636364,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 373,
-    "ortalama_izlenme": 138.31099195710456,
+    "ortalama_izlenme": 138.33512064343162,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -315,7 +315,7 @@
   },
   "dip": {
     "video_sayisi": 195,
-    "ortalama_izlenme": 27.174358974358974,
+    "ortalama_izlenme": 27.17948717948718,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -492,7 +492,7 @@
     },
     "soru": {
       "adet": 1,
-      "medyan_izlenme": 1019.0
+      "medyan_izlenme": 1021.0
     },
     "olunca": {
       "adet": 1,
@@ -590,11 +590,11 @@
     },
     "x-ibn-sina": {
       "adet": 1,
-      "medyan_izlenme": 869.0
+      "medyan_izlenme": 870.0
     },
     "x-taskopruluzade": {
       "adet": 1,
-      "medyan_izlenme": 81.0
+      "medyan_izlenme": 83.0
     },
     "rabbani": {
       "adet": 1,
@@ -633,7 +633,7 @@
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 81.5,
+  "genel_medyan_izlenme": 82.5,
   "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [

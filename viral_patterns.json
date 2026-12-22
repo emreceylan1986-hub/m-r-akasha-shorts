@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-21T20:15:11Z",
+  "uretim": "2026-12-22T17:23:56Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 880.2272727272727,
+    "ortalama_izlenme": 883.5454545454545,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 369,
-    "ortalama_izlenme": 138.48238482384824,
+    "video_sayisi": 372,
+    "ortalama_izlenme": 138.4731182795699,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        369
+        372
       ],
       [
         "felsefe",
-        333
+        335
       ],
       [
         "farkındalık",
-        330
+        332
       ],
       [
         "spiritüellik",
-        291
+        294
       ],
       [
         "ruhsalgelişim",
-        285
+        288
       ],
       [
         "türkçe",
-        197
+        200
       ],
       [
         "içselyolculuk",
-        144
+        147
       ],
       [
         "içsel yolculuk",
@@ -282,7 +282,7 @@
       ],
       [
         "tasavvuf",
-        73
+        74
       ],
       [
         "bireyleşme",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        54
+        56
       ],
       [
         "mindfulness",
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 198,
-    "ortalama_izlenme": 27.19191919191919,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.405128205128204,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        197
+        194
       ],
       [
         "farkındalık",
-        178
+        176
       ],
       [
         "felsefe",
-        175
+        173
       ],
       [
         "ruhsalgelişim",
-        171
+        168
       ],
       [
         "spiritüellik",
-        171
+        168
       ],
       [
         "türkçe",
-        116
+        113
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        56
+        53
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -457,26 +457,26 @@
         17
       ],
       [
-        "psikoloji",
-        17
+        "mucizelerkursu",
+        16
       ]
     ],
     "ornek_basliklar": [
       "Dolunay ruhuna ne fısıldıyor? Bırakmanın gücü",
-      "Tasavvufta ilahi aşk: Varlığı Allah'ta eritmek ve birlik özlemi",
       "sufizmde ayna sırrı ve başkasında gördüğün kusurun asıl kaynağı",
       "mucizeler kursu zihinsel yansıtmalar ve acının gerçek kaynağı",
-      "sefer der vatan ve insanın kendi kalbine yaptığı büyük hicret"
+      "sefer der vatan ve insanın kendi kalbine yaptığı büyük hicret",
+      "Carl Jung ve gölge analizi: Kaçtığın her duygu seni yönetir"
     ]
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 131,
-      "medyan_izlenme": 84.0
+      "adet": 132,
+      "medyan_izlenme": 84.5
     },
     "duz": {
-      "adet": 30,
-      "medyan_izlenme": 66.0
+      "adet": 31,
+      "medyan_izlenme": 67.0
     },
     "seslenme": {
       "adet": 22,
@@ -488,7 +488,11 @@
     },
     "liste": {
       "adet": 2,
-      "medyan_izlenme": 310.0
+      "medyan_izlenme": 311.5
+    },
+    "soru": {
+      "adet": 1,
+      "medyan_izlenme": 1019.0
     }
   },
   "dusunur_istatistik": {
@@ -501,12 +505,12 @@
       "medyan_izlenme": 108.0
     },
     "acim": {
-      "adet": 21,
-      "medyan_izlenme": 46.0
+      "adet": 22,
+      "medyan_izlenme": 48.0
     },
     "cakra": {
-      "adet": 21,
-      "medyan_izlenme": 122.0
+      "adet": 22,
+      "medyan_izlenme": 123.0
     },
     "mevlana": {
       "adet": 17,
@@ -514,7 +518,7 @@
     },
     "yunus-emre": {
       "adet": 10,
-      "medyan_izlenme": 54.5
+      "medyan_izlenme": 55.0
     },
     "ibn-arabi": {
       "adet": 7,
@@ -526,7 +530,7 @@
     },
     "attar": {
       "adet": 4,
-      "medyan_izlenme": 94.0
+      "medyan_izlenme": 94.5
     },
     "marcus-aurelius": {
       "adet": 4,
@@ -546,7 +550,7 @@
     },
     "x-ibn-ataullah-el-iskenderi": {
       "adet": 2,
-      "medyan_izlenme": 102.0
+      "medyan_izlenme": 102.5
     },
     "x-ismail-hakki-bursevi": {
       "adet": 1,
@@ -566,7 +570,7 @@
     },
     "kuseyri": {
       "adet": 1,
-      "medyan_izlenme": 131.0
+      "medyan_izlenme": 132.0
     },
     "x-svapna": {
       "adet": 1,
@@ -618,15 +622,15 @@
     },
     "ibrahim-hakki": {
       "adet": 1,
-      "medyan_izlenme": 284.0
+      "medyan_izlenme": 286.0
     },
     "tirmizi": {
       "adet": 1,
       "medyan_izlenme": 48.0
     }
   },
-  "genel_medyan_izlenme": 78.5,
-  "istatistik_video_sayisi": 190,
+  "genel_medyan_izlenme": 79.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

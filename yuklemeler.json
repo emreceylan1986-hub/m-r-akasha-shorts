@@ -18296,5 +18296,48 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Waiting in the Cold” — Matthew C. Wright · https://www.jamendo.com/track/2337197 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-22T19:21:18",
+    "video_id": "iFWWfx7Kquc",
+    "title": "Epikuros'a göre biz varken ölüm yok, ölüm varken biz yokuz",
+    "tags": [
+      "epikuros",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261222_191119.mp4",
+    "boyut_mb": 42.23,
+    "watch_url": "https://youtu.be/iFWWfx7Kquc",
+    "studio_url": "https://studio.youtube.com/video/iFWWfx7Kquc/edit",
+    "denetim_notu": "REDDED: Senaryonun sonundaki kanal yönlendirmesi Akasha markası yerine farklı bir kanal adı ('Aydınlanmanın Doruk Noktası') içererek yanıltıcı bilgi vermekte ve kaynak metinle çelişen uyumsuzluk yaratmaktadır. (risk: clickbait,marka)",
+    "denetim_karari": "REDDED",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Epikuros, Menoikeus'a Mektup'ta ölüm korkusu için şunu söyler: Biz varken ölüm yoktur; ölüm geldiğinde ise biz yokuz. Öyleyse ölüm, ne yaşayanları ne ölüleri ilgilendirir.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 33.744,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Calming Royalty Free Piano - Memory Foam” — Matthew C. Wright · https://www.jamendo.com/track/2340352 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-22T18:11:07.740842+00:00",
+  "uretim_zamani": "2026-12-22T19:11:18.632379+00:00",
   "haberler": [
     {
-      "baslik": "Viktor Frankl'a göre değiştiremediğin bir acıya nasıl bir anlam verebilirsin?",
-      "url": "https://tr.wikipedia.org/wiki/Viktor_Frankl",
+      "baslik": "Epikuros'a göre biz varken ölüm yok, ölüm varken biz yokuz",
+      "url": "https://tr.wikipedia.org/wiki/Epik%C3%BCr",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "frankl-anlamin-yollari",
-      "dusunur": "frankl",
-      "dusunur_adi": "Viktor Frankl",
-      "gelenek": "psikoloji",
+      "anahtar": "epikuros-olum",
+      "dusunur": "epikuros",
+      "dusunur_adi": "Epikuros",
+      "gelenek": "bati",
       "temalar": [
-        "anlam"
+        "olum"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Viktor Frankl İnsanın Anlam Arayışı'nda anlamın üç yoldan bulunabileceğini anlatır: bir iş yaparak ya da bir şey yaratarak, bir şeyi yaşayarak ya da birini severek ve kaçınılmaz bir acı karşısında takınılan tutumla.",
+      "kaynak_metin": "Epikuros, Menoikeus'a Mektup'ta ölüm korkusu için şunu söyler: Biz varken ölüm yoktur; ölüm geldiğinde ise biz yokuz. Öyleyse ölüm, ne yaşayanları ne ölüleri ilgilendirir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

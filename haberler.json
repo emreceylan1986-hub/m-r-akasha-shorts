@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-23T17:11:03.915427+00:00",
+  "uretim_zamani": "2026-12-23T19:11:04.237202+00:00",
   "haberler": [
     {
-      "baslik": "Bir zamanlar çıkamadığın için bugün denemiyorsun bile",
-      "url": "https://tr.wikipedia.org/wiki/Kazan%C4%B1lm%C4%B1%C5%9F_ba%C5%9Far%C4%B1s%C4%B1zl%C4%B1k_sendromu",
+      "baslik": "Râbia el-Adeviyye'ye göre karşılık beklemeden en son neyi sevdin?",
+      "url": "https://tr.wikipedia.org/wiki/Rabia_el-Adeviyye",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "seligman-caresizlik",
-      "dusunur": "seligman",
-      "dusunur_adi": "Martin Seligman",
-      "gelenek": "psikoloji",
+      "anahtar": "rabia-ates-su",
+      "dusunur": "rabia",
+      "dusunur_adi": "Râbia el-Adeviyye",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "caresizlik"
+        "ask"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Martin Seligman ve Steven Maier'in 1967'de köpeklerle yaptığı deneylerde, kaçamayacakları elektrik şokuna maruz kalan hayvanlar sonradan kaçış mümkün olduğunda bile çoğu zaman denemedi. Buna öğrenilmiş çaresizlik dendi. Elli yıl sonra Maier ve Seligman, yeni sinirbilim bulgularıyla edilgenliğin öğrenilmediğini, varsayılan tepki olduğunu; asıl öğrenilenin kontrol edebilmek olduğunu yazdı.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Anlatıya göre Râbia el-Adeviyye bir elinde ateş, bir elinde su ile yürürken görülür. Soranlara şöyle der: Cenneti ateşe verip cehennemi söndüreceğim; insanlar Allah'ı cennet umuduyla ya da cehennem korkusuyla değil, yalnızca O'nun için sevsin diye.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

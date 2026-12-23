@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 695,
-  "guncelleme": "2026-12-23T17:12:56Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 696,
+  "guncelleme": "2026-12-23T19:12:49Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -21,7 +21,8 @@
     "Arama ihtiyacın ne zaman bitecek?",
     "Zamanı sürekli gelecekte arıyorsun.",
     "Yanlışını hemen anladın.",
-    "Yine denemeyi korkarak erteliyorsun."
+    "Yine denemeyi korkarak erteliyorsun.",
+    "Elinde hep bir hesap var."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -41,6 +42,7 @@
     "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır.",
     "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?",
     "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin.",
-    "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin."
+    "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin.",
+    "Bugün birini hiçbir karşılık beklemeden sevebilir misin?"
   ]
 }

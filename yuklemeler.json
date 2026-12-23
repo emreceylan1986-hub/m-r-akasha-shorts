@@ -18469,5 +18469,49 @@
       "iskelet": "yanlis-inanc"
     },
     "muzik_atfi": "🎵 Müzik: “Quiet Royalty Free Piano - The Pillow is Winning” — Matthew C. Wright · https://www.jamendo.com/track/2340349 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-23T02:06:22",
+    "video_id": "vtR5ZTSjbR4",
+    "title": "Hatanı düzeltmek yerine savunduğunda ne olur?",
+    "tags": [
+      "konfüçyüs",
+      "doğu felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261223_015820.mp4",
+    "boyut_mb": 13.95,
+    "watch_url": "https://youtu.be/vtR5ZTSjbR4",
+    "studio_url": "https://studio.youtube.com/video/vtR5ZTSjbR4/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "olunca",
+    "istenen_kalip": "olunca",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Konuşmalar'da (Lunyu) Konfüçyüs'e göre asıl hata, bir hata yapıp onu düzeltmemektir.",
+    "senaryo": {
+      "model": "gemini-flash-lite-latest",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [
+        "uzunluk"
+      ],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 29.832,
+      "iskelet": "mini-sahne"
+    },
+    "muzik_atfi": "🎵 Müzik: “Scenic Background Piano - Waiting for E” — Matthew C. Wright · https://www.jamendo.com/track/2337262 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

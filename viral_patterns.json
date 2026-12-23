@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-22T22:04:57Z",
+  "uretim": "2026-12-23T02:06:26Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.6136363636364,
+    "ortalama_izlenme": 883.7045454545455,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 373,
-    "ortalama_izlenme": 138.33512064343162,
+    "video_sayisi": 374,
+    "ortalama_izlenme": 138.1524064171123,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        373
+        374
       ],
       [
         "felsefe",
-        336
+        337
       ],
       [
         "farkındalık",
-        333
+        334
       ],
       [
         "spiritüellik",
-        295
+        296
       ],
       [
         "ruhsalgelişim",
-        289
+        290
       ],
       [
         "türkçe",
-        200
+        201
       ],
       [
         "içselyolculuk",
-        147
+        148
       ],
       [
         "içsel yolculuk",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        56
+        57
       ],
       [
         "mindfulness",
@@ -316,7 +316,7 @@
   "dip": {
     "video_sayisi": 195,
     "ortalama_izlenme": 27.17948717948718,
-    "ortalama_baslik_uzunluk": 62.1,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -471,12 +471,12 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 132,
-      "medyan_izlenme": 84.5
+      "adet": 133,
+      "medyan_izlenme": 85.0
     },
     "duz": {
-      "adet": 30,
-      "medyan_izlenme": 68.0
+      "adet": 29,
+      "medyan_izlenme": 69.0
     },
     "seslenme": {
       "adet": 23,
@@ -492,11 +492,15 @@
     },
     "soru": {
       "adet": 1,
-      "medyan_izlenme": 1021.0
+      "medyan_izlenme": 1023.0
     },
     "olunca": {
       "adet": 1,
-      "medyan_izlenme": 216.0
+      "medyan_izlenme": 217.0
+    },
+    "kissa": {
+      "adet": 1,
+      "medyan_izlenme": 67.0
     }
   },
   "dusunur_istatistik": {
@@ -631,10 +635,14 @@
     "tirmizi": {
       "adet": 1,
       "medyan_izlenme": 48.0
+    },
+    "gibran": {
+      "adet": 1,
+      "medyan_izlenme": 982.0
     }
   },
-  "genel_medyan_izlenme": 82.5,
-  "istatistik_video_sayisi": 194,
+  "genel_medyan_izlenme": 83.0,
+  "istatistik_video_sayisi": 195,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

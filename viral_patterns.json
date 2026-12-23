@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-23T21:14:55Z",
+  "uretim": "2026-12-23T21:58:51Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.7954545454545,
+    "ortalama_izlenme": 883.7727272727273,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 375,
-    "ortalama_izlenme": 137.98933333333332,
+    "ortalama_izlenme": 137.99733333333333,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.184615384615384,
+    "video_sayisi": 196,
+    "ortalama_izlenme": 27.04591836734694,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        195
       ],
       [
         "farkındalık",
-        176
+        177
       ],
       [
         "felsefe",
-        173
+        174
       ],
       [
         "ruhsalgelişim",
-        168
+        169
       ],
       [
         "spiritüellik",
-        168
+        169
       ],
       [
         "türkçe",
-        114
+        115
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        55
       ],
       [
         "zihin",
@@ -457,8 +457,8 @@
         17
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ]
     ],
     "ornek_basliklar": [
@@ -475,8 +475,8 @@
       "medyan_izlenme": 89.0
     },
     "duz": {
-      "adet": 29,
-      "medyan_izlenme": 69.0
+      "adet": 28,
+      "medyan_izlenme": 73.0
     },
     "seslenme": {
       "adet": 23,
@@ -537,8 +537,8 @@
       "medyan_izlenme": 114.0
     },
     "suhreverdi": {
-      "adet": 6,
-      "medyan_izlenme": 98.0
+      "adet": 5,
+      "medyan_izlenme": 112.0
     },
     "marcus-aurelius": {
       "adet": 4,
@@ -638,7 +638,7 @@
     },
     "gibran": {
       "adet": 1,
-      "medyan_izlenme": 982.0
+      "medyan_izlenme": 980.0
     },
     "haci-bektas": {
       "adet": 1,
@@ -646,7 +646,7 @@
     },
     "festinger": {
       "adet": 1,
-      "medyan_izlenme": 181.0
+      "medyan_izlenme": 182.0
     },
     "dostoyevski": {
       "adet": 1,
@@ -654,7 +654,7 @@
     }
   },
   "genel_medyan_izlenme": 84.0,
-  "istatistik_video_sayisi": 197,
+  "istatistik_video_sayisi": 196,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

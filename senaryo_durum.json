@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
   "yukleme_sayisi": 697,
-  "guncelleme": "2026-12-23T21:12:04Z",
+  "guncelleme": "2026-12-23T21:51:43Z",
   "son_acilislar": [
-    "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
     "Zemin ayağının altından çekiliyor sanki.",
     "Tebrik edilince bile suçlu hissediyorsun.",
     "Neden sürekli acele ediyorsun?",
@@ -23,10 +22,10 @@
     "Yine denemeyi korkarak erteliyorsun.",
     "Elinde hep bir hesap var.",
     "Reddedilmekten bu kadar mı korkuyorsun?",
-    "Sözcüklerle hakikati bulamazsın."
+    "Sözcüklerle hakikati bulamazsın.",
+    "Bir hata yapınca kendine yükleniyorsun."
   ],
   "son_kapanislar": [
-    "Şimdi tuttuğun o şeyi yavaşça serbest bırak.",
     "Zihnini susturup kalbini dinlemek için kanala abone ol.",
     "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?",
     "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
@@ -45,6 +44,7 @@
     "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin.",
     "Bugün birini hiçbir karşılık beklemeden sevebilir misin?",
     "Asıl özgürlük, kimseden onay beklemeden hayatın getirdiği her reddedilmeyi sakince kucaklayabilmektir.",
-    "İşareti okumayı bırakıp gökyüzüne bakacak mısın, yoksa parmağı seyretmeye devam mı edeceksin?"
+    "İşareti okumayı bırakıp gökyüzüne bakacak mısın, yoksa parmağı seyretmeye devam mı edeceksin?",
+    "Bu akşam o sert sesi susturup kendini şefkatle dinlemeyi dene."
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-23T21:11:21.498050+00:00",
+  "uretim_zamani": "2026-12-23T21:50:52.758398+00:00",
   "haberler": [
     {
-      "baslik": "Zen'e göre ayı gösteren parmağa mı bakıyorsun, aya mı?",
-      "url": "https://tr.wikipedia.org/wiki/Zen",
+      "baslik": "Kristin Neff'e göre arkadaşına söylemeyeceğin sözü kendine neden söylüyorsun?",
+      "url": "https://tr.wikipedia.org/wiki/%C3%96z_%C5%9Fefkat",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "zen-ay-parmak",
-      "dusunur": "zen",
-      "dusunur_adi": "Zen",
-      "gelenek": "dogu",
+      "anahtar": "neff-oz-sefkat",
+      "dusunur": "neff",
+      "dusunur_adi": "Kristin Neff",
+      "gelenek": "psikoloji",
       "temalar": [
-        "adlandirma"
+        "merhamet"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Zen geleneğinde sık kullanılan benzetme: Öğreti, ayı gösteren parmak gibidir. Parmağa takılan, ayı kaçırır; söz hakikatin kendisi değil, onu gösteren işarettir.",
+      "kaynak_metin": "Psikolog Kristin Neff öz-şefkati üç bileşenle tanımlar: kendine nezaket, acının insan olmanın ortak bir parçası olduğunu görmek ve duygularını abartmadan fark etmek.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

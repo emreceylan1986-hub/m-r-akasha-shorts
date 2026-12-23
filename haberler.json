@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-23T20:10:57.905228+00:00",
+  "uretim_zamani": "2026-12-23T21:11:21.498050+00:00",
   "haberler": [
     {
-      "baslik": "Heykelden sadaka isteyen filozofun öyküsü",
-      "url": "https://tr.wikipedia.org/wiki/Diyojen",
+      "baslik": "Zen'e göre ayı gösteren parmağa mı bakıyorsun, aya mı?",
+      "url": "https://tr.wikipedia.org/wiki/Zen",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "diogenes-heykel",
-      "dusunur": "diogenes",
-      "dusunur_adi": "Diogenes",
-      "gelenek": "bati",
+      "anahtar": "zen-ay-parmak",
+      "dusunur": "zen",
+      "dusunur_adi": "Zen",
+      "gelenek": "dogu",
       "temalar": [
-        "cesaret"
+        "adlandirma"
       ],
-      "baslik_kalibi": "kissa",
-      "kaynak_metin": "Diogenes Laertios'un aktarımına göre Diogenes bir heykelden sadaka ister. Nedenini soranlara, reddedilmeye alışmak için çalıştığını söyler.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Zen geleneğinde sık kullanılan benzetme: Öğreti, ayı gösteren parmak gibidir. Parmağa takılan, ayı kaçırır; söz hakikatin kendisi değil, onu gösteren işarettir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
-  "yukleme_sayisi": 694,
-  "guncelleme": "2026-12-23T02:00:19Z",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
+  "yukleme_sayisi": 695,
+  "guncelleme": "2026-12-23T17:12:56Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -20,7 +20,8 @@
     "Biri senden farklı konuşunca hemen öfkeleniyorsun.",
     "Arama ihtiyacın ne zaman bitecek?",
     "Zamanı sürekli gelecekte arıyorsun.",
-    "Yanlışını hemen anladın."
+    "Yanlışını hemen anladın.",
+    "Yine denemeyi korkarak erteliyorsun."
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -39,6 +40,7 @@
     "Kalbin sadece sana benzeyenlere mi açık, yoksa her kervana durak olabiliyor mu?",
     "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır.",
     "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?",
-    "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin."
+    "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin.",
+    "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin."
   ]
 }

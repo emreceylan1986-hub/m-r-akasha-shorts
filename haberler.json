@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-23T01:58:19.466944+00:00",
+  "uretim_zamani": "2026-12-23T17:11:03.915427+00:00",
   "haberler": [
     {
-      "baslik": "Hatanı düzeltmek yerine savunduğunda ne olur?",
-      "url": "https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs",
+      "baslik": "Bir zamanlar çıkamadığın için bugün denemiyorsun bile",
+      "url": "https://tr.wikipedia.org/wiki/Kazan%C4%B1lm%C4%B1%C5%9F_ba%C5%9Far%C4%B1s%C4%B1zl%C4%B1k_sendromu",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "konfucyus-hata",
-      "dusunur": "konfucyus",
-      "dusunur_adi": "Konfüçyüs",
-      "gelenek": "dogu",
+      "anahtar": "seligman-caresizlik",
+      "dusunur": "seligman",
+      "dusunur_adi": "Martin Seligman",
+      "gelenek": "psikoloji",
       "temalar": [
-        "ogrenme"
+        "caresizlik"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Konuşmalar'da (Lunyu) Konfüçyüs'e göre asıl hata, bir hata yapıp onu düzeltmemektir.",
+      "baslik_kalibi": "seslenme",
+      "kaynak_metin": "Martin Seligman ve Steven Maier'in 1967'de köpeklerle yaptığı deneylerde, kaçamayacakları elektrik şokuna maruz kalan hayvanlar sonradan kaçış mümkün olduğunda bile çoğu zaman denemedi. Buna öğrenilmiş çaresizlik dendi. Elli yıl sonra Maier ve Seligman, yeni sinirbilim bulgularıyla edilgenliğin öğrenilmediğini, varsayılan tepki olduğunu; asıl öğrenilenin kontrol edebilmek olduğunu yazdı.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

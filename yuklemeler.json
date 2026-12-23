@@ -18513,5 +18513,47 @@
       "iskelet": "mini-sahne"
     },
     "muzik_atfi": "🎵 Müzik: “Scenic Background Piano - Waiting for E” — Matthew C. Wright · https://www.jamendo.com/track/2337262 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-23T17:22:30",
+    "video_id": "Z0twaDL8tSo",
+    "title": "Bir zamanlar çıkamadığın için bugün denemiyorsun bile",
+    "tags": [
+      "martin seligman",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261223_171106.mp4",
+    "boyut_mb": 18.03,
+    "watch_url": "https://youtu.be/Z0twaDL8tSo",
+    "studio_url": "https://studio.youtube.com/video/Z0twaDL8tSo/edit",
+    "denetim_notu": "REDDED: Senaryonun sonundaki 'Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak...' ifadesi metinde geçen Akasha markası ve bağlantılarıyla çelişmekte, marka tutarsızlığı ve hatalı kanal yönlendirmesi içermektedir. (risk: marka)",
+    "denetim_karari": "REDDED",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "seslenme",
+    "istenen_kalip": "seslenme",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Martin Seligman ve Steven Maier'in 1967'de köpeklerle yaptığı deneylerde, kaçamayacakları elektrik şokuna maruz kalan hayvanlar sonradan kaçış mümkün olduğunda bile çoğu zaman denemedi. Buna öğrenilmi",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 30.312,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-23T02:06:26Z",
+  "uretim": "2026-12-23T17:22:33Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.7045454545455,
+    "ortalama_izlenme": 883.7954545454545,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,9 +158,9 @@
     ]
   },
   "orta": {
-    "video_sayisi": 374,
-    "ortalama_izlenme": 138.1524064171123,
-    "ortalama_baslik_uzunluk": 62.2,
+    "video_sayisi": 375,
+    "ortalama_izlenme": 137.98666666666668,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "jung",
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        374
+        375
       ],
       [
         "felsefe",
-        337
+        338
       ],
       [
         "farkındalık",
-        334
+        335
       ],
       [
         "spiritüellik",
-        296
+        297
       ],
       [
         "ruhsalgelişim",
-        290
+        291
       ],
       [
         "türkçe",
-        201
+        202
       ],
       [
         "içselyolculuk",
-        148
+        149
       ],
       [
         "içsel yolculuk",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        57
+        58
       ],
       [
         "mindfulness",
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.17948717948718,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.324742268041238,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        168
+        167
       ],
       [
         "spiritüellik",
-        168
+        167
       ],
       [
         "türkçe",
-        114
+        113
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        53
       ],
       [
         "zihin",
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 133,
-      "medyan_izlenme": 85.0
+      "adet": 134,
+      "medyan_izlenme": 86.5
     },
     "duz": {
       "adet": 29,
@@ -496,7 +496,7 @@
     },
     "olunca": {
       "adet": 1,
-      "medyan_izlenme": 217.0
+      "medyan_izlenme": 216.0
     },
     "kissa": {
       "adet": 1,
@@ -639,10 +639,14 @@
     "gibran": {
       "adet": 1,
       "medyan_izlenme": 982.0
+    },
+    "haci-bektas": {
+      "adet": 1,
+      "medyan_izlenme": 119.0
     }
   },
-  "genel_medyan_izlenme": 83.0,
-  "istatistik_video_sayisi": 195,
+  "genel_medyan_izlenme": 83.5,
+  "istatistik_video_sayisi": 196,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

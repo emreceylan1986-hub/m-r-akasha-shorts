@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-23T19:16:36Z",
+  "uretim": "2026-12-23T20:16:41Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 375,
-    "ortalama_izlenme": 137.992,
+    "ortalama_izlenme": 137.98666666666668,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.324742268041238,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.184615384615384,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -472,7 +472,7 @@
   "kalip_istatistik": {
     "gore": {
       "adet": 134,
-      "medyan_izlenme": 86.5
+      "medyan_izlenme": 89.0
     },
     "duz": {
       "adet": 29,
@@ -501,6 +501,10 @@
     "kissa": {
       "adet": 1,
       "medyan_izlenme": 67.0
+    },
+    "sonda": {
+      "adet": 1,
+      "medyan_izlenme": 120.0
     }
   },
   "dusunur_istatistik": {
@@ -559,10 +563,6 @@
     "x-ibn-ataullah-el-iskenderi": {
       "adet": 2,
       "medyan_izlenme": 102.5
-    },
-    "x-ismail-hakki-bursevi": {
-      "adet": 1,
-      "medyan_izlenme": 42.0
     },
     "x-svapna-felsefesi-ve": {
       "adet": 1,
@@ -643,10 +643,18 @@
     "haci-bektas": {
       "adet": 1,
       "medyan_izlenme": 119.0
+    },
+    "festinger": {
+      "adet": 1,
+      "medyan_izlenme": 181.0
+    },
+    "dostoyevski": {
+      "adet": 1,
+      "medyan_izlenme": 120.0
     }
   },
-  "genel_medyan_izlenme": 83.5,
-  "istatistik_video_sayisi": 196,
+  "genel_medyan_izlenme": 84.0,
+  "istatistik_video_sayisi": 197,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

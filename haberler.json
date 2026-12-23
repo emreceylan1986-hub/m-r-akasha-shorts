@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-23T19:11:04.237202+00:00",
+  "uretim_zamani": "2026-12-23T20:10:57.905228+00:00",
   "haberler": [
     {
-      "baslik": "Râbia el-Adeviyye'ye göre karşılık beklemeden en son neyi sevdin?",
-      "url": "https://tr.wikipedia.org/wiki/Rabia_el-Adeviyye",
+      "baslik": "Heykelden sadaka isteyen filozofun öyküsü",
+      "url": "https://tr.wikipedia.org/wiki/Diyojen",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "rabia-ates-su",
-      "dusunur": "rabia",
-      "dusunur_adi": "Râbia el-Adeviyye",
-      "gelenek": "tasavvuf",
+      "anahtar": "diogenes-heykel",
+      "dusunur": "diogenes",
+      "dusunur_adi": "Diogenes",
+      "gelenek": "bati",
       "temalar": [
-        "ask"
+        "cesaret"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Anlatıya göre Râbia el-Adeviyye bir elinde ateş, bir elinde su ile yürürken görülür. Soranlara şöyle der: Cenneti ateşe verip cehennemi söndüreceğim; insanlar Allah'ı cennet umuduyla ya da cehennem korkusuyla değil, yalnızca O'nun için sevsin diye.",
+      "baslik_kalibi": "kissa",
+      "kaynak_metin": "Diogenes Laertios'un aktarımına göre Diogenes bir heykelden sadaka ister. Nedenini soranlara, reddedilmeye alışmak için çalıştığını söyler.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

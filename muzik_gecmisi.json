@@ -2,15 +2,6 @@
  "aciklama": "montajci.py muzik gecmisi — son 10 parca tekrar secilmez; son kayit = son videonun muzigi (atif icin)",
  "parcalar": [
   {
-   "id": "jamendo:2037709",
-   "ad": "Chakra Balance (Meditation ambient)",
-   "sanatci": "Moonwalk",
-   "lisans": "http://creativecommons.org/licenses/by/3.0/",
-   "url": "https://www.jamendo.com/track/2037709",
-   "arama": "meditation ambient",
-   "t": "2026-12-20T21:14:11+00:00"
-  },
-  {
    "id": "jamendo:2337269",
    "ad": "Royalty Free Piano - Stratosphere",
    "sanatci": "Matthew C. Wright",
@@ -99,6 +90,15 @@
    "url": "https://www.jamendo.com/track/2340343",
    "arama": "soft pads",
    "t": "2026-12-23T19:16:23+00:00"
+  },
+  {
+   "id": "jamendo:2037709",
+   "ad": "Chakra Balance (Meditation ambient)",
+   "sanatci": "Moonwalk",
+   "lisans": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://www.jamendo.com/track/2037709",
+   "arama": "yoga ambient",
+   "t": "2026-12-23T20:15:51+00:00"
   }
  ]
 }

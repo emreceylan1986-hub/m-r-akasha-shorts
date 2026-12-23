@@ -1,8 +1,8 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
   "yukleme_sayisi": 696,
-  "guncelleme": "2026-12-23T19:12:49Z",
+  "guncelleme": "2026-12-23T20:12:59Z",
   "son_acilislar": [
     "Yalnızken telefonuna hiç bakmıyor musun?",
     "Elinizdeki sıcak bardağı bırakmaktan korkuyorsunuz.",
@@ -22,7 +22,8 @@
     "Zamanı sürekli gelecekte arıyorsun.",
     "Yanlışını hemen anladın.",
     "Yine denemeyi korkarak erteliyorsun.",
-    "Elinde hep bir hesap var."
+    "Elinde hep bir hesap var.",
+    "Reddedilmekten bu kadar mı korkuyorsun?"
   ],
   "son_kapanislar": [
     "Hayatında bir çıkarın bitince yok olan arkadaşların mı var, yoksa sadece sen olduğun için yanında duranlar mı?",
@@ -43,6 +44,7 @@
     "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?",
     "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin.",
     "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin.",
-    "Bugün birini hiçbir karşılık beklemeden sevebilir misin?"
+    "Bugün birini hiçbir karşılık beklemeden sevebilir misin?",
+    "Asıl özgürlük, kimseden onay beklemeden hayatın getirdiği her reddedilmeyi sakince kucaklayabilmektir."
   ]
 }

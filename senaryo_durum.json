@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 699,
-  "guncelleme": "2026-12-24T17:15:22Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 700,
+  "guncelleme": "2026-12-24T19:11:31Z",
   "son_acilislar": [
-    "Neden sürekli acele ediyorsun?",
     "Sevdikçe daha çok sarılıyorsun.",
     "Kestane hesabı karıştı yine.",
     "Gözlerin yine dışarıda dolaşıyor.",
@@ -23,10 +22,10 @@
     "Sözcüklerle hakikati bulamazsın.",
     "Bir hata yapınca kendine yükleniyorsun.",
     "Mantığın sürekli dur diyor.",
-    "Sürekli onun geleceğini tasarlamaya çalışıyorsun."
+    "Sürekli onun geleceğini tasarlamaya çalışıyorsun.",
+    "Neden hep dışarıyı çözmeye çalışıyorsun?"
   ],
   "son_kapanislar": [
-    "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
     "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?",
     "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar.",
     "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl.",
@@ -45,6 +44,7 @@
     "İşareti okumayı bırakıp gökyüzüne bakacak mısın, yoksa parmağı seyretmeye devam mı edeceksin?",
     "Bu akşam o sert sesi susturup kendini şefkatle dinlemeyi dene.",
     "Bu kördüğümü çözmek için Aydınlanmanın Doruk Noktası kanalını takip edebilirsin.",
-    "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?"
+    "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?",
+    "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor."
   ]
 }

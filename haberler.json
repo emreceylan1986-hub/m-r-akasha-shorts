@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-24T17:11:03.377092+00:00",
+  "uretim_zamani": "2026-12-24T19:10:48.190925+00:00",
   "haberler": [
     {
-      "baslik": "Çocuklarınız sizin çocuklarınız değildir (Halil Cibran)",
-      "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
+      "baslik": "Gazâlî'ye göre her bilginin anahtarı kendini bilmektir",
+      "url": "https://tr.wikipedia.org/wiki/Kimy%C3%A2-y%C4%B1_Sa%C3%A2det",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gibran-cocuklar",
-      "dusunur": "gibran",
-      "dusunur_adi": "Halil Cibran",
-      "gelenek": "modern",
+      "anahtar": "gazali-kendini-bilmek",
+      "dusunur": "gazali",
+      "dusunur_adi": "Gazâlî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "cocuk"
+        "kendini-bilme"
       ],
-      "baslik_kalibi": "sonda",
-      "kaynak_metin": "Halil Cibran 'Ermiş'te şöyle der: Çocuklarınız sizin çocuklarınız değildir; onlar hayatın kendine duyduğu özlemin oğulları ve kızlarıdır. Sizin aracılığınızla gelirler ama sizden değildirler; sizinle birliktedirler ama size ait değildirler.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Gazâlî, Kimyâ-yı Saâdet'e kendini bilmenin, Tanrı'yı bilmenin anahtarı olduğu düşüncesiyle başlar. Ona göre insan kendi hakikatini tanımadan başka bir şeyi gerçekten tanıyamaz.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -18685,5 +18685,47 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-24T17:20:17",
+    "video_id": "PiIAbaTJFBs",
+    "title": "Çocuklarınız sizin çocuklarınız değildir (Halil Cibran)",
+    "tags": [
+      "halil cibran",
+      "felsefe",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261224_171104.mp4",
+    "boyut_mb": 18.86,
+    "watch_url": "https://youtu.be/PiIAbaTJFBs",
+    "studio_url": "https://studio.youtube.com/video/PiIAbaTJFBs/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "sonda",
+    "istenen_kalip": "sonda",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Halil Cibran 'Ermiş'te şöyle der: Çocuklarınız sizin çocuklarınız değildir; onlar hayatın kendine duyduğu özlemin oğulları ve kızlarıdır. Sizin aracılığınızla gelirler ama sizden değildirler; sizinle ",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 34.752,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Fun Piano Waltz - Windbreakers” — Matthew C. Wright · https://www.jamendo.com/track/2337263 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

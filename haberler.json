@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-24T02:17:07.184292+00:00",
+  "uretim_zamani": "2026-12-24T17:11:03.377092+00:00",
   "haberler": [
     {
-      "baslik": "Pascal'a göre mantığın hayır diyor, kalbin neden hâlâ evet diyor?",
-      "url": "https://tr.wikipedia.org/wiki/Blaise_Pascal",
+      "baslik": "Çocuklarınız sizin çocuklarınız değildir (Halil Cibran)",
+      "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "pascal-kalbin-nedenleri",
-      "dusunur": "pascal",
-      "dusunur_adi": "Pascal",
-      "gelenek": "bati",
+      "anahtar": "gibran-cocuklar",
+      "dusunur": "gibran",
+      "dusunur_adi": "Halil Cibran",
+      "gelenek": "modern",
       "temalar": [
-        "duygu"
+        "cocuk"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Pascal Düşünceler'de kalbin, aklın bilmediği nedenleri olduğunu yazar. Ona göre bazı hakikatleri akıl yürüterek değil, kalple tanırız.",
+      "baslik_kalibi": "sonda",
+      "kaynak_metin": "Halil Cibran 'Ermiş'te şöyle der: Çocuklarınız sizin çocuklarınız değildir; onlar hayatın kendine duyduğu özlemin oğulları ve kızlarıdır. Sizin aracılığınızla gelirler ama sizden değildirler; sizinle birliktedirler ama size ait değildirler.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

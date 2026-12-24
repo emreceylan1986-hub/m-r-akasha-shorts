@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-24T02:24:59+00:00",
+  "uretim": "2026-12-24T17:20:22+00:00",
   "video_analizi": {
     "bTa8hULT0nk": {
       "veri_nokta": 100,
@@ -66,30 +66,30 @@
     "B6og7c1sNZE": {
       "veri_nokta": 100,
       "ilk_5sn_watch": 1.062,
-      "son_5sn_watch": 0.096,
+      "son_5sn_watch": 0.095,
       "top_3_drop": [
         {
           "ratio_baslangic": 0.14,
           "ratio_son": 0.15,
           "watch_baslangic": 1.022,
           "watch_son": 0.905,
-          "drop": 0.118,
+          "drop": 0.117,
           "saniye_yaklasik": 5.2
         },
         {
           "ratio_baslangic": 0.15,
           "ratio_son": 0.16,
           "watch_baslangic": 0.905,
-          "watch_son": 0.843,
-          "drop": 0.062,
+          "watch_son": 0.844,
+          "drop": 0.061,
           "saniye_yaklasik": 5.6
         },
         {
           "ratio_baslangic": 0.17,
           "ratio_son": 0.18,
-          "watch_baslangic": 0.815,
-          "watch_son": 0.764,
-          "drop": 0.051,
+          "watch_baslangic": 0.816,
+          "watch_son": 0.76,
+          "drop": 0.056,
           "saniye_yaklasik": 6.3
         }
       ]
@@ -372,48 +372,17 @@
           "saniye_yaklasik": 6.7
         }
       ]
-    },
-    "Lvdnb2iInBE": {
-      "veri_nokta": 100,
-      "ilk_5sn_watch": 1.127,
-      "son_5sn_watch": 0.167,
-      "top_3_drop": [
-        {
-          "ratio_baslangic": 0.13,
-          "ratio_son": 0.14,
-          "watch_baslangic": 1.094,
-          "watch_son": 1.032,
-          "drop": 0.062,
-          "saniye_yaklasik": 4.9
-        },
-        {
-          "ratio_baslangic": 0.17,
-          "ratio_son": 0.18,
-          "watch_baslangic": 0.873,
-          "watch_son": 0.811,
-          "drop": 0.062,
-          "saniye_yaklasik": 6.3
-        },
-        {
-          "ratio_baslangic": 0.14,
-          "ratio_son": 0.15,
-          "watch_baslangic": 1.032,
-          "watch_son": 0.973,
-          "drop": 0.059,
-          "saniye_yaklasik": 5.2
-        }
-      ]
     }
   },
   "ortalama_drop_noktalari": {
     "en_sik_kayb_saniyeleri": [
       [
         4,
-        22
+        20
       ],
       [
         6,
-        11
+        10
       ],
       [
         2,
@@ -428,8 +397,8 @@
         1
       ]
     ],
-    "toplam_video": 13
+    "toplam_video": 12
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (22 video), 6-8. sn (11 video), 2-4. sn (3 video), 8-10. sn (2 video), 0-2. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (20 video), 6-8. sn (10 video), 2-4. sn (3 video), 8-10. sn (2 video), 0-2. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

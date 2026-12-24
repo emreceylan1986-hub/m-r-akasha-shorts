@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 698,
-  "guncelleme": "2026-12-24T02:21:29Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 699,
+  "guncelleme": "2026-12-24T17:15:22Z",
   "son_acilislar": [
-    "Tebrik edilince bile suçlu hissediyorsun.",
     "Neden sürekli acele ediyorsun?",
     "Sevdikçe daha çok sarılıyorsun.",
     "Kestane hesabı karıştı yine.",
@@ -23,10 +22,10 @@
     "Reddedilmekten bu kadar mı korkuyorsun?",
     "Sözcüklerle hakikati bulamazsın.",
     "Bir hata yapınca kendine yükleniyorsun.",
-    "Mantığın sürekli dur diyor."
+    "Mantığın sürekli dur diyor.",
+    "Sürekli onun geleceğini tasarlamaya çalışıyorsun."
   ],
   "son_kapanislar": [
-    "Aynaya baktığında bir yetenek mi görüyorsun, yoksa yakalanmayı bekleyen birini mi?",
     "Sıranı sükunetle beklemek de ikramın bir parçasıdır.",
     "Sevginizi sürekli dip dibe mi yaşatıyorsunuz, yoksa özlemeye alan bırakarak mı?",
     "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar.",
@@ -45,6 +44,7 @@
     "Asıl özgürlük, kimseden onay beklemeden hayatın getirdiği her reddedilmeyi sakince kucaklayabilmektir.",
     "İşareti okumayı bırakıp gökyüzüne bakacak mısın, yoksa parmağı seyretmeye devam mı edeceksin?",
     "Bu akşam o sert sesi susturup kendini şefkatle dinlemeyi dene.",
-    "Bu kördüğümü çözmek için Aydınlanmanın Doruk Noktası kanalını takip edebilirsin."
+    "Bu kördüğümü çözmek için Aydınlanmanın Doruk Noktası kanalını takip edebilirsin.",
+    "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?"
   ]
 }

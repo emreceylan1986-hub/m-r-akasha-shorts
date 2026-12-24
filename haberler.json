@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-24T20:11:07.984403+00:00",
+  "uretim_zamani": "2026-12-24T21:10:58.154832+00:00",
   "haberler": [
     {
-      "baslik": "Fromm'a göre insan ya sahip olarak ya da olarak yaşar",
-      "url": "https://tr.wikipedia.org/wiki/Erich_Fromm",
+      "baslik": "Hermann Hesse'ye göre en son ne zaman hiçbir şey söylemeden yalnızca dinledin?",
+      "url": "https://tr.wikipedia.org/wiki/Hermann_Hesse",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "fromm-sahip-olmak",
-      "dusunur": "fromm",
-      "dusunur_adi": "Erich Fromm",
-      "gelenek": "psikoloji",
+      "anahtar": "hesse-nehir",
+      "dusunur": "hesse",
+      "dusunur_adi": "Hermann Hesse",
+      "gelenek": "bati",
       "temalar": [
-        "sahiplik"
+        "dinleme"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Erich Fromm Sahip Olmak ya da Olmak kitabında iki varoluş biçimini karşılaştırır: sahip olma biçiminde insan kendini sahip olduklarıyla tanımlar; olma biçiminde ise yaşadığı, ürettiği ve paylaştığıyla.",
+      "kaynak_metin": "Hermann Hesse'nin 'Siddhartha' romanında kahraman, yıllarca aradığı bilgeliği sonunda bir nehrin kıyısında bulur. Kayıkçı Vasudeva ona nehri dinlemeyi öğretir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

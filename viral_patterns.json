@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-24T20:16:36Z",
+  "uretim": "2026-12-24T21:15:04Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.8409090909091,
+    "ortalama_izlenme": 883.8181818181819,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 379,
-    "ortalama_izlenme": 137.68601583113457,
+    "ortalama_izlenme": 137.68865435356201,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -310,12 +310,12 @@
       "carl jung felsefesinde rüyada tekrarlanan sokak ve ruhun düğümü",
       "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri",
       "Bedeninde hissettiğin o ağrı zihninde sakladığın söylenmemiş sözlerdir",
-      "Carl Jung ve eşzamanlılık: Hayatındaki rastlantıların gizli dili"
+      "benjamin franklin etkisi ve insan ilişkilerindeki ters psikoloji"
     ]
   },
   "dip": {
     "video_sayisi": 195,
-    "ortalama_izlenme": 27.18974358974359,
+    "ortalama_izlenme": 27.194871794871794,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -634,7 +634,7 @@
     },
     "gibran": {
       "adet": 1,
-      "medyan_izlenme": 980.0
+      "medyan_izlenme": 979.0
     },
     "haci-bektas": {
       "adet": 1,

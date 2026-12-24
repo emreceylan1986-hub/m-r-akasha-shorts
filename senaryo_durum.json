@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 700,
-  "guncelleme": "2026-12-24T20:12:06Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 701,
+  "guncelleme": "2026-12-24T21:11:53Z",
   "son_acilislar": [
-    "Kestane hesabı karıştı yine.",
     "Gözlerin yine dışarıda dolaşıyor.",
     "Yanlış yaptığını çok iyi biliyorsun.",
     "Kimden kaçıyorsun böyle?",
@@ -23,10 +22,10 @@
     "Mantığın sürekli dur diyor.",
     "Sürekli onun geleceğini tasarlamaya çalışıyorsun.",
     "Neden hep dışarıyı çözmeye çalışıyorsun?",
-    "Her yeni eşyayla özgürleşeceğini sanıyorsun."
+    "Her yeni eşyayla özgürleşeceğini sanıyorsun.",
+    "Çay bardağın elinde öylece kaldın."
   ],
   "son_kapanislar": [
-    "Kendi hesabına takılmayı bırak, günün tadını bugünün anında çıkar.",
     "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl.",
     "Gerçeği eğip bükmek yerine, o acı gerçekle kalmayı seçebilir misin?",
     "Dünyanın o ağır yükü sadece senin omuzlarında duruyor.",
@@ -45,6 +44,7 @@
     "Bu kördüğümü çözmek için Aydınlanmanın Doruk Noktası kanalını takip edebilirsin.",
     "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?",
     "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor.",
-    "Hayatı eşyalarınla mı tanımlıyorsun, yoksa yaşayarak mı var oluyorsun?"
+    "Hayatı eşyalarınla mı tanımlıyorsun, yoksa yaşayarak mı var oluyorsun?",
+    "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak."
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-23T21:58:51Z",
+  "uretim": "2026-12-24T02:24:59Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.7727272727273,
+    "ortalama_izlenme": 883.7272727272727,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,17 +158,17 @@
     ]
   },
   "orta": {
-    "video_sayisi": 375,
-    "ortalama_izlenme": 137.99733333333333,
+    "video_sayisi": 377,
+    "ortalama_izlenme": 137.75862068965517,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "jung",
-        105
+        106
       ],
       [
         "carl",
-        102
+        103
       ],
       [
         "felsefesinde",
@@ -246,35 +246,35 @@
     "top_tagler": [
       [
         "shorts",
-        375
+        377
       ],
       [
         "felsefe",
-        338
+        340
       ],
       [
         "farkındalık",
-        335
+        337
       ],
       [
         "spiritüellik",
-        297
+        299
       ],
       [
         "ruhsalgelişim",
-        291
+        292
       ],
       [
         "türkçe",
-        202
+        203
       ],
       [
         "içselyolculuk",
-        149
+        150
       ],
       [
         "içsel yolculuk",
-        121
+        122
       ],
       [
         "carljung",
@@ -286,22 +286,22 @@
       ],
       [
         "bireyleşme",
-        71
+        72
       ],
       [
         "gölge",
-        65
+        66
       ],
       [
         "psikoloji",
-        58
-      ],
-      [
-        "mindfulness",
-        50
+        60
       ],
       [
         "carl jung",
+        51
+      ],
+      [
+        "mindfulness",
         50
       ]
     ],
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 196,
-    "ortalama_izlenme": 27.04591836734694,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.133333333333333,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -344,11 +344,11 @@
       ],
       [
         "carl",
-        16
+        15
       ],
       [
         "jung",
-        16
+        15
       ],
       [
         "gücü",
@@ -402,15 +402,15 @@
     "top_tagler": [
       [
         "shorts",
-        195
+        194
       ],
       [
         "farkındalık",
-        177
+        176
       ],
       [
         "felsefe",
-        174
+        173
       ],
       [
         "ruhsalgelişim",
@@ -418,7 +418,7 @@
       ],
       [
         "spiritüellik",
-        169
+        168
       ],
       [
         "türkçe",
@@ -426,7 +426,7 @@
       ],
       [
         "içsel yolculuk",
-        75
+        74
       ],
       [
         "içselyolculuk",
@@ -453,12 +453,12 @@
         23
       ],
       [
-        "bireyleşme",
-        17
+        "mucizelerkursu",
+        16
       ],
       [
-        "psikoloji",
-        17
+        "bireyleşme",
+        16
       ]
     ],
     "ornek_basliklar": [
@@ -466,13 +466,13 @@
       "sufizmde ayna sırrı ve başkasında gördüğün kusurun asıl kaynağı",
       "mucizeler kursu zihinsel yansıtmalar ve acının gerçek kaynağı",
       "sefer der vatan ve insanın kendi kalbine yaptığı büyük hicret",
-      "Carl Jung ve gölge analizi: Kaçtığın her duygu seni yönetir"
+      "Lao Tzu'ya göre çamurlu zihni temizlemenin yolu eylemsizliktir"
     ]
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 134,
-      "medyan_izlenme": 89.0
+      "adet": 133,
+      "medyan_izlenme": 88.0
     },
     "duz": {
       "adet": 28,
@@ -492,7 +492,7 @@
     },
     "soru": {
       "adet": 1,
-      "medyan_izlenme": 1023.0
+      "medyan_izlenme": 1021.0
     },
     "olunca": {
       "adet": 1,
@@ -504,7 +504,7 @@
     },
     "sonda": {
       "adet": 1,
-      "medyan_izlenme": 120.0
+      "medyan_izlenme": 122.0
     }
   },
   "dusunur_istatistik": {
@@ -563,10 +563,6 @@
     "x-ibn-ataullah-el-iskenderi": {
       "adet": 2,
       "medyan_izlenme": 102.5
-    },
-    "x-svapna-felsefesi-ve": {
-      "adet": 1,
-      "medyan_izlenme": 103.0
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -650,11 +646,11 @@
     },
     "dostoyevski": {
       "adet": 1,
-      "medyan_izlenme": 120.0
+      "medyan_izlenme": 122.0
     }
   },
   "genel_medyan_izlenme": 84.0,
-  "istatistik_video_sayisi": 196,
+  "istatistik_video_sayisi": 195,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

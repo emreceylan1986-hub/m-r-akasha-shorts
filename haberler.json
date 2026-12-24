@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-23T21:50:52.758398+00:00",
+  "uretim_zamani": "2026-12-24T02:17:07.184292+00:00",
   "haberler": [
     {
-      "baslik": "Kristin Neff'e göre arkadaşına söylemeyeceğin sözü kendine neden söylüyorsun?",
-      "url": "https://tr.wikipedia.org/wiki/%C3%96z_%C5%9Fefkat",
+      "baslik": "Pascal'a göre mantığın hayır diyor, kalbin neden hâlâ evet diyor?",
+      "url": "https://tr.wikipedia.org/wiki/Blaise_Pascal",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "neff-oz-sefkat",
-      "dusunur": "neff",
-      "dusunur_adi": "Kristin Neff",
-      "gelenek": "psikoloji",
+      "anahtar": "pascal-kalbin-nedenleri",
+      "dusunur": "pascal",
+      "dusunur_adi": "Pascal",
+      "gelenek": "bati",
       "temalar": [
-        "merhamet"
+        "duygu"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Psikolog Kristin Neff öz-şefkati üç bileşenle tanımlar: kendine nezaket, acının insan olmanın ortak bir parçası olduğunu görmek ve duygularını abartmadan fark etmek.",
+      "kaynak_metin": "Pascal Düşünceler'de kalbin, aklın bilmediği nedenleri olduğunu yazar. Ona göre bazı hakikatleri akıl yürüterek değil, kalple tanırız.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

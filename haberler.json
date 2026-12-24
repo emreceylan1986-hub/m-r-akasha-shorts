@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-24T21:10:58.154832+00:00",
+  "uretim_zamani": "2026-12-24T21:51:22.758565+00:00",
   "haberler": [
     {
-      "baslik": "Hermann Hesse'ye göre en son ne zaman hiçbir şey söylemeden yalnızca dinledin?",
-      "url": "https://tr.wikipedia.org/wiki/Hermann_Hesse",
+      "baslik": "On övgüyü unutup tek eleştiriyi neden hatırlıyorsun?",
+      "url": "https://tr.wikipedia.org/wiki/Roy_Baumeister",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "hesse-nehir",
-      "dusunur": "hesse",
-      "dusunur_adi": "Hermann Hesse",
-      "gelenek": "bati",
+      "anahtar": "baumeister-kotu-guclu",
+      "dusunur": "baumeister",
+      "dusunur_adi": "Roy Baumeister",
+      "gelenek": "psikoloji",
       "temalar": [
-        "dinleme"
+        "elestiri"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Hermann Hesse'nin 'Siddhartha' romanında kahraman, yıllarca aradığı bilgeliği sonunda bir nehrin kıyısında bulur. Kayıkçı Vasudeva ona nehri dinlemeyi öğretir.",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Roy Baumeister ve arkadaşlarının 2001 tarihli 'Kötü, iyiden güçlüdür' başlıklı derlemesi şunu ortaya koyar: Olumsuz olaylar, sözler ve duygular zihinde olumlu olanlardan daha güçlü ve kalıcı iz bırakır.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

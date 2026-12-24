@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
   "yukleme_sayisi": 701,
-  "guncelleme": "2026-12-24T21:11:53Z",
+  "guncelleme": "2026-12-24T21:51:41Z",
   "son_acilislar": [
-    "Gözlerin yine dışarıda dolaşıyor.",
     "Yanlış yaptığını çok iyi biliyorsun.",
     "Kimden kaçıyorsun böyle?",
     "Başkasının hayatını yaşamak seni yoruyor.",
@@ -23,10 +22,10 @@
     "Sürekli onun geleceğini tasarlamaya çalışıyorsun.",
     "Neden hep dışarıyı çözmeye çalışıyorsun?",
     "Her yeni eşyayla özgürleşeceğini sanıyorsun.",
-    "Çay bardağın elinde öylece kaldın."
+    "Çay bardağın elinde öylece kaldın.",
+    "On güzel sözü hemen unuttun."
   ],
   "son_kapanislar": [
-    "Aydınlanmanın Doruk Noktası kanalına abone olup bu sessiz yolculuğa katıl.",
     "Gerçeği eğip bükmek yerine, o acı gerçekle kalmayı seçebilir misin?",
     "Dünyanın o ağır yükü sadece senin omuzlarında duruyor.",
     "Şimdi kendi eksik yoluna mı döneceksin, yoksa başkasının kusursuz taklidi mi kalacaksın?",
@@ -45,6 +44,7 @@
     "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?",
     "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor.",
     "Hayatı eşyalarınla mı tanımlıyorsun, yoksa yaşayarak mı var oluyorsun?",
-    "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak."
+    "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak.",
+    "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et."
   ]
 }

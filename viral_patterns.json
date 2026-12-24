@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-24T21:15:04Z",
+  "uretim": "2026-12-24T21:56:30Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 379,
-    "ortalama_izlenme": 137.68865435356201,
+    "video_sayisi": 380,
+    "ortalama_izlenme": 137.56578947368422,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        379
+        380
       ],
       [
         "felsefe",
-        342
+        343
       ],
       [
         "farkındalık",
-        339
+        340
       ],
       [
         "spiritüellik",
-        301
+        302
       ],
       [
         "ruhsalgelişim",
-        294
+        295
       ],
       [
         "türkçe",
-        205
+        206
       ],
       [
         "içselyolculuk",
-        152
+        153
       ],
       [
         "içsel yolculuk",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        62
+        63
       ],
       [
         "carl jung",
@@ -310,13 +310,13 @@
       "carl jung felsefesinde rüyada tekrarlanan sokak ve ruhun düğümü",
       "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri",
       "Bedeninde hissettiğin o ağrı zihninde sakladığın söylenmemiş sözlerdir",
-      "benjamin franklin etkisi ve insan ilişkilerindeki ters psikoloji"
+      "Carl Jung ve eşzamanlılık: Hayatındaki rastlantıların gizli dili"
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.194871794871794,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.335051546391753,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        169
-      ],
-      [
-        "spiritüellik",
         168
       ],
       [
+        "spiritüellik",
+        167
+      ],
+      [
         "türkçe",
-        115
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        54
       ],
       [
         "zihin",
@@ -491,8 +491,8 @@
       "medyan_izlenme": 311.5
     },
     "soru": {
-      "adet": 1,
-      "medyan_izlenme": 1021.0
+      "adet": 2,
+      "medyan_izlenme": 547.0
     },
     "olunca": {
       "adet": 1,
@@ -650,7 +650,7 @@
     }
   },
   "genel_medyan_izlenme": 84.0,
-  "istatistik_video_sayisi": 193,
+  "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

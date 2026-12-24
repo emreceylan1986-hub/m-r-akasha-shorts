@@ -18769,5 +18769,47 @@
       "iskelet": "yanlis-inanc"
     },
     "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-24T21:56:28",
+    "video_id": "JZSeSvohwzY",
+    "title": "On övgüyü unutup tek eleştiriyi neden hatırlıyorsun?",
+    "tags": [
+      "roy baumeister",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261224_215124.mp4",
+    "boyut_mb": 19.69,
+    "watch_url": "https://youtu.be/JZSeSvohwzY",
+    "studio_url": "https://studio.youtube.com/video/JZSeSvohwzY/edit",
+    "denetim_notu": "REDDED: Senaryo sonunda kanal adı Akasha yerine başka bir kanal adı ('Aydınlanmanın Doruk Noktası') kullanılarak marka tutarlılığı ve doğruluk ihlal edilmiştir. (risk: marka) | Pre-publish QC: hook skor 3/10 — Text-only hook with unrelated footage of someone walking in a forest; does not visually grab attention.",
+    "denetim_karari": "REDDED",
+    "hook_skor": 3,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "soru",
+    "istenen_kalip": "soru",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Roy Baumeister ve arkadaşlarının 2001 tarihli 'Kötü, iyiden güçlüdür' başlıklı derlemesi şunu ortaya koyar: Olumsuz olaylar, sözler ve duygular zihinde olumlu olanlardan daha güçlü ve kalıcı iz bırakı",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 29.88,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Beautiful Royalty Free Piano - November Sunrise” — Matthew C. Wright · https://www.jamendo.com/track/2337257 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

@@ -18727,5 +18727,47 @@
       "iskelet": "his-ad-neden"
     },
     "muzik_atfi": "🎵 Müzik: “Fun Piano Waltz - Windbreakers” — Matthew C. Wright · https://www.jamendo.com/track/2337263 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-24T20:16:32",
+    "video_id": "AFwFXX02xp0",
+    "title": "Fromm'a göre insan ya sahip olarak ya da olarak yaşar",
+    "tags": [
+      "erich fromm",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261224_201109.mp4",
+    "boyut_mb": 25.67,
+    "watch_url": "https://youtu.be/AFwFXX02xp0",
+    "studio_url": "https://studio.youtube.com/video/AFwFXX02xp0/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Erich Fromm Sahip Olmak ya da Olmak kitabında iki varoluş biçimini karşılaştırır: sahip olma biçiminde insan kendini sahip olduklarıyla tanımlar; olma biçiminde ise yaşadığı, ürettiği ve paylaştığıyla",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 35.28,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

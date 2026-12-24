@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-24T19:10:48.190925+00:00",
+  "uretim_zamani": "2026-12-24T20:11:07.984403+00:00",
   "haberler": [
     {
-      "baslik": "Gazâlî'ye göre her bilginin anahtarı kendini bilmektir",
-      "url": "https://tr.wikipedia.org/wiki/Kimy%C3%A2-y%C4%B1_Sa%C3%A2det",
+      "baslik": "Fromm'a göre insan ya sahip olarak ya da olarak yaşar",
+      "url": "https://tr.wikipedia.org/wiki/Erich_Fromm",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gazali-kendini-bilmek",
-      "dusunur": "gazali",
-      "dusunur_adi": "Gazâlî",
-      "gelenek": "tasavvuf",
+      "anahtar": "fromm-sahip-olmak",
+      "dusunur": "fromm",
+      "dusunur_adi": "Erich Fromm",
+      "gelenek": "psikoloji",
       "temalar": [
-        "kendini-bilme"
+        "sahiplik"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Gazâlî, Kimyâ-yı Saâdet'e kendini bilmenin, Tanrı'yı bilmenin anahtarı olduğu düşüncesiyle başlar. Ona göre insan kendi hakikatini tanımadan başka bir şeyi gerçekten tanıyamaz.",
+      "kaynak_metin": "Erich Fromm Sahip Olmak ya da Olmak kitabında iki varoluş biçimini karşılaştırır: sahip olma biçiminde insan kendini sahip olduklarıyla tanımlar; olma biçiminde ise yaşadığı, ürettiği ve paylaştığıyla.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

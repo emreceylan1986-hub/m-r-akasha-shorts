@@ -2,15 +2,6 @@
  "aciklama": "montajci.py muzik gecmisi — son 10 parca tekrar secilmez; son kayit = son videonun muzigi (atif icin)",
  "parcalar": [
   {
-   "id": "jamendo:2337269",
-   "ad": "Royalty Free Piano - Stratosphere",
-   "sanatci": "Matthew C. Wright",
-   "lisans": "http://creativecommons.org/licenses/by/3.0/",
-   "url": "https://www.jamendo.com/track/2337269",
-   "arama": "soft pads",
-   "t": "2026-12-20T23:21:54+00:00"
-  },
-  {
    "id": "jamendo:2340352",
    "ad": "Calming Royalty Free Piano - Memory Foam",
    "sanatci": "Matthew C. Wright",
@@ -135,6 +126,15 @@
    "url": "https://www.jamendo.com/track/1705713",
    "arama": "spiritual ambient",
    "t": "2026-12-25T02:15:28+00:00"
+  },
+  {
+   "id": "jamendo:2337269",
+   "ad": "Royalty Free Piano - Stratosphere",
+   "sanatci": "Matthew C. Wright",
+   "lisans": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://www.jamendo.com/track/2337269",
+   "arama": "soft pads",
+   "t": "2026-12-25T17:14:58+00:00"
   }
  ]
 }

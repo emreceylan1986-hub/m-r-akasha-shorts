@@ -1,28 +1,23 @@
 {
-  "uretim_zamani": "2026-12-25T02:12:18.652634+00:00",
+  "uretim_zamani": "2026-12-25T17:11:00.065933+00:00",
   "haberler": [
     {
-      "baslik": "Lao Tzu'ya göre ertelediğin iş neden her gün biraz daha büyüyor?",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Mevlânâ'ya göre bu sabah içine gelen o sıkıntıyı kapıdan çevirmesen ne olur?",
+      "url": "https://tr.wikipedia.org/wiki/Mesnevi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "tao-zor-kolayken",
-      "dusunur": "lao-tzu",
-      "dusunur_adi": "Lao Tzu",
-      "gelenek": "dogu",
+      "anahtar": "mevlana-misafirhane",
+      "dusunur": "mevlana",
+      "dusunur_adi": "Mevlânâ",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "kucuk-adim"
+        "kabul"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Tao Te Ching'in 63. bölümü, zor işin daha kolayken, büyük işin daha küçükken ele alınmasını öğütler. Bilge büyük işe girişmez gibi görünür ama büyüğü küçük parçalarla başarır.",
-      "atif": {
-        "eser": "Tao Te Ching",
-        "birim": "bölüm",
-        "no": 63,
-        "ana_imge": "zoru kolayken, büyüğü küçükken ele al"
-      },
+      "kaynak_metin": "Mesnevi'de insanın bedeni bir misafirhaneye benzetilir: Her sabah yeni bir konuk gelir; bir sevinç, bir keder, bir düşünce. Hepsini güler yüzle karşılamak öğütlenir, çünkü her biri öte taraftan gelen bir konuktur.",
+      "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."

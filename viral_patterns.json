@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-25T02:16:56Z",
+  "uretim": "2026-12-25T17:15:34Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 883.8181818181819,
+    "ortalama_izlenme": 884.0,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 381,
-    "ortalama_izlenme": 137.42257217847768,
+    "video_sayisi": 382,
+    "ortalama_izlenme": 137.8089005235602,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -192,11 +192,11 @@
       ],
       [
         "lao",
-        25
+        26
       ],
       [
         "tzu",
-        25
+        26
       ],
       [
         "içsel",
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        381
+        382
       ],
       [
         "felsefe",
-        344
+        345
       ],
       [
         "farkındalık",
-        341
+        342
       ],
       [
         "spiritüellik",
-        303
+        304
       ],
       [
         "ruhsalgelişim",
-        296
+        297
       ],
       [
         "türkçe",
-        207
+        208
       ],
       [
         "içselyolculuk",
-        154
+        155
       ],
       [
         "içsel yolculuk",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        64
+        65
       ],
       [
         "carl jung",
@@ -316,7 +316,7 @@
   "dip": {
     "video_sayisi": 194,
     "ortalama_izlenme": 27.11340206185567,
-    "ortalama_baslik_uzunluk": 62.1,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -332,11 +332,11 @@
       ],
       [
         "lao",
-        21
+        20
       ],
       [
         "tzu",
-        21
+        20
       ],
       [
         "zihnin",
@@ -379,11 +379,11 @@
         11
       ],
       [
-        "sessiz",
-        10
+        "mevlânâ",
+        11
       ],
       [
-        "mevlânâ",
+        "sessiz",
         10
       ],
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        192
       ],
       [
         "farkındalık",
-        175
+        174
       ],
       [
         "felsefe",
-        172
+        171
       ],
       [
         "ruhsalgelişim",
-        168
-      ],
-      [
-        "spiritüellik",
         167
       ],
       [
+        "spiritüellik",
+        166
+      ],
+      [
         "türkçe",
-        114
+        113
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        53
       ],
       [
         "zihin",
@@ -486,10 +486,6 @@
       "adet": 5,
       "medyan_izlenme": 44.0
     },
-    "liste": {
-      "adet": 2,
-      "medyan_izlenme": 311.5
-    },
     "soru": {
       "adet": 2,
       "medyan_izlenme": 547.0
@@ -497,6 +493,10 @@
     "olunca": {
       "adet": 2,
       "medyan_izlenme": 142.5
+    },
+    "liste": {
+      "adet": 1,
+      "medyan_izlenme": 47.0
     },
     "kissa": {
       "adet": 1,
@@ -548,10 +548,6 @@
       "adet": 4,
       "medyan_izlenme": 868.0
     },
-    "attar": {
-      "adet": 3,
-      "medyan_izlenme": 137.0
-    },
     "epiktetos": {
       "adet": 2,
       "medyan_izlenme": 85.5
@@ -559,6 +555,10 @@
     "niyazi-misri": {
       "adet": 2,
       "medyan_izlenme": 88.0
+    },
+    "attar": {
+      "adet": 2,
+      "medyan_izlenme": 92.0
     },
     "x-ibn-ataullah-el-iskenderi": {
       "adet": 2,
@@ -574,7 +574,7 @@
     },
     "kuseyri": {
       "adet": 1,
-      "medyan_izlenme": 132.0
+      "medyan_izlenme": 133.0
     },
     "x-svapna": {
       "adet": 1,
@@ -634,11 +634,11 @@
     },
     "gibran": {
       "adet": 1,
-      "medyan_izlenme": 979.0
+      "medyan_izlenme": 981.0
     },
     "haci-bektas": {
       "adet": 1,
-      "medyan_izlenme": 120.0
+      "medyan_izlenme": 121.0
     },
     "festinger": {
       "adet": 1,
@@ -650,7 +650,7 @@
     }
   },
   "genel_medyan_izlenme": 84.0,
-  "istatistik_video_sayisi": 194,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

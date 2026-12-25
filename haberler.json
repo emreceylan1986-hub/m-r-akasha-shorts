@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-25T19:11:01.652905+00:00",
+  "uretim_zamani": "2026-12-25T20:10:49.926446+00:00",
   "haberler": [
     {
-      "baslik": "Sevgi şikâyet tutmaz (Mucizeler Kursu)",
-      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "baslik": "İş ne çok kolay ne çok zor olduğunda zihnine ne olur?",
+      "url": "https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9F_(psikoloji)",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "acim-sikayet",
-      "dusunur": "acim",
-      "dusunur_adi": "Mucizeler Kursu",
-      "gelenek": "modern",
+      "anahtar": "csik-akis",
+      "dusunur": "csikszentmihalyi",
+      "dusunur_adi": "Mihaly Csikszentmihalyi",
+      "gelenek": "psikoloji",
       "temalar": [
-        "kirginlik"
+        "dikkat"
       ],
-      "baslik_kalibi": "sonda",
-      "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Sevgi şikâyet tutmaz.",
+      "baslik_kalibi": "olunca",
+      "kaynak_metin": "Psikolog Mihaly Csikszentmihalyi 'akış' adını verdiği hâli tanımladı: Kişi, becerisine denk bir zorlukla uğraşırken kendini işe öyle kaptırır ki zamanın nasıl geçtiğini fark etmez.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

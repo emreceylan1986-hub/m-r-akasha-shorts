@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 704,
-  "guncelleme": "2026-12-25T19:12:14Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 705,
+  "guncelleme": "2026-12-25T20:11:44Z",
   "son_acilislar": [
-    "Elindeki o kırık bardağa bakıyorsun.",
     "Gelecek korkusuyla nefesini tüketiyorsun.",
     "Biri senden farklı konuşunca hemen öfkeleniyorsun.",
     "Arama ihtiyacın ne zaman bitecek?",
@@ -23,10 +22,10 @@
     "On güzel sözü hemen unuttun.",
     "O masa yine sana bakıyor.",
     "İçindeki o sıkıntıdan neden kaçıyorsun?",
-    "Haklılığını korumak sevgiyi öldürür."
+    "Haklılığını korumak sevgiyi öldürür.",
+    "Gözlerin ekrandan bir an kaymıyor."
   ],
   "son_kapanislar": [
-    "Bugün o yaraya kızmak yerine, onun seni kim yaptığına sakince bakabilirsin.",
     "Bu sessiz farkındalık için Aydınlanmanın Doruk Noktası kanalına abone olabilirsin.",
     "Kalbin sadece sana benzeyenlere mi açık, yoksa her kervana durak olabiliyor mu?",
     "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır.",
@@ -45,6 +44,7 @@
     "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Zor olanı henüz kolayken yapmayı seçecek misin, yoksa o yükün altında ezilmeyi mi?",
     "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
-    "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?"
+    "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
+    "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak."
   ]
 }

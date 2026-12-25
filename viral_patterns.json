@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-25T19:16:12Z",
+  "uretim": "2026-12-25T20:17:45Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 382,
-    "ortalama_izlenme": 137.78534031413614,
+    "video_sayisi": 383,
+    "ortalama_izlenme": 137.6710182767624,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -223,11 +223,11 @@
         16
       ],
       [
-        "çakra",
-        13
+        "mevlânâ",
+        14
       ],
       [
-        "mevlânâ",
+        "çakra",
         13
       ],
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        382
+        383
       ],
       [
         "felsefe",
-        345
+        346
       ],
       [
         "farkındalık",
-        342
+        343
       ],
       [
         "spiritüellik",
-        304
+        305
       ],
       [
         "ruhsalgelişim",
-        297
+        298
       ],
       [
         "türkçe",
-        208
+        209
       ],
       [
         "içselyolculuk",
-        155
+        156
       ],
       [
         "içsel yolculuk",
@@ -282,19 +282,19 @@
       ],
       [
         "tasavvuf",
-        74
+        75
       ],
       [
         "bireyleşme",
         72
       ],
       [
-        "gölge",
+        "psikoloji",
         66
       ],
       [
-        "psikoloji",
-        65
+        "gölge",
+        66
       ],
       [
         "carl jung",
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.205128205128204,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.11340206185567,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -379,11 +379,11 @@
         11
       ],
       [
-        "mevlânâ",
-        11
+        "sessiz",
+        10
       ],
       [
-        "sessiz",
+        "mevlânâ",
         10
       ],
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        169
-      ],
-      [
-        "spiritüellik",
         168
       ],
       [
+        "spiritüellik",
+        167
+      ],
+      [
         "türkçe",
-        115
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        54
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -494,13 +494,13 @@
       "adet": 2,
       "medyan_izlenme": 142.5
     },
+    "kissa": {
+      "adet": 2,
+      "medyan_izlenme": 94.5
+    },
     "liste": {
       "adet": 1,
       "medyan_izlenme": 47.0
-    },
-    "kissa": {
-      "adet": 1,
-      "medyan_izlenme": 67.0
     },
     "sonda": {
       "adet": 1,
@@ -649,8 +649,8 @@
       "medyan_izlenme": 122.0
     }
   },
-  "genel_medyan_izlenme": 83.5,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 84.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

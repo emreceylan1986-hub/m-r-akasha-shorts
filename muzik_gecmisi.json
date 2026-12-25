@@ -119,15 +119,6 @@
    "t": "2026-12-24T21:55:42+00:00"
   },
   {
-   "id": "jamendo:1705713",
-   "ad": "Blissful Sky",
-   "sanatci": "AudioSphere",
-   "lisans": "http://creativecommons.org/licenses/by/3.0/",
-   "url": "https://www.jamendo.com/track/1705713",
-   "arama": "spiritual ambient",
-   "t": "2026-12-25T02:15:28+00:00"
-  },
-  {
    "id": "jamendo:2337269",
    "ad": "Royalty Free Piano - Stratosphere",
    "sanatci": "Matthew C. Wright",
@@ -144,6 +135,15 @@
    "url": "https://www.jamendo.com/track/2337264",
    "arama": "soft pads",
    "t": "2026-12-25T19:15:38+00:00"
+  },
+  {
+   "id": "jamendo:1705713",
+   "ad": "Blissful Sky",
+   "sanatci": "AudioSphere",
+   "lisans": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://www.jamendo.com/track/1705713",
+   "arama": "yoga ambient",
+   "t": "2026-12-25T20:17:18+00:00"
   }
  ]
 }

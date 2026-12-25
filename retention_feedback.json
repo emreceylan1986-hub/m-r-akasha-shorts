@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-25T17:15:35+00:00",
+  "uretim": "2026-12-25T19:16:12+00:00",
   "video_analizi": {
     "bTa8hULT0nk": {
       "veri_nokta": 100,
@@ -248,48 +248,17 @@
           "saniye_yaklasik": 8.8
         }
       ]
-    },
-    "Mxw8SUQpps4": {
-      "veri_nokta": 100,
-      "ilk_5sn_watch": 1.509,
-      "son_5sn_watch": 0.53,
-      "top_3_drop": [
-        {
-          "ratio_baslangic": 0.15,
-          "ratio_son": 0.16,
-          "watch_baslangic": 1.279,
-          "watch_son": 1.212,
-          "drop": 0.067,
-          "saniye_yaklasik": 5.6
-        },
-        {
-          "ratio_baslangic": 0.12,
-          "ratio_son": 0.13,
-          "watch_baslangic": 1.426,
-          "watch_son": 1.362,
-          "drop": 0.065,
-          "saniye_yaklasik": 4.5
-        },
-        {
-          "ratio_baslangic": 0.16,
-          "ratio_son": 0.17,
-          "watch_baslangic": 1.212,
-          "watch_son": 1.16,
-          "drop": 0.052,
-          "saniye_yaklasik": 6.0
-        }
-      ]
     }
   },
   "ortalama_drop_noktalari": {
     "en_sik_kayb_saniyeleri": [
       [
         4,
-        15
+        13
       ],
       [
         6,
-        7
+        6
       ],
       [
         2,
@@ -304,8 +273,8 @@
         1
       ]
     ],
-    "toplam_video": 9
+    "toplam_video": 8
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (15 video), 6-8. sn (7 video), 2-4. sn (2 video), 8-10. sn (2 video), 0-2. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (13 video), 6-8. sn (6 video), 2-4. sn (2 video), 8-10. sn (2 video), 0-2. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

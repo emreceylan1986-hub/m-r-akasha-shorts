@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-25T17:15:34Z",
+  "uretim": "2026-12-25T19:16:12Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 382,
-    "ortalama_izlenme": 137.8089005235602,
+    "ortalama_izlenme": 137.78534031413614,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -314,20 +314,20 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.11340206185567,
-    "ortalama_baslik_uzunluk": 62.2,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.205128205128204,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
-        36
-      ],
-      [
-        "felsefesinde",
-        33
+        37
       ],
       [
         "kursu",
+        34
+      ],
+      [
+        "felsefesinde",
         33
       ],
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        192
+        194
       ],
       [
         "farkındalık",
-        174
+        176
       ],
       [
         "felsefe",
-        171
+        173
       ],
       [
         "ruhsalgelişim",
-        167
+        169
       ],
       [
         "spiritüellik",
-        166
+        168
       ],
       [
         "türkçe",
-        113
+        115
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        53
+        55
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        45
+        46
       ],
       [
         "sufi",
@@ -450,7 +450,7 @@
       ],
       [
         "mucizeler kursu",
-        23
+        24
       ],
       [
         "mucizelerkursu",
@@ -475,8 +475,8 @@
       "medyan_izlenme": 87.0
     },
     "duz": {
-      "adet": 26,
-      "medyan_izlenme": 78.0
+      "adet": 25,
+      "medyan_izlenme": 77.0
     },
     "seslenme": {
       "adet": 23,
@@ -533,8 +533,8 @@
       "medyan_izlenme": 55.0
     },
     "ibn-arabi": {
-      "adet": 7,
-      "medyan_izlenme": 114.0
+      "adet": 6,
+      "medyan_izlenme": 102.0
     },
     "suhreverdi": {
       "adet": 5,
@@ -649,8 +649,8 @@
       "medyan_izlenme": 122.0
     }
   },
-  "genel_medyan_izlenme": 84.0,
-  "istatistik_video_sayisi": 193,
+  "genel_medyan_izlenme": 83.5,
+  "istatistik_video_sayisi": 192,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

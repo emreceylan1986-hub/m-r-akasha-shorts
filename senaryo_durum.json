@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
-  "yukleme_sayisi": 703,
-  "guncelleme": "2026-12-25T17:12:26Z",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
+  "yukleme_sayisi": 704,
+  "guncelleme": "2026-12-25T19:12:14Z",
   "son_acilislar": [
-    "Başkasının hayatını yaşamak seni yoruyor.",
     "Elindeki o kırık bardağa bakıyorsun.",
     "Gelecek korkusuyla nefesini tüketiyorsun.",
     "Biri senden farklı konuşunca hemen öfkeleniyorsun.",
@@ -23,10 +22,10 @@
     "Çay bardağın elinde öylece kaldın.",
     "On güzel sözü hemen unuttun.",
     "O masa yine sana bakıyor.",
-    "İçindeki o sıkıntıdan neden kaçıyorsun?"
+    "İçindeki o sıkıntıdan neden kaçıyorsun?",
+    "Haklılığını korumak sevgiyi öldürür."
   ],
   "son_kapanislar": [
-    "Şimdi kendi eksik yoluna mı döneceksin, yoksa başkasının kusursuz taklidi mi kalacaksın?",
     "Bugün o yaraya kızmak yerine, onun seni kim yaptığına sakince bakabilirsin.",
     "Bu sessiz farkındalık için Aydınlanmanın Doruk Noktası kanalına abone olabilirsin.",
     "Kalbin sadece sana benzeyenlere mi açık, yoksa her kervana durak olabiliyor mu?",
@@ -45,6 +44,7 @@
     "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak.",
     "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Zor olanı henüz kolayken yapmayı seçecek misin, yoksa o yükün altında ezilmeyi mi?",
-    "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et."
+    "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
+    "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?"
   ]
 }

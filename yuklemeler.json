@@ -18899,5 +18899,47 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Royalty Free Piano - Stratosphere” — Matthew C. Wright · https://www.jamendo.com/track/2337269 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-25T19:16:08",
+    "video_id": "rxI5skGI3fY",
+    "title": "Sevgi şikâyet tutmaz (Mucizeler Kursu)",
+    "tags": [
+      "mucizeler kursu",
+      "felsefe",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261225_191103.mp4",
+    "boyut_mb": 24.15,
+    "watch_url": "https://youtu.be/rxI5skGI3fY",
+    "studio_url": "https://studio.youtube.com/video/rxI5skGI3fY/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "sonda",
+    "istenen_kalip": "sonda",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Sevgi şikâyet tutmaz.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 38.232,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Nostalgic Piano - Leaf in the Wind” — Matthew C. Wright · https://www.jamendo.com/track/2337264 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

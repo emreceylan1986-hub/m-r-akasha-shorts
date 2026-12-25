@@ -1,23 +1,28 @@
 {
-  "uretim_zamani": "2026-12-24T21:51:22.758565+00:00",
+  "uretim_zamani": "2026-12-25T02:12:18.652634+00:00",
   "haberler": [
     {
-      "baslik": "On övgüyü unutup tek eleştiriyi neden hatırlıyorsun?",
-      "url": "https://tr.wikipedia.org/wiki/Roy_Baumeister",
+      "baslik": "Lao Tzu'ya göre ertelediğin iş neden her gün biraz daha büyüyor?",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "baumeister-kotu-guclu",
-      "dusunur": "baumeister",
-      "dusunur_adi": "Roy Baumeister",
-      "gelenek": "psikoloji",
+      "anahtar": "tao-zor-kolayken",
+      "dusunur": "lao-tzu",
+      "dusunur_adi": "Lao Tzu",
+      "gelenek": "dogu",
       "temalar": [
-        "elestiri"
+        "kucuk-adim"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Roy Baumeister ve arkadaşlarının 2001 tarihli 'Kötü, iyiden güçlüdür' başlıklı derlemesi şunu ortaya koyar: Olumsuz olaylar, sözler ve duygular zihinde olumlu olanlardan daha güçlü ve kalıcı iz bırakır.",
-      "atif": null,
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Tao Te Ching'in 63. bölümü, zor işin daha kolayken, büyük işin daha küçükken ele alınmasını öğütler. Bilge büyük işe girişmez gibi görünür ama büyüğü küçük parçalarla başarır.",
+      "atif": {
+        "eser": "Tao Te Ching",
+        "birim": "bölüm",
+        "no": 63,
+        "ana_imge": "zoru kolayken, büyüğü küçükken ele al"
+      },
       "url_dogrulandi": true,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."

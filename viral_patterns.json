@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-24T21:56:30Z",
+  "uretim": "2026-12-25T02:16:56Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 380,
-    "ortalama_izlenme": 137.56578947368422,
+    "video_sayisi": 381,
+    "ortalama_izlenme": 137.42257217847768,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        380
+        381
       ],
       [
         "felsefe",
-        343
+        344
       ],
       [
         "farkındalık",
-        340
+        341
       ],
       [
         "spiritüellik",
-        302
+        303
       ],
       [
         "ruhsalgelişim",
-        295
+        296
       ],
       [
         "türkçe",
-        206
+        207
       ],
       [
         "içselyolculuk",
-        153
+        154
       ],
       [
         "içsel yolculuk",
@@ -294,7 +294,7 @@
       ],
       [
         "psikoloji",
-        63
+        64
       ],
       [
         "carl jung",
@@ -315,7 +315,7 @@
   },
   "dip": {
     "video_sayisi": 194,
-    "ortalama_izlenme": 27.335051546391753,
+    "ortalama_izlenme": 27.11340206185567,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -332,11 +332,11 @@
       ],
       [
         "lao",
-        20
+        21
       ],
       [
         "tzu",
-        20
+        21
       ],
       [
         "zihnin",
@@ -472,11 +472,11 @@
   "kalip_istatistik": {
     "gore": {
       "adet": 132,
-      "medyan_izlenme": 86.5
+      "medyan_izlenme": 87.0
     },
     "duz": {
-      "adet": 27,
-      "medyan_izlenme": 77.0
+      "adet": 26,
+      "medyan_izlenme": 78.0
     },
     "seslenme": {
       "adet": 23,
@@ -495,8 +495,8 @@
       "medyan_izlenme": 547.0
     },
     "olunca": {
-      "adet": 1,
-      "medyan_izlenme": 216.0
+      "adet": 2,
+      "medyan_izlenme": 142.5
     },
     "kissa": {
       "adet": 1,
@@ -516,13 +516,13 @@
       "adet": 27,
       "medyan_izlenme": 109.0
     },
-    "acim": {
-      "adet": 22,
-      "medyan_izlenme": 48.0
-    },
     "cakra": {
       "adet": 22,
       "medyan_izlenme": 123.0
+    },
+    "acim": {
+      "adet": 21,
+      "medyan_izlenme": 46.0
     },
     "mevlana": {
       "adet": 16,
@@ -606,7 +606,7 @@
     },
     "gestalt": {
       "adet": 1,
-      "medyan_izlenme": 85.0
+      "medyan_izlenme": 86.0
     },
     "leibniz": {
       "adet": 1,
@@ -642,7 +642,7 @@
     },
     "festinger": {
       "adet": 1,
-      "medyan_izlenme": 182.0
+      "medyan_izlenme": 183.0
     },
     "dostoyevski": {
       "adet": 1,

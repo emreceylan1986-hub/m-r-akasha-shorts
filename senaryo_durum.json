@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 701,
-  "guncelleme": "2026-12-24T21:51:41Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 702,
+  "guncelleme": "2026-12-25T02:13:07Z",
   "son_acilislar": [
-    "Yanlış yaptığını çok iyi biliyorsun.",
     "Kimden kaçıyorsun böyle?",
     "Başkasının hayatını yaşamak seni yoruyor.",
     "Elindeki o kırık bardağa bakıyorsun.",
@@ -23,10 +22,10 @@
     "Neden hep dışarıyı çözmeye çalışıyorsun?",
     "Her yeni eşyayla özgürleşeceğini sanıyorsun.",
     "Çay bardağın elinde öylece kaldın.",
-    "On güzel sözü hemen unuttun."
+    "On güzel sözü hemen unuttun.",
+    "O masa yine sana bakıyor."
   ],
   "son_kapanislar": [
-    "Gerçeği eğip bükmek yerine, o acı gerçekle kalmayı seçebilir misin?",
     "Dünyanın o ağır yükü sadece senin omuzlarında duruyor.",
     "Şimdi kendi eksik yoluna mı döneceksin, yoksa başkasının kusursuz taklidi mi kalacaksın?",
     "Bugün o yaraya kızmak yerine, onun seni kim yaptığına sakince bakabilirsin.",
@@ -45,6 +44,7 @@
     "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor.",
     "Hayatı eşyalarınla mı tanımlıyorsun, yoksa yaşayarak mı var oluyorsun?",
     "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak.",
-    "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et."
+    "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et.",
+    "Zor olanı henüz kolayken yapmayı seçecek misin, yoksa o yükün altında ezilmeyi mi?"
   ]
 }

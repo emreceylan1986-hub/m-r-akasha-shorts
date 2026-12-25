@@ -18811,5 +18811,48 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Beautiful Royalty Free Piano - November Sunrise” — Matthew C. Wright · https://www.jamendo.com/track/2337257 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-25T02:16:52",
+    "video_id": "u7SIso-9lR0",
+    "title": "Lao Tzu'ya göre ertelediğin iş neden her gün biraz daha büyüyor?",
+    "tags": [
+      "lao tzu",
+      "doğu felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261225_021219.mp4",
+    "boyut_mb": 14.66,
+    "watch_url": "https://youtu.be/u7SIso-9lR0",
+    "studio_url": "https://studio.youtube.com/video/u7SIso-9lR0/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Tao Te Ching'in 63. bölümü, zor işin daha kolayken, büyük işin daha küçükken ele alınmasını öğütler. Bilge büyük işe girişmez gibi görünür ama büyüğü küçük parçalarla başarır.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 26.712,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

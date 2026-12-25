@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-25T20:10:49.926446+00:00",
+  "uretim_zamani": "2026-12-25T21:10:53.849999+00:00",
   "haberler": [
     {
-      "baslik": "İş ne çok kolay ne çok zor olduğunda zihnine ne olur?",
-      "url": "https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9F_(psikoloji)",
+      "baslik": "Kusursuz olmak zorunda değilsin; yeterince iyi olman yeter sana",
+      "url": "https://tr.wikipedia.org/wiki/Donald_Winnicott",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "csik-akis",
-      "dusunur": "csikszentmihalyi",
-      "dusunur_adi": "Mihaly Csikszentmihalyi",
+      "anahtar": "winnicott-yeterince-iyi",
+      "dusunur": "winnicott",
+      "dusunur_adi": "Winnicott",
       "gelenek": "psikoloji",
       "temalar": [
-        "dikkat"
+        "mukemmeliyet"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Psikolog Mihaly Csikszentmihalyi 'akış' adını verdiği hâli tanımladı: Kişi, becerisine denk bir zorlukla uğraşırken kendini işe öyle kaptırır ki zamanın nasıl geçtiğini fark etmez.",
+      "baslik_kalibi": "seslenme",
+      "kaynak_metin": "Çocuk hekimi ve psikanalist Donald Winnicott 'yeterince iyi anne' kavramını ortaya attı: Çocuğun sağlıklı gelişimi için kusursuz bir bakım değil, yeterince iyi bir bakım gerekir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

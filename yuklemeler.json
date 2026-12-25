@@ -18941,5 +18941,47 @@
       "iskelet": "yanlis-inanc"
     },
     "muzik_atfi": "🎵 Müzik: “Nostalgic Piano - Leaf in the Wind” — Matthew C. Wright · https://www.jamendo.com/track/2337264 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-25T21:16:39",
+    "video_id": "CNHl08kWA-4",
+    "title": "Kusursuz olmak zorunda değilsin; yeterince iyi olman yeter sana",
+    "tags": [
+      "winnicott",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261225_211054.mp4",
+    "boyut_mb": 15.23,
+    "watch_url": "https://youtu.be/CNHl08kWA-4",
+    "studio_url": "https://studio.youtube.com/video/CNHl08kWA-4/edit",
+    "denetim_notu": "REDDED: Senaryonun sonunda izleyici başka bir kanala ('Aydınlanmanın Doruk Noktası') yönlendirilerek marka tutarlılığı bozulmuş ve kaynak metinde yer almayan ifadeler eklenmiştir. (risk: marka)",
+    "denetim_karari": "REDDED",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "seslenme",
+    "istenen_kalip": "seslenme",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Çocuk hekimi ve psikanalist Donald Winnicott 'yeterince iyi anne' kavramını ortaya attı: Çocuğun sağlıklı gelişimi için kusursuz bir bakım değil, yeterince iyi bir bakım gerekir.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 32.16,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

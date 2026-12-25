@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-25T20:17:45Z",
+  "uretim": "2026-12-25T21:16:41Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 383,
-    "ortalama_izlenme": 137.6710182767624,
+    "video_sayisi": 384,
+    "ortalama_izlenme": 137.55729166666666,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -176,11 +176,11 @@
       ],
       [
         "mucizeler",
-        31
+        32
       ],
       [
         "kursu",
-        31
+        32
       ],
       [
         "ruhun",
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        383
+        384
       ],
       [
         "felsefe",
-        346
+        347
       ],
       [
         "farkındalık",
-        343
+        344
       ],
       [
         "spiritüellik",
-        305
+        306
       ],
       [
         "ruhsalgelişim",
-        298
+        299
       ],
       [
         "türkçe",
-        209
+        210
       ],
       [
         "içselyolculuk",
-        156
+        157
       ],
       [
         "içsel yolculuk",
@@ -290,7 +290,7 @@
       ],
       [
         "psikoloji",
-        66
+        67
       ],
       [
         "gölge",
@@ -314,20 +314,20 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.11340206185567,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 193,
+    "ortalama_izlenme": 27.253886010362695,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "mucizeler",
-        37
-      ],
-      [
-        "kursu",
-        34
+        36
       ],
       [
         "felsefesinde",
+        33
+      ],
+      [
+        "kursu",
         33
       ],
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        192
       ],
       [
         "farkındalık",
-        175
+        174
       ],
       [
         "felsefe",
-        172
+        171
       ],
       [
         "ruhsalgelişim",
-        168
-      ],
-      [
-        "spiritüellik",
         167
       ],
       [
+        "spiritüellik",
+        166
+      ],
+      [
         "türkçe",
-        114
+        113
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        53
       ],
       [
         "zihin",
@@ -450,7 +450,7 @@
       ],
       [
         "mucizeler kursu",
-        24
+        23
       ],
       [
         "mucizelerkursu",

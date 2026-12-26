@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
-  "yukleme_sayisi": 707,
-  "guncelleme": "2026-12-26T17:12:58Z",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
+  "yukleme_sayisi": 708,
+  "guncelleme": "2026-12-26T19:11:41Z",
   "son_acilislar": [
-    "Zamanı sürekli gelecekte arıyorsun.",
     "Yanlışını hemen anladın.",
     "Yine denemeyi korkarak erteliyorsun.",
     "Elinde hep bir hesap var.",
@@ -23,10 +22,10 @@
     "Gözlerin ekrandan bir an kaymıyor.",
     "Her şeyi mükemmel yapmaya çalışıyorsun.",
     "Kahveni yudumlarken bir an durdun.",
-    "Yabancının gözyaşı neden canını yakar?"
+    "Yabancının gözyaşı neden canını yakar?",
+    "Her duyduğuna hemen inanıyorsun."
   ],
   "son_kapanislar": [
-    "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?",
     "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin.",
     "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin.",
     "Bugün birini hiçbir karşılık beklemeden sevebilir misin?",
@@ -45,6 +44,7 @@
     "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
     "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
-    "Derdi duyan kalp canlıdır."
+    "Derdi duyan kalp canlıdır.",
+    "Ezberlerinle yaşamaya devam mı edeceksin, yoksa kendi deneyimine mi güveneceksin?"
   ]
 }

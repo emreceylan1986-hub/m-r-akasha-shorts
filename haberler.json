@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-26T17:11:00.932729+00:00",
+  "uretim_zamani": "2026-12-26T19:10:58.162594+00:00",
   "haberler": [
     {
-      "baslik": "Tanımadığın birinin acısı sana neden dokunuyor?",
-      "url": "https://tr.wikipedia.org/wiki/Sad%C3%AE-i_%C5%9E%C3%AEr%C3%A2z%C3%AE",
+      "baslik": "Buda'ya göre bir öğreti, kendin sınamadan kabul edilmez",
+      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "sadi-uzuvlar",
-      "dusunur": "sadi",
-      "dusunur_adi": "Sa'dî-i Şîrâzî",
-      "gelenek": "tasavvuf",
+      "anahtar": "buda-kalama",
+      "dusunur": "buda",
+      "dusunur_adi": "Buda",
+      "gelenek": "dogu",
       "temalar": [
-        "merhamet"
+        "sorgulama"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Sa'dî'nin Gülistan'ındaki ünlü dizeler: Âdemoğulları bir bedenin uzuvları gibidir, çünkü aynı özden yaratılmışlardır. Bir uzuv acı çekerse öbürleri de rahat edemez. Başkasının derdine aldırmayana insan denmez.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Kalama Sutta'da Buda, Kalama halkına bir öğretiyi yalnızca gelenek olduğu, söylenti olduğu, bir metinde yazdığı ya da öğretmen saygın olduğu için kabul etmemelerini söyler. Ölçü, öğretinin kişide ve başkalarında zarara mı iyiliğe mi yol açtığını kendileri görmeleridir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

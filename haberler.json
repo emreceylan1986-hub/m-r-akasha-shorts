@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-26T19:10:58.162594+00:00",
+  "uretim_zamani": "2026-12-26T20:11:04.557632+00:00",
   "haberler": [
     {
-      "baslik": "Buda'ya göre bir öğreti, kendin sınamadan kabul edilmez",
-      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+      "baslik": "Carl Rogers'a göre sevilmek için hep bir şart mı yerine getirmen gerekiyordu?",
+      "url": "https://tr.wikipedia.org/wiki/Carl_Rogers",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "buda-kalama",
-      "dusunur": "buda",
-      "dusunur_adi": "Buda",
-      "gelenek": "dogu",
+      "anahtar": "rogers-kosulsuz-kabul",
+      "dusunur": "rogers",
+      "dusunur_adi": "Carl Rogers",
+      "gelenek": "psikoloji",
       "temalar": [
-        "sorgulama"
+        "deger"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Kalama Sutta'da Buda, Kalama halkına bir öğretiyi yalnızca gelenek olduğu, söylenti olduğu, bir metinde yazdığı ya da öğretmen saygın olduğu için kabul etmemelerini söyler. Ölçü, öğretinin kişide ve başkalarında zarara mı iyiliğe mi yol açtığını kendileri görmeleridir.",
+      "kaynak_metin": "Carl Rogers'ın danışan merkezli yaklaşımında koşulsuz olumlu saygı, kişiyi düşünce ve duygularından bağımsız olarak değerli kabul etmek demektir. Rogers, insanın en çok böyle bir kabul ortamında değiştiğini savunur.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

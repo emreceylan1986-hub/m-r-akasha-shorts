@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-26T19:16:42Z",
+  "uretim": "2026-12-26T20:18:45Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.25,
+    "ortalama_izlenme": 884.3181818181819,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 385,
-    "ortalama_izlenme": 138.2961038961039,
+    "video_sayisi": 386,
+    "ortalama_izlenme": 138.22279792746113,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        385
+        386
       ],
       [
         "felsefe",
-        348
+        349
       ],
       [
         "farkındalık",
-        345
+        346
       ],
       [
         "spiritüellik",
-        307
+        308
       ],
       [
         "ruhsalgelişim",
-        300
+        301
       ],
       [
         "türkçe",
-        211
+        212
       ],
       [
         "içselyolculuk",
-        158
+        159
       ],
       [
         "içsel yolculuk",
@@ -282,7 +282,7 @@
       ],
       [
         "tasavvuf",
-        75
+        76
       ],
       [
         "bireyleşme",
@@ -290,7 +290,7 @@
       ],
       [
         "psikoloji",
-        68
+        69
       ],
       [
         "gölge",
@@ -315,8 +315,8 @@
   },
   "dip": {
     "video_sayisi": 194,
-    "ortalama_izlenme": 27.371134020618555,
-    "ortalama_baslik_uzunluk": 62.0,
+    "ortalama_izlenme": 27.15463917525773,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -344,7 +344,7 @@
       ],
       [
         "carl",
-        15
+        16
       ],
       [
         "jung",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -471,16 +471,16 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 133,
-      "medyan_izlenme": 86.0
-    },
-    "duz": {
-      "adet": 24,
-      "medyan_izlenme": 78.0
+      "adet": 134,
+      "medyan_izlenme": 87.0
     },
     "seslenme": {
       "adet": 23,
       "medyan_izlenme": 91.0
+    },
+    "duz": {
+      "adet": 23,
+      "medyan_izlenme": 77.0
     },
     "tanim": {
       "adet": 5,
@@ -500,7 +500,7 @@
     },
     "sonda": {
       "adet": 2,
-      "medyan_izlenme": 90.0
+      "medyan_izlenme": 92.0
     },
     "liste": {
       "adet": 1,
@@ -517,8 +517,8 @@
       "medyan_izlenme": 109.0
     },
     "cakra": {
-      "adet": 22,
-      "medyan_izlenme": 123.0
+      "adet": 21,
+      "medyan_izlenme": 122.0
     },
     "acim": {
       "adet": 21,
@@ -566,7 +566,7 @@
     },
     "gibran": {
       "adet": 2,
-      "medyan_izlenme": 519.5
+      "medyan_izlenme": 521.5
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -654,7 +654,11 @@
     },
     "pascal": {
       "adet": 1,
-      "medyan_izlenme": 67.0
+      "medyan_izlenme": 69.0
+    },
+    "fromm": {
+      "adet": 1,
+      "medyan_izlenme": 95.0
     }
   },
   "genel_medyan_izlenme": 83.5,

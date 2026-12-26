@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
-  "yukleme_sayisi": 708,
-  "guncelleme": "2026-12-26T20:12:36Z",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
+  "yukleme_sayisi": 709,
+  "guncelleme": "2026-12-26T21:11:36Z",
   "son_acilislar": [
-    "Yine denemeyi korkarak erteliyorsun.",
     "Elinde hep bir hesap var.",
     "Reddedilmekten bu kadar mı korkuyorsun?",
     "Sözcüklerle hakikati bulamazsın.",
@@ -23,10 +22,10 @@
     "Kahveni yudumlarken bir an durdun.",
     "Yabancının gözyaşı neden canını yakar?",
     "Her duyduğuna hemen inanıyorsun.",
-    "Yine birini memnun etmeye çalışıyorsun."
+    "Yine birini memnun etmeye çalışıyorsun.",
+    "İçinde sürekli bir savaş var."
   ],
   "son_kapanislar": [
-    "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin.",
     "Bugün birini hiçbir karşılık beklemeden sevebilir misin?",
     "Asıl özgürlük, kimseden onay beklemeden hayatın getirdiği her reddedilmeyi sakince kucaklayabilmektir.",
     "İşareti okumayı bırakıp gökyüzüne bakacak mısın, yoksa parmağı seyretmeye devam mı edeceksin?",
@@ -45,6 +44,7 @@
     "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
     "Derdi duyan kalp canlıdır.",
     "Ezberlerinle yaşamaya devam mı edeceksin, yoksa kendi deneyimine mi güveneceksin?",
-    "Bugün sadece nefes al ve hiçbir koşula sığınmadan sadece var ol."
+    "Bugün sadece nefes al ve hiçbir koşula sığınmadan sadece var ol.",
+    "Özgürleşmek için Aydınlanmanın Doruk Noktası kanalına abone ol."
   ]
 }

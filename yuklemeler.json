@@ -19115,5 +19115,48 @@
       "iskelet": "mini-sahne"
     },
     "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-26T21:16:06",
+    "video_id": "tCdWnehu5lY",
+    "title": "Platon'a göre içindeki iki at farklı yönlere çekiyorsa dizgin kimde?",
+    "tags": [
+      "platon",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261226_211105.mp4",
+    "boyut_mb": 18.76,
+    "watch_url": "https://youtu.be/tCdWnehu5lY",
+    "studio_url": "https://studio.youtube.com/video/tCdWnehu5lY/edit",
+    "denetim_notu": "REDDED: Senaryonun sonundaki 'Aydınlanmanın Doruk Noktası' kanalına yönlendirme ifadesi, Akasha markasının kimliği ve kanal yönlendirmeleri ile çelişmekte ve marka tutarsızlığı yaratmaktadır. (risk: marka)",
+    "denetim_karari": "REDDED",
+    "hook_skor": 8,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Platon, Phaidros diyaloğunda ruhu iki kanatlı atın çektiği bir arabaya benzetir: atlardan biri soylu ve uysal, öteki dik başlı ve azgındır; arabacı ikisini birlikte yönetmeye çalışır.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 27.6,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

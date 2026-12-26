@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-26T20:18:45Z",
+  "uretim": "2026-12-26T21:16:09Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.3181818181819,
+    "ortalama_izlenme": 884.25,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 386,
-    "ortalama_izlenme": 138.22279792746113,
+    "ortalama_izlenme": 138.29533678756476,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -500,7 +500,7 @@
     },
     "sonda": {
       "adet": 2,
-      "medyan_izlenme": 92.0
+      "medyan_izlenme": 92.5
     },
     "liste": {
       "adet": 1,
@@ -566,7 +566,7 @@
     },
     "gibran": {
       "adet": 2,
-      "medyan_izlenme": 521.5
+      "medyan_izlenme": 522.0
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -654,7 +654,7 @@
     },
     "pascal": {
       "adet": 1,
-      "medyan_izlenme": 69.0
+      "medyan_izlenme": 68.0
     },
     "fromm": {
       "adet": 1,

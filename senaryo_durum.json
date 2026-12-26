@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 705,
-  "guncelleme": "2026-12-25T21:13:25Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 706,
+  "guncelleme": "2026-12-26T02:06:12Z",
   "son_acilislar": [
-    "Biri senden farklı konuşunca hemen öfkeleniyorsun.",
     "Arama ihtiyacın ne zaman bitecek?",
     "Zamanı sürekli gelecekte arıyorsun.",
     "Yanlışını hemen anladın.",
@@ -23,10 +22,10 @@
     "İçindeki o sıkıntıdan neden kaçıyorsun?",
     "Haklılığını korumak sevgiyi öldürür.",
     "Gözlerin ekrandan bir an kaymıyor.",
-    "Her şeyi mükemmel yapmaya çalışıyorsun."
+    "Her şeyi mükemmel yapmaya çalışıyorsun.",
+    "Kahveni yudumlarken bir an durdun."
   ],
   "son_kapanislar": [
-    "Kalbin sadece sana benzeyenlere mi açık, yoksa her kervana durak olabiliyor mu?",
     "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır.",
     "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?",
     "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin.",
@@ -45,6 +44,7 @@
     "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
     "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
     "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
-    "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et."
+    "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
+    "Gün biterken bu anı tekrar yaşamaya hazır mısın?"
   ]
 }

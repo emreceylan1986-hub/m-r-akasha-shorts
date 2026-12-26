@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-25T21:10:53.849999+00:00",
+  "uretim_zamani": "2026-12-26T02:02:46.743105+00:00",
   "haberler": [
     {
-      "baslik": "Kusursuz olmak zorunda değilsin; yeterince iyi olman yeter sana",
-      "url": "https://tr.wikipedia.org/wiki/Donald_Winnicott",
+      "baslik": "Bugünü sonsuz kez yaşayacağını bilince nasıl yaşardın?",
+      "url": "https://tr.wikipedia.org/wiki/Friedrich_Nietzsche",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "winnicott-yeterince-iyi",
-      "dusunur": "winnicott",
-      "dusunur_adi": "Winnicott",
-      "gelenek": "psikoloji",
+      "anahtar": "nietzsche-ebedi-donus",
+      "dusunur": "nietzsche",
+      "dusunur_adi": "Nietzsche",
+      "gelenek": "bati",
       "temalar": [
-        "mukemmeliyet"
+        "kader"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Çocuk hekimi ve psikanalist Donald Winnicott 'yeterince iyi anne' kavramını ortaya attı: Çocuğun sağlıklı gelişimi için kusursuz bir bakım değil, yeterince iyi bir bakım gerekir.",
+      "baslik_kalibi": "olunca",
+      "kaynak_metin": "Nietzsche Şen Bilim'de bir düşünce deneyi önerir: bir gün bir cin gelip bu hayatı tıpatıp aynısıyla sonsuz kez yeniden yaşayacağını söylese, onu lanetler miydin yoksa kutsar mıydın?",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

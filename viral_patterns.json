@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-25T21:16:41Z",
+  "uretim": "2026-12-26T02:08:58Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.0,
+    "ortalama_izlenme": 884.0227272727273,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 384,
-    "ortalama_izlenme": 137.55729166666666,
+    "ortalama_izlenme": 138.25520833333334,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 193,
-    "ortalama_izlenme": 27.253886010362695,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.11340206185567,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        192
+        193
       ],
       [
         "farkındalık",
-        174
+        175
       ],
       [
         "felsefe",
-        171
+        172
       ],
       [
         "ruhsalgelişim",
-        167
+        168
       ],
       [
         "spiritüellik",
-        166
+        167
       ],
       [
         "türkçe",
-        113
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        53
+        54
       ],
       [
         "zihin",
@@ -471,12 +471,12 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 132,
-      "medyan_izlenme": 87.0
+      "adet": 133,
+      "medyan_izlenme": 88.0
     },
     "duz": {
-      "adet": 25,
-      "medyan_izlenme": 77.0
+      "adet": 24,
+      "medyan_izlenme": 78.0
     },
     "seslenme": {
       "adet": 23,
@@ -513,8 +513,8 @@
       "medyan_izlenme": 73.5
     },
     "jung": {
-      "adet": 27,
-      "medyan_izlenme": 109.0
+      "adet": 26,
+      "medyan_izlenme": 113.0
     },
     "cakra": {
       "adet": 22,
@@ -562,7 +562,7 @@
     },
     "x-ibn-ataullah-el-iskenderi": {
       "adet": 2,
-      "medyan_izlenme": 102.5
+      "medyan_izlenme": 103.0
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -647,6 +647,10 @@
     "dostoyevski": {
       "adet": 1,
       "medyan_izlenme": 122.0
+    },
+    "neff": {
+      "adet": 1,
+      "medyan_izlenme": 272.0
     }
   },
   "genel_medyan_izlenme": 84.0,

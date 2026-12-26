@@ -18983,5 +18983,50 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-26T02:08:54",
+    "video_id": "gzmUq2-X7-k",
+    "title": "Bugünü sonsuz kez yaşayacağını bilince nasıl yaşardın?",
+    "tags": [
+      "nietzsche",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261226_020247.mp4",
+    "boyut_mb": 13.85,
+    "watch_url": "https://youtu.be/gzmUq2-X7-k",
+    "studio_url": "https://studio.youtube.com/video/gzmUq2-X7-k/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "olunca",
+    "istenen_kalip": "olunca",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Nietzsche Şen Bilim'de bir düşünce deneyi önerir: bir gün bir cin gelip bu hayatı tıpatıp aynısıyla sonsuz kez yeniden yaşayacağını söylese, onu lanetler miydin yoksa kutsar mıydın?",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [
+        "uzunluk"
+      ],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 27.672,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Quiet Royalty Free Piano - Even Fate Seems Impressed” — Matthew C. Wright · https://www.jamendo.com/track/2340354 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

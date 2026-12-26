@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 706,
-  "guncelleme": "2026-12-26T02:06:12Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 707,
+  "guncelleme": "2026-12-26T17:12:58Z",
   "son_acilislar": [
-    "Arama ihtiyacın ne zaman bitecek?",
     "Zamanı sürekli gelecekte arıyorsun.",
     "Yanlışını hemen anladın.",
     "Yine denemeyi korkarak erteliyorsun.",
@@ -23,10 +22,10 @@
     "Haklılığını korumak sevgiyi öldürür.",
     "Gözlerin ekrandan bir an kaymıyor.",
     "Her şeyi mükemmel yapmaya çalışıyorsun.",
-    "Kahveni yudumlarken bir an durdun."
+    "Kahveni yudumlarken bir an durdun.",
+    "Yabancının gözyaşı neden canını yakar?"
   ],
   "son_kapanislar": [
-    "Özgürlük, varacağın bir durak değil, yolun kendisini aramayı bırakmaktır.",
     "Yine geleceği mi kovalayacaksın, yoksa şu anın farkına mı varacaksın?",
     "Bugün haklı olmaktan vazgeçip, sadece yanıldığını sakince görebilirsin.",
     "Aydınlanmanın Doruk Noktası kanalına takip et düğmesine basarak sen de katılabilirsin.",
@@ -45,6 +44,7 @@
     "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
     "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
     "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
-    "Gün biterken bu anı tekrar yaşamaya hazır mısın?"
+    "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
+    "Derdi duyan kalp canlıdır."
   ]
 }

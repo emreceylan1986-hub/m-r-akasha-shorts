@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-26T02:02:46.743105+00:00",
+  "uretim_zamani": "2026-12-26T17:11:00.932729+00:00",
   "haberler": [
     {
-      "baslik": "Bugünü sonsuz kez yaşayacağını bilince nasıl yaşardın?",
-      "url": "https://tr.wikipedia.org/wiki/Friedrich_Nietzsche",
+      "baslik": "Tanımadığın birinin acısı sana neden dokunuyor?",
+      "url": "https://tr.wikipedia.org/wiki/Sad%C3%AE-i_%C5%9E%C3%AEr%C3%A2z%C3%AE",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "nietzsche-ebedi-donus",
-      "dusunur": "nietzsche",
-      "dusunur_adi": "Nietzsche",
-      "gelenek": "bati",
+      "anahtar": "sadi-uzuvlar",
+      "dusunur": "sadi",
+      "dusunur_adi": "Sa'dî-i Şîrâzî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "kader"
+        "merhamet"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Nietzsche Şen Bilim'de bir düşünce deneyi önerir: bir gün bir cin gelip bu hayatı tıpatıp aynısıyla sonsuz kez yeniden yaşayacağını söylese, onu lanetler miydin yoksa kutsar mıydın?",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Sa'dî'nin Gülistan'ındaki ünlü dizeler: Âdemoğulları bir bedenin uzuvları gibidir, çünkü aynı özden yaratılmışlardır. Bir uzuv acı çekerse öbürleri de rahat edemez. Başkasının derdine aldırmayana insan denmez.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

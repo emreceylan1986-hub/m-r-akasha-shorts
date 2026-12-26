@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-26T02:08:58Z",
+  "uretim": "2026-12-26T17:16:24Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.0227272727273,
+    "ortalama_izlenme": 884.0681818181819,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,9 +158,9 @@
     ]
   },
   "orta": {
-    "video_sayisi": 384,
-    "ortalama_izlenme": 138.25520833333334,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 385,
+    "ortalama_izlenme": 138.24155844155845,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "jung",
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        384
+        385
       ],
       [
         "felsefe",
-        347
+        348
       ],
       [
         "farkındalık",
-        344
+        345
       ],
       [
         "spiritüellik",
-        306
+        307
       ],
       [
         "ruhsalgelişim",
-        299
+        300
       ],
       [
         "türkçe",
-        210
+        211
       ],
       [
         "içselyolculuk",
-        157
+        158
       ],
       [
         "içsel yolculuk",
@@ -290,7 +290,7 @@
       ],
       [
         "psikoloji",
-        67
+        68
       ],
       [
         "gölge",
@@ -315,7 +315,7 @@
   },
   "dip": {
     "video_sayisi": 194,
-    "ortalama_izlenme": 27.11340206185567,
+    "ortalama_izlenme": 27.1340206185567,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        45
+        46
       ],
       [
         "sufi",
@@ -472,7 +472,7 @@
   "kalip_istatistik": {
     "gore": {
       "adet": 133,
-      "medyan_izlenme": 88.0
+      "medyan_izlenme": 86.0
     },
     "duz": {
       "adet": 24,
@@ -513,8 +513,8 @@
       "medyan_izlenme": 73.5
     },
     "jung": {
-      "adet": 26,
-      "medyan_izlenme": 113.0
+      "adet": 25,
+      "medyan_izlenme": 109.0
     },
     "cakra": {
       "adet": 22,
@@ -651,6 +651,10 @@
     "neff": {
       "adet": 1,
       "medyan_izlenme": 272.0
+    },
+    "pascal": {
+      "adet": 1,
+      "medyan_izlenme": 67.0
     }
   },
   "genel_medyan_izlenme": 84.0,

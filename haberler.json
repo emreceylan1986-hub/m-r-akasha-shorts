@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-27T20:11:12.583705+00:00",
+  "uretim_zamani": "2026-12-27T21:10:57.985047+00:00",
   "haberler": [
     {
-      "baslik": "Halil Cibran'a göre seni en çok üzen şey, bir zamanlar en çok sevindiren şey miydi?",
-      "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
+      "baslik": "Nereye gidersen git, kendini de yanında götürüyorsun",
+      "url": "https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gibran-sevinc",
-      "dusunur": "gibran",
-      "dusunur_adi": "Halil Cibran",
-      "gelenek": "modern",
+      "anahtar": "seneca-kendini-goturmek",
+      "dusunur": "seneca",
+      "dusunur_adi": "Seneca",
+      "gelenek": "bati",
       "temalar": [
-        "sevinc"
+        "ice-donus"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Halil Cibran 'Ermiş'te şöyle der: Sevinciniz, maskesini çıkarmış kederinizdir. Keder varlığınızı ne kadar derin oyarsa, o kadar çok sevinç alabilirsiniz.",
+      "baslik_kalibi": "seslenme",
+      "kaynak_metin": "Seneca'nın Lucilius'a mektuplarından birinde, yolculukların içindeki sıkıntıyı geçirmediğinden yakınan birine Sokrates'in verdiği cevap aktarılır: yolculuğun sana neden yaramadığına şaşırıyorsun, oysa her gittiğin yere kendini de götürüyorsun.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

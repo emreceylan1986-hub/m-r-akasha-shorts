@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-26T21:11:04.240338+00:00",
+  "uretim_zamani": "2026-12-27T00:23:51.880675+00:00",
   "haberler": [
     {
-      "baslik": "Platon'a göre içindeki iki at farklı yönlere çekiyorsa dizgin kimde?",
-      "url": "https://tr.wikipedia.org/wiki/Phaidros",
+      "baslik": "Bir düşünceyi çözmeden döndürüp durduğunda ne olur?",
+      "url": "https://tr.wikipedia.org/wiki/Ruminasyon",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "platon-at-arabasi",
-      "dusunur": "platon",
-      "dusunur_adi": "Platon",
-      "gelenek": "bati",
+      "anahtar": "nolen-ruminasyon",
+      "dusunur": "nolen-hoeksema",
+      "dusunur_adi": "Susan Nolen-Hoeksema",
+      "gelenek": "psikoloji",
       "temalar": [
-        "denge"
+        "dusunce"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Platon, Phaidros diyaloğunda ruhu iki kanatlı atın çektiği bir arabaya benzetir: atlardan biri soylu ve uysal, öteki dik başlı ve azgındır; arabacı ikisini birlikte yönetmeye çalışır.",
+      "baslik_kalibi": "olunca",
+      "kaynak_metin": "Psikolog Susan Nolen-Hoeksema'nın araştırmaları, sorunu çözmeye yönelmeden aynı olumsuz düşünceyi tekrar tekrar evirip çevirmenin (ruminasyon) üzüntüyü uzattığını ve derinleştirdiğini gösterdi.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

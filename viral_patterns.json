@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-26T21:16:09Z",
+  "uretim": "2026-12-27T00:27:24Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.25,
+    "ortalama_izlenme": 884.3409090909091,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 386,
-    "ortalama_izlenme": 138.29533678756476,
+    "video_sayisi": 387,
+    "ortalama_izlenme": 138.6124031007752,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -168,7 +168,7 @@
       ],
       [
         "carl",
-        103
+        104
       ],
       [
         "felsefesinde",
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        386
+        387
       ],
       [
         "felsefe",
-        349
+        350
       ],
       [
         "farkındalık",
-        346
+        347
       ],
       [
         "spiritüellik",
-        308
+        309
       ],
       [
         "ruhsalgelişim",
-        301
+        302
       ],
       [
         "türkçe",
-        212
+        213
       ],
       [
         "içselyolculuk",
-        159
+        160
       ],
       [
         "içsel yolculuk",
@@ -290,7 +290,7 @@
       ],
       [
         "psikoloji",
-        69
+        70
       ],
       [
         "gölge",
@@ -315,8 +315,8 @@
   },
   "dip": {
     "video_sayisi": 194,
-    "ortalama_izlenme": 27.15463917525773,
-    "ortalama_baslik_uzunluk": 62.2,
+    "ortalama_izlenme": 27.170103092783506,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -344,7 +344,7 @@
       ],
       [
         "carl",
-        16
+        15
       ],
       [
         "jung",
@@ -474,13 +474,13 @@
       "adet": 134,
       "medyan_izlenme": 87.0
     },
-    "seslenme": {
-      "adet": 23,
-      "medyan_izlenme": 91.0
-    },
     "duz": {
       "adet": 23,
       "medyan_izlenme": 77.0
+    },
+    "seslenme": {
+      "adet": 22,
+      "medyan_izlenme": 95.0
     },
     "tanim": {
       "adet": 5,
@@ -516,13 +516,13 @@
       "adet": 25,
       "medyan_izlenme": 109.0
     },
-    "cakra": {
-      "adet": 21,
-      "medyan_izlenme": 122.0
-    },
     "acim": {
       "adet": 21,
       "medyan_izlenme": 46.0
+    },
+    "cakra": {
+      "adet": 20,
+      "medyan_izlenme": 123.0
     },
     "mevlana": {
       "adet": 16,
@@ -650,19 +650,19 @@
     },
     "neff": {
       "adet": 1,
-      "medyan_izlenme": 273.0
+      "medyan_izlenme": 272.0
     },
     "pascal": {
       "adet": 1,
-      "medyan_izlenme": 68.0
+      "medyan_izlenme": 69.0
     },
     "fromm": {
       "adet": 1,
       "medyan_izlenme": 95.0
     }
   },
-  "genel_medyan_izlenme": 83.5,
-  "istatistik_video_sayisi": 194,
+  "genel_medyan_izlenme": 84.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

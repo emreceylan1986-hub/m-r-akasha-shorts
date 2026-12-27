@@ -19245,5 +19245,47 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Peaceful Royalty Free Piano - A Grateful Universe” — Matthew C. Wright · https://www.jamendo.com/track/2340340 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-27T20:14:42",
+    "video_id": "C42SWJXc9ZA",
+    "title": "Halil Cibran'a göre seni en çok üzen şey, bir zamanlar en çok sevindiren şey miydi?",
+    "tags": [
+      "halil cibran",
+      "felsefe",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261227_201113.mp4",
+    "boyut_mb": 20.59,
+    "watch_url": "https://youtu.be/C42SWJXc9ZA",
+    "studio_url": "https://studio.youtube.com/video/C42SWJXc9ZA/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Halil Cibran 'Ermiş'te şöyle der: Sevinciniz, maskesini çıkarmış kederinizdir. Keder varlığınızı ne kadar derin oyarsa, o kadar çok sevinç alabilirsiniz.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 26.4,
+      "iskelet": "mini-sahne"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

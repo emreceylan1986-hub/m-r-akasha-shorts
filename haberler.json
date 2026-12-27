@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-27T19:11:01.120264+00:00",
+  "uretim_zamani": "2026-12-27T20:11:12.583705+00:00",
   "haberler": [
     {
-      "baslik": "Derdim bana derman imiş (Niyâzî-i Mısrî)",
-      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
+      "baslik": "Halil Cibran'a göre seni en çok üzen şey, bir zamanlar en çok sevindiren şey miydi?",
+      "url": "https://tr.wikipedia.org/wiki/Halil_Cibran",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "misri-derman",
-      "dusunur": "niyazi-misri",
-      "dusunur_adi": "Niyâzî-i Mısrî",
-      "gelenek": "tasavvuf",
+      "anahtar": "gibran-sevinc",
+      "dusunur": "gibran",
+      "dusunur_adi": "Halil Cibran",
+      "gelenek": "modern",
       "temalar": [
-        "derman"
+        "sevinc"
       ],
-      "baslik_kalibi": "sonda",
-      "kaynak_metin": "17. yüzyıl mutasavvıf şairi Niyâzî-i Mısrî'nin en bilinen dizesi: Derman arardım derdime, derdim bana derman imiş. Dize, kaçılan sıkıntının insanı olgunlaştıran şeyin kendisi olabileceğini söyler.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Halil Cibran 'Ermiş'te şöyle der: Sevinciniz, maskesini çıkarmış kederinizdir. Keder varlığınızı ne kadar derin oyarsa, o kadar çok sevinç alabilirsiniz.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
   "yukleme_sayisi": 712,
-  "guncelleme": "2026-12-27T19:11:31Z",
+  "guncelleme": "2026-12-27T20:11:43Z",
   "son_acilislar": [
-    "Bir hata yapınca kendine yükleniyorsun.",
     "Mantığın sürekli dur diyor.",
     "Sürekli onun geleceğini tasarlamaya çalışıyorsun.",
     "Neden hep dışarıyı çözmeye çalışıyorsun?",
@@ -23,10 +22,10 @@
     "İçinde sürekli bir savaş var.",
     "Zihnindeki aynı soru dönüp duruyor.",
     "Neden zihnin hiç susmuyor?",
-    "Sıkıntıdan kaçarak huzur bulamazsın."
+    "Sıkıntıdan kaçarak huzur bulamazsın.",
+    "Eski bir fotoğraf çıkıverdi karşına."
   ],
   "son_kapanislar": [
-    "Bu akşam o sert sesi susturup kendini şefkatle dinlemeyi dene.",
     "Bu kördüğümü çözmek için Aydınlanmanın Doruk Noktası kanalını takip edebilirsin.",
     "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?",
     "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor.",
@@ -45,6 +44,7 @@
     "Özgürleşmek için Aydınlanmanın Doruk Noktası kanalına abone ol.",
     "Düşünceyi değiştiremiyorsan, onunla sessizce savaşmayı ne zaman bırakacaksın?",
     "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
-    "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?"
+    "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?",
+    "Şimdi o eski fotoğrafa kızmadan bakmayı dene."
   ]
 }

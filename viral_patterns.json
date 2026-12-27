@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-27T19:14:51Z",
+  "uretim": "2026-12-27T20:14:47Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 388,
-    "ortalama_izlenme": 138.6159793814433,
+    "ortalama_izlenme": 138.63144329896906,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.175257731958762,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.03076923076923,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        194
       ],
       [
         "farkındalık",
-        175
+        176
       ],
       [
         "felsefe",
-        172
+        173
       ],
       [
         "ruhsalgelişim",
-        168
+        169
       ],
       [
         "spiritüellik",
-        167
+        168
       ],
       [
         "türkçe",
-        114
+        115
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        55
       ],
       [
         "zihin",
@@ -475,8 +475,8 @@
       "medyan_izlenme": 86.0
     },
     "duz": {
-      "adet": 23,
-      "medyan_izlenme": 77.0
+      "adet": 22,
+      "medyan_izlenme": 72.0
     },
     "seslenme": {
       "adet": 22,
@@ -485,6 +485,10 @@
     "tanim": {
       "adet": 5,
       "medyan_izlenme": 44.0
+    },
+    "sonda": {
+      "adet": 3,
+      "medyan_izlenme": 122.0
     },
     "soru": {
       "adet": 2,
@@ -497,10 +501,6 @@
     "kissa": {
       "adet": 2,
       "medyan_izlenme": 95.0
-    },
-    "sonda": {
-      "adet": 2,
-      "medyan_izlenme": 92.5
     },
     "liste": {
       "adet": 1,
@@ -517,8 +517,8 @@
       "medyan_izlenme": 109.0
     },
     "acim": {
-      "adet": 21,
-      "medyan_izlenme": 46.0
+      "adet": 22,
+      "medyan_izlenme": 48.0
     },
     "cakra": {
       "adet": 19,
@@ -540,13 +540,13 @@
       "adet": 5,
       "medyan_izlenme": 112.0
     },
-    "marcus-aurelius": {
-      "adet": 4,
-      "medyan_izlenme": 65.0
-    },
     "gazali": {
       "adet": 4,
       "medyan_izlenme": 868.0
+    },
+    "marcus-aurelius": {
+      "adet": 3,
+      "medyan_izlenme": 51.0
     },
     "epiktetos": {
       "adet": 2,
@@ -622,7 +622,7 @@
     },
     "patanjali": {
       "adet": 1,
-      "medyan_izlenme": 66.0
+      "medyan_izlenme": 71.0
     },
     "musonius": {
       "adet": 1,
@@ -661,7 +661,7 @@
       "medyan_izlenme": 95.0
     }
   },
-  "genel_medyan_izlenme": 83.5,
+  "genel_medyan_izlenme": 84.5,
   "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [

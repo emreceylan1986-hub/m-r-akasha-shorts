@@ -1,20 +1,20 @@
 {
-  "uretim": "2026-12-27T19:15:04+00:00",
+  "uretim": "2026-12-27T20:14:58+00:00",
   "kanal": "Aydınlanmanın Doruk Noktası",
   "abone": 105,
   "toplam_video": 650,
   "toplam_izlenme_yaşam_boyu": 97220,
-  "son_90g_izlenme": 49536,
-  "son_14g_izlenme": 13404,
-  "gunluk_izlenme_tahmin": 957.4,
+  "son_90g_izlenme": 50135,
+  "son_14g_izlenme": 14003,
+  "gunluk_izlenme_tahmin": 1000.2,
   "early_tier": {
     "abone_hedef": 500,
     "abone_yuzde": 21.0,
     "abone_kalan": 395,
     "shorts_hedef_90g": 3000000,
-    "shorts_yuzde_90g": 1.65,
-    "shorts_kalan_90g": 2950464,
-    "tahmini_gun_shorts": 3082
+    "shorts_yuzde_90g": 1.67,
+    "shorts_kalan_90g": 2949865,
+    "tahmini_gun_shorts": 2949
   },
   "full_tier": {
     "abone_hedef": 1000,
@@ -22,7 +22,7 @@
     "abone_kalan": 895,
     "shorts_hedef_90g": 10000000,
     "shorts_yuzde_90g": 0.5,
-    "shorts_kalan_90g": 9950464,
-    "tahmini_gun_shorts": 10393
+    "shorts_kalan_90g": 9949865,
+    "tahmini_gun_shorts": 9948
   }
 }

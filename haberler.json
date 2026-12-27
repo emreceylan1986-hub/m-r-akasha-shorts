@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-27T17:10:49.292065+00:00",
+  "uretim_zamani": "2026-12-27T19:11:01.120264+00:00",
   "haberler": [
     {
-      "baslik": "Patanjali'ye göre zihin uygulama ve bırakmayla durulur",
-      "url": "https://tr.wikipedia.org/wiki/Patanjali",
+      "baslik": "Derdim bana derman imiş (Niyâzî-i Mısrî)",
+      "url": "https://tr.wikipedia.org/wiki/Niy%C3%A2z%C3%AE-i_M%C4%B1sr%C3%AE",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "patanjali-pratik",
-      "dusunur": "patanjali",
-      "dusunur_adi": "Patanjali",
-      "gelenek": "dogu",
+      "anahtar": "misri-derman",
+      "dusunur": "niyazi-misri",
+      "dusunur_adi": "Niyâzî-i Mısrî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "aliskanlik"
+        "derman"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Patanjali'nin Yoga Sutraları'na göre zihnin dalgalanmaları iki yolla durulur: sürekli uygulama ve bağlanmamak. Uygulama uzun süre, ara vermeden ve özenle sürdürüldüğünde sağlamlaşır.",
+      "baslik_kalibi": "sonda",
+      "kaynak_metin": "17. yüzyıl mutasavvıf şairi Niyâzî-i Mısrî'nin en bilinen dizesi: Derman arardım derdime, derdim bana derman imiş. Dize, kaçılan sıkıntının insanı olgunlaştıran şeyin kendisi olabileceğini söyler.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

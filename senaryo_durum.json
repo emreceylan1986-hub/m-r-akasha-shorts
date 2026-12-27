@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
-  "yukleme_sayisi": 711,
-  "guncelleme": "2026-12-27T17:19:29Z",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
+  "yukleme_sayisi": 712,
+  "guncelleme": "2026-12-27T19:11:31Z",
   "son_acilislar": [
-    "Sözcüklerle hakikati bulamazsın.",
     "Bir hata yapınca kendine yükleniyorsun.",
     "Mantığın sürekli dur diyor.",
     "Sürekli onun geleceğini tasarlamaya çalışıyorsun.",
@@ -23,10 +22,10 @@
     "Yine birini memnun etmeye çalışıyorsun.",
     "İçinde sürekli bir savaş var.",
     "Zihnindeki aynı soru dönüp duruyor.",
-    "Neden zihnin hiç susmuyor?"
+    "Neden zihnin hiç susmuyor?",
+    "Sıkıntıdan kaçarak huzur bulamazsın."
   ],
   "son_kapanislar": [
-    "İşareti okumayı bırakıp gökyüzüne bakacak mısın, yoksa parmağı seyretmeye devam mı edeceksin?",
     "Bu akşam o sert sesi susturup kendini şefkatle dinlemeyi dene.",
     "Bu kördüğümü çözmek için Aydınlanmanın Doruk Noktası kanalını takip edebilirsin.",
     "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?",
@@ -45,6 +44,7 @@
     "Bugün sadece nefes al ve hiçbir koşula sığınmadan sadece var ol.",
     "Özgürleşmek için Aydınlanmanın Doruk Noktası kanalına abone ol.",
     "Düşünceyi değiştiremiyorsan, onunla sessizce savaşmayı ne zaman bırakacaksın?",
-    "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar."
+    "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
+    "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?"
   ]
 }

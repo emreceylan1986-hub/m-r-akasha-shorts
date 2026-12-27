@@ -137,15 +137,6 @@
    "t": "2026-12-26T02:07:56+00:00"
   },
   {
-   "id": "jamendo:1705713",
-   "ad": "Blissful Sky",
-   "sanatci": "AudioSphere",
-   "lisans": "http://creativecommons.org/licenses/by/3.0/",
-   "url": "https://www.jamendo.com/track/1705713",
-   "arama": "drone ambient",
-   "t": "2026-12-26T21:15:05+00:00"
-  },
-  {
    "id": "jamendo:2037708",
    "ad": "Guided Relaxation (Meditation ambient)",
    "sanatci": "Moonwalk",
@@ -162,6 +153,15 @@
    "url": "https://www.jamendo.com/track/2340340",
    "arama": "soft pads",
    "t": "2026-12-27T17:21:43+00:00"
+  },
+  {
+   "id": "jamendo:1705713",
+   "ad": "Blissful Sky",
+   "sanatci": "AudioSphere",
+   "lisans": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://www.jamendo.com/track/1705713",
+   "arama": "yoga ambient",
+   "t": "2026-12-27T19:14:39+00:00"
   }
  ]
 }

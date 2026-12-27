@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-27T00:23:51.880675+00:00",
+  "uretim_zamani": "2026-12-27T17:10:49.292065+00:00",
   "haberler": [
     {
-      "baslik": "Bir düşünceyi çözmeden döndürüp durduğunda ne olur?",
-      "url": "https://tr.wikipedia.org/wiki/Ruminasyon",
+      "baslik": "Patanjali'ye göre zihin uygulama ve bırakmayla durulur",
+      "url": "https://tr.wikipedia.org/wiki/Patanjali",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "nolen-ruminasyon",
-      "dusunur": "nolen-hoeksema",
-      "dusunur_adi": "Susan Nolen-Hoeksema",
-      "gelenek": "psikoloji",
+      "anahtar": "patanjali-pratik",
+      "dusunur": "patanjali",
+      "dusunur_adi": "Patanjali",
+      "gelenek": "dogu",
       "temalar": [
-        "dusunce"
+        "aliskanlik"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Psikolog Susan Nolen-Hoeksema'nın araştırmaları, sorunu çözmeye yönelmeden aynı olumsuz düşünceyi tekrar tekrar evirip çevirmenin (ruminasyon) üzüntüyü uzattığını ve derinleştirdiğini gösterdi.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Patanjali'nin Yoga Sutraları'na göre zihnin dalgalanmaları iki yolla durulur: sürekli uygulama ve bağlanmamak. Uygulama uzun süre, ara vermeden ve özenle sürdürüldüğünde sağlamlaşır.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

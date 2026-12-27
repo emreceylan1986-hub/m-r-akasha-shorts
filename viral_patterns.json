@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-27T00:27:24Z",
+  "uretim": "2026-12-27T17:24:10Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.3409090909091,
+    "ortalama_izlenme": 884.3863636363636,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 387,
-    "ortalama_izlenme": 138.6124031007752,
+    "video_sayisi": 388,
+    "ortalama_izlenme": 138.60824742268042,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        387
+        388
       ],
       [
         "felsefe",
-        350
+        351
       ],
       [
         "farkındalık",
-        347
+        348
       ],
       [
         "spiritüellik",
-        309
+        310
       ],
       [
         "ruhsalgelişim",
-        302
+        303
       ],
       [
         "türkçe",
-        213
+        214
       ],
       [
         "içselyolculuk",
-        160
+        161
       ],
       [
         "içsel yolculuk",
@@ -290,7 +290,7 @@
       ],
       [
         "psikoloji",
-        70
+        71
       ],
       [
         "gölge",
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 134,
-      "medyan_izlenme": 87.0
+      "adet": 135,
+      "medyan_izlenme": 86.0
     },
     "duz": {
       "adet": 23,
@@ -509,8 +509,8 @@
   },
   "dusunur_istatistik": {
     "lao-tzu": {
-      "adet": 32,
-      "medyan_izlenme": 73.5
+      "adet": 33,
+      "medyan_izlenme": 75.0
     },
     "jung": {
       "adet": 25,
@@ -521,16 +521,16 @@
       "medyan_izlenme": 46.0
     },
     "cakra": {
-      "adet": 20,
-      "medyan_izlenme": 123.0
+      "adet": 19,
+      "medyan_izlenme": 124.0
     },
     "mevlana": {
-      "adet": 16,
-      "medyan_izlenme": 59.5
+      "adet": 17,
+      "medyan_izlenme": 64.0
     },
     "yunus-emre": {
       "adet": 10,
-      "medyan_izlenme": 55.0
+      "medyan_izlenme": 55.5
     },
     "ibn-arabi": {
       "adet": 6,
@@ -566,7 +566,7 @@
     },
     "gibran": {
       "adet": 2,
-      "medyan_izlenme": 522.0
+      "medyan_izlenme": 523.0
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -661,8 +661,8 @@
       "medyan_izlenme": 95.0
     }
   },
-  "genel_medyan_izlenme": 84.0,
-  "istatistik_video_sayisi": 193,
+  "genel_medyan_izlenme": 83.5,
+  "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

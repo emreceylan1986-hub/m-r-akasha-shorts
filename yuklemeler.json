@@ -19202,5 +19202,48 @@
       "iskelet": "his-ad-neden"
     },
     "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-27T17:24:07",
+    "video_id": "yRMnONJJz64",
+    "title": "Patanjali'ye göre zihin uygulama ve bırakmayla durulur",
+    "tags": [
+      "patanjali",
+      "doğu felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261227_171050.mp4",
+    "boyut_mb": 31.46,
+    "watch_url": "https://youtu.be/yRMnONJJz64",
+    "studio_url": "https://studio.youtube.com/video/yRMnONJJz64/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Patanjali'nin Yoga Sutraları'na göre zihnin dalgalanmaları iki yolla durulur: sürekli uygulama ve bağlanmamak. Uygulama uzun süre, ara vermeden ve özenle sürdürüldüğünde sağlamlaşır.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 32.184,
+      "iskelet": "soru-cevap-dongu"
+    },
+    "muzik_atfi": "🎵 Müzik: “Peaceful Royalty Free Piano - A Grateful Universe” — Matthew C. Wright · https://www.jamendo.com/track/2340340 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

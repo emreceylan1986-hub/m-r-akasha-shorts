@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-27T21:16:50Z",
+  "uretim": "2026-12-27T21:24:38Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 388,
-    "ortalama_izlenme": 138.64948453608247,
+    "ortalama_izlenme": 138.63144329896906,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 196,
-    "ortalama_izlenme": 27.102040816326532,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.25128205128205,
+    "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -474,13 +474,13 @@
       "adet": 135,
       "medyan_izlenme": 86.0
     },
+    "duz": {
+      "adet": 22,
+      "medyan_izlenme": 72.0
+    },
     "seslenme": {
       "adet": 22,
       "medyan_izlenme": 95.0
-    },
-    "duz": {
-      "adet": 21,
-      "medyan_izlenme": 77.0
     },
     "tanim": {
       "adet": 5,
@@ -488,7 +488,7 @@
     },
     "sonda": {
       "adet": 3,
-      "medyan_izlenme": 123.0
+      "medyan_izlenme": 122.0
     },
     "soru": {
       "adet": 2,
@@ -517,8 +517,8 @@
       "medyan_izlenme": 109.0
     },
     "acim": {
-      "adet": 21,
-      "medyan_izlenme": 50.0
+      "adet": 22,
+      "medyan_izlenme": 48.0
     },
     "cakra": {
       "adet": 19,
@@ -566,7 +566,7 @@
     },
     "gibran": {
       "adet": 2,
-      "medyan_izlenme": 523.5
+      "medyan_izlenme": 523.0
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -646,7 +646,7 @@
     },
     "dostoyevski": {
       "adet": 1,
-      "medyan_izlenme": 123.0
+      "medyan_izlenme": 122.0
     },
     "neff": {
       "adet": 1,
@@ -661,8 +661,8 @@
       "medyan_izlenme": 95.0
     }
   },
-  "genel_medyan_izlenme": 85.0,
-  "istatistik_video_sayisi": 193,
+  "genel_medyan_izlenme": 84.5,
+  "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

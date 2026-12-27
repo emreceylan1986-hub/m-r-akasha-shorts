@@ -19330,5 +19330,48 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Beautiful Royalty Free Piano - Standing in the Fridge Light” — Matthew C. Wright · https://www.jamendo.com/track/2340347 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-27T21:24:36",
+    "video_id": "ms5fZeYFW_I",
+    "title": "Nereye gidersen git, kendini de yanında götürüyorsun",
+    "tags": [
+      "seneca",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261227_211811.mp4",
+    "boyut_mb": 16.36,
+    "watch_url": "https://youtu.be/ms5fZeYFW_I",
+    "studio_url": "https://studio.youtube.com/video/ms5fZeYFW_I/edit",
+    "denetim_notu": "REDDED: Senaryonun sonundaki kanala abone olma çağrısında Akasha markası yerine 'Aydınlanmanın Doruk Noktası' adı kullanılarak yanlış yönlendirme ve tutarsızlık yapılmıştır. (risk: marka)",
+    "denetim_karari": "REDDED",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "seslenme",
+    "istenen_kalip": "seslenme",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Seneca'nın Lucilius'a mektuplarından birinde, yolculukların içindeki sıkıntıyı geçirmediğinden yakınan birine Sokrates'in verdiği cevap aktarılır: yolculuğun sana neden yaramadığına şaşırıyorsun, oysa",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 27.912,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

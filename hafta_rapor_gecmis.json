@@ -232,5 +232,83 @@
         81
       ]
     }
+  },
+  {
+    "tarih": "2026-12-28T01:54+00:00",
+    "abone": 105,
+    "toplam_view": 97220,
+    "toplam_video": 652,
+    "son7_view": 2699,
+    "son7_ort": 140,
+    "son7_public_shorts": 20,
+    "son7_medyan": 121,
+    "son7_gizli": 8,
+    "son7_uzun": 1,
+    "sayim": "public-shorts",
+    "sayim_yas": "48sa+",
+    "kalip_medyan": {
+      "soru": [
+        2,
+        547.0
+      ],
+      "duz": [
+        10,
+        197.5
+      ],
+      "olunca": [
+        2,
+        142.5
+      ],
+      "seslenme": [
+        13,
+        99
+      ],
+      "kissa": [
+        2,
+        95.0
+      ],
+      "sonda": [
+        2,
+        93.5
+      ],
+      "gore": [
+        109,
+        90
+      ],
+      "liste": [
+        1,
+        47
+      ],
+      "tanim": [
+        3,
+        44
+      ]
+    },
+    "iskelet_medyan": {
+      "yanlis-inanc": [
+        3,
+        983
+      ],
+      "his-ad-neden": [
+        3,
+        183
+      ],
+      "soru-cevap-dongu": [
+        3,
+        123
+      ],
+      "cesur-iddia": [
+        3,
+        121
+      ],
+      "(kayıt yok — 19 Ara öncesi)": [
+        129,
+        91
+      ],
+      "mini-sahne": [
+        3,
+        69
+      ]
+    }
   }
 ]

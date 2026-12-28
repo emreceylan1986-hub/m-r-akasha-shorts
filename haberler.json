@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-27T21:18:10.136728+00:00",
+  "uretim_zamani": "2026-12-28T01:57:32.353363+00:00",
   "haberler": [
     {
-      "baslik": "Nereye gidersen git, kendini de yanında götürüyorsun",
-      "url": "https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca",
+      "baslik": "Daniel Wegner'e göre düşünmemeye çalıştığın şey neden aklından çıkmıyor?",
+      "url": "https://tr.wikipedia.org/wiki/Beyaz_ay%C4%B1_problemi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "seneca-kendini-goturmek",
-      "dusunur": "seneca",
-      "dusunur_adi": "Seneca",
-      "gelenek": "bati",
+      "anahtar": "wegner-beyaz-ayi",
+      "dusunur": "wegner",
+      "dusunur_adi": "Daniel Wegner",
+      "gelenek": "psikoloji",
       "temalar": [
-        "ice-donus"
+        "bastirma"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Seneca'nın Lucilius'a mektuplarından birinde, yolculukların içindeki sıkıntıyı geçirmediğinden yakınan birine Sokrates'in verdiği cevap aktarılır: yolculuğun sana neden yaramadığına şaşırıyorsun, oysa her gittiğin yere kendini de götürüyorsun.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Daniel Wegner ve arkadaşlarının 1987'de yayımlanan deneyinde katılımcılardan beş dakika boyunca beyaz bir ayıyı düşünmemeleri istendi; yine de ayı akıllarına dakikada bir kereden fazla geldi. Sonra ayıyı düşünmeleri serbest bırakılınca, önce bastırmaya çalışanlar onu baştan beri düşünenlerden daha sık düşündü. Bu geri tepme etkisi sonraki çalışmalarda her zaman aynı güçte çıkmadı.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

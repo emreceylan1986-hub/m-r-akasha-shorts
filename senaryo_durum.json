@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 713,
-  "guncelleme": "2026-12-27T21:18:46Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 715,
+  "guncelleme": "2026-12-28T01:58:25Z",
   "son_acilislar": [
-    "Sürekli onun geleceğini tasarlamaya çalışıyorsun.",
     "Neden hep dışarıyı çözmeye çalışıyorsun?",
     "Her yeni eşyayla özgürleşeceğini sanıyorsun.",
     "Çay bardağın elinde öylece kaldın.",
@@ -23,10 +22,10 @@
     "Neden zihnin hiç susmuyor?",
     "Sıkıntıdan kaçarak huzur bulamazsın.",
     "Eski bir fotoğraf çıkıverdi karşına.",
-    "Şehir değiştirmek içindeki yükü hafifletmedi."
+    "Şehir değiştirmek içindeki yükü hafifletmedi.",
+    "Aklından bir şeyi atmaya çalışıyorsun."
   ],
   "son_kapanislar": [
-    "Bugün o oku kendi çizdiğin rotaya zorlamaktan vazgeçebilecek misin?",
     "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor.",
     "Hayatı eşyalarınla mı tanımlıyorsun, yoksa yaşayarak mı var oluyorsun?",
     "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak.",
@@ -45,6 +44,7 @@
     "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
     "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?",
     "Şimdi o eski fotoğrafa kızmadan bakmayı dene.",
-    "Bu kaçışı bitirmek için Aydınlanmanın Doruk Noktası'na abone ol."
+    "Bu kaçışı bitirmek için Aydınlanmanın Doruk Noktası'na abone ol.",
+    "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?"
   ]
 }

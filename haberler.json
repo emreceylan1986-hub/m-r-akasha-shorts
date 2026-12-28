@@ -1,24 +1,24 @@
 {
-  "uretim_zamani": "2026-12-28T19:10:58.877899+00:00",
+  "uretim_zamani": "2026-12-28T20:11:11.175812+00:00",
   "haberler": [
     {
-      "baslik": "İlim, kendin bilmektir (Yunus Emre)",
-      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
+      "baslik": "Herkesin sana baktığını düşünüyorsun; peki gerçekten bakan kaç kişi?",
+      "url": "",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "yunus-ilim",
-      "dusunur": "yunus-emre",
-      "dusunur_adi": "Yunus Emre",
-      "gelenek": "tasavvuf",
+      "anahtar": "gilovich-spot",
+      "dusunur": "gilovich",
+      "dusunur_adi": "Thomas Gilovich",
+      "gelenek": "psikoloji",
       "temalar": [
-        "kendini-bilme"
+        "bakislar"
       ],
-      "baslik_kalibi": "sonda",
-      "kaynak_metin": "Yunus Emre'nin dizeleri: İlim ilim bilmektir, ilim kendin bilmektir. Sen kendini bilmezsin, ya nice okumaktır.",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Thomas Gilovich ve arkadaşlarının 2000'de yayımlanan deneyleri şunu gösterdi: İnsanlar, başkalarının kendilerini ne kadar fark ettiğini sürekli olduğundan fazla tahmin ediyor. Buna spot ışığı etkisi denir.",
       "atif": null,
-      "url_dogrulandi": true,
+      "url_dogrulandi": false,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."
     }

@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-28T19:19:43Z",
+  "uretim": "2026-12-28T20:17:10Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.3863636363636,
+    "ortalama_izlenme": 884.4318181818181,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 391,
-    "ortalama_izlenme": 138.462915601023,
+    "ortalama_izlenme": 138.47314578005114,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 196,
-    "ortalama_izlenme": 27.23469387755102,
+    "video_sayisi": 197,
+    "ortalama_izlenme": 27.14720812182741,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        195
+        196
       ],
       [
         "farkındalık",
-        177
+        178
       ],
       [
         "felsefe",
-        174
+        175
       ],
       [
         "ruhsalgelişim",
-        170
+        171
       ],
       [
         "spiritüellik",
-        169
+        170
       ],
       [
         "türkçe",
-        116
+        117
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        56
+        57
       ],
       [
         "zihin",
@@ -454,7 +454,7 @@
       ],
       [
         "psikoloji",
-        17
+        18
       ],
       [
         "mucizelerkursu",
@@ -474,13 +474,13 @@
       "adet": 132,
       "medyan_izlenme": 87.0
     },
-    "seslenme": {
-      "adet": 22,
-      "medyan_izlenme": 95.0
-    },
     "duz": {
       "adet": 21,
       "medyan_izlenme": 77.0
+    },
+    "seslenme": {
+      "adet": 21,
+      "medyan_izlenme": 99.0
     },
     "tanim": {
       "adet": 5,
@@ -496,7 +496,7 @@
     },
     "sonda": {
       "adet": 3,
-      "medyan_izlenme": 125.0
+      "medyan_izlenme": 126.0
     },
     "kissa": {
       "adet": 2,
@@ -529,8 +529,8 @@
       "medyan_izlenme": 64.0
     },
     "yunus-emre": {
-      "adet": 10,
-      "medyan_izlenme": 55.5
+      "adet": 9,
+      "medyan_izlenme": 54.0
     },
     "ibn-arabi": {
       "adet": 6,
@@ -646,7 +646,7 @@
     },
     "dostoyevski": {
       "adet": 1,
-      "medyan_izlenme": 125.0
+      "medyan_izlenme": 126.0
     },
     "neff": {
       "adet": 1,
@@ -661,8 +661,8 @@
       "medyan_izlenme": 95.0
     }
   },
-  "genel_medyan_izlenme": 85.5,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 86.0,
+  "istatistik_video_sayisi": 191,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

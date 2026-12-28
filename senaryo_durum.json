@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 717,
-  "guncelleme": "2026-12-28T19:13:42Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 718,
+  "guncelleme": "2026-12-28T20:13:06Z",
   "son_acilislar": [
-    "Çay bardağın elinde öylece kaldın.",
     "On güzel sözü hemen unuttun.",
     "O masa yine sana bakıyor.",
     "İçindeki o sıkıntıdan neden kaçıyorsun?",
@@ -23,10 +22,10 @@
     "Şehir değiştirmek içindeki yükü hafifletmedi.",
     "Aklından bir şeyi atmaya çalışıyorsun.",
     "Neden dünyan bu kadar dar?",
-    "Yıllardır okuyorsun ama hala huzursuzsun."
+    "Yıllardır okuyorsun ama hala huzursuzsun.",
+    "Otobüste herkes sana bakıyor sanıyorsun."
   ],
   "son_kapanislar": [
-    "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak.",
     "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Zor olanı henüz kolayken yapmayı seçecek misin, yoksa o yükün altında ezilmeyi mi?",
     "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
@@ -45,6 +44,7 @@
     "Bu kaçışı bitirmek için Aydınlanmanın Doruk Noktası'na abone ol.",
     "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?",
     "Sınırların, zihninin kapandığı yerde başlar.",
-    "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?"
+    "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
+    "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak."
   ]
 }

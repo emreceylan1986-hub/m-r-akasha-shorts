@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 715,
-  "guncelleme": "2026-12-28T01:58:25Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 716,
+  "guncelleme": "2026-12-28T17:16:43Z",
   "son_acilislar": [
-    "Neden hep dışarıyı çözmeye çalışıyorsun?",
     "Her yeni eşyayla özgürleşeceğini sanıyorsun.",
     "Çay bardağın elinde öylece kaldın.",
     "On güzel sözü hemen unuttun.",
@@ -23,10 +22,10 @@
     "Sıkıntıdan kaçarak huzur bulamazsın.",
     "Eski bir fotoğraf çıkıverdi karşına.",
     "Şehir değiştirmek içindeki yükü hafifletmedi.",
-    "Aklından bir şeyi atmaya çalışıyorsun."
+    "Aklından bir şeyi atmaya çalışıyorsun.",
+    "Neden dünyan bu kadar dar?"
   ],
   "son_kapanislar": [
-    "Aradığın tüm cevaplar saklandığın aynanın arkasında bekliyor.",
     "Hayatı eşyalarınla mı tanımlıyorsun, yoksa yaşayarak mı var oluyorsun?",
     "Bugün birini sadece dinle, zihnindeki cevabı sessizliğe bırak.",
     "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et.",
@@ -45,6 +44,7 @@
     "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?",
     "Şimdi o eski fotoğrafa kızmadan bakmayı dene.",
     "Bu kaçışı bitirmek için Aydınlanmanın Doruk Noktası'na abone ol.",
-    "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?"
+    "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?",
+    "Sınırların, zihninin kapandığı yerde başlar."
   ]
 }

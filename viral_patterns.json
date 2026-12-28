@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-28T02:03:24Z",
+  "uretim": "2026-12-28T17:23:09Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 390,
-    "ortalama_izlenme": 138.52307692307693,
+    "video_sayisi": 391,
+    "ortalama_izlenme": 138.45780051150896,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        390
+        391
       ],
       [
         "felsefe",
-        353
+        354
       ],
       [
         "farkındalık",
-        350
+        351
       ],
       [
         "spiritüellik",
-        312
+        313
       ],
       [
         "ruhsalgelişim",
-        305
+        306
       ],
       [
         "türkçe",
-        216
+        217
       ],
       [
         "içselyolculuk",
-        163
+        164
       ],
       [
         "içsel yolculuk",
@@ -286,7 +286,7 @@
       ],
       [
         "psikoloji",
-        73
+        74
       ],
       [
         "bireyleşme",
@@ -315,7 +315,7 @@
   },
   "dip": {
     "video_sayisi": 195,
-    "ortalama_izlenme": 27.27179487179487,
+    "ortalama_izlenme": 27.28205128205128,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 134,
-      "medyan_izlenme": 87.0
+      "adet": 133,
+      "medyan_izlenme": 86.0
     },
     "seslenme": {
       "adet": 22,
@@ -486,17 +486,17 @@
       "adet": 5,
       "medyan_izlenme": 44.0
     },
-    "sonda": {
-      "adet": 3,
-      "medyan_izlenme": 123.0
-    },
     "soru": {
-      "adet": 2,
-      "medyan_izlenme": 547.0
+      "adet": 3,
+      "medyan_izlenme": 219.0
     },
     "olunca": {
-      "adet": 2,
-      "medyan_izlenme": 142.5
+      "adet": 3,
+      "medyan_izlenme": 125.0
+    },
+    "sonda": {
+      "adet": 3,
+      "medyan_izlenme": 125.0
     },
     "kissa": {
       "adet": 2,
@@ -513,8 +513,8 @@
       "medyan_izlenme": 75.0
     },
     "jung": {
-      "adet": 24,
-      "medyan_izlenme": 113.5
+      "adet": 23,
+      "medyan_izlenme": 118.0
     },
     "acim": {
       "adet": 21,
@@ -646,7 +646,7 @@
     },
     "dostoyevski": {
       "adet": 1,
-      "medyan_izlenme": 123.0
+      "medyan_izlenme": 125.0
     },
     "neff": {
       "adet": 1,
@@ -662,7 +662,7 @@
     }
   },
   "genel_medyan_izlenme": 85.0,
-  "istatistik_video_sayisi": 192,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

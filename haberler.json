@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-28T01:57:32.353363+00:00",
+  "uretim_zamani": "2026-12-28T17:10:55.492778+00:00",
   "haberler": [
     {
-      "baslik": "Daniel Wegner'e göre düşünmemeye çalıştığın şey neden aklından çıkmıyor?",
-      "url": "https://tr.wikipedia.org/wiki/Beyaz_ay%C4%B1_problemi",
+      "baslik": "Kuyudaki kurbağanın öyküsü: denizi hiç görmeyen denize inanır mı?",
+      "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "wegner-beyaz-ayi",
-      "dusunur": "wegner",
-      "dusunur_adi": "Daniel Wegner",
-      "gelenek": "psikoloji",
+      "anahtar": "chuang-kuyu-kurbagasi",
+      "dusunur": "chuang-tzu",
+      "dusunur_adi": "Chuang Tzu",
+      "gelenek": "dogu",
       "temalar": [
-        "bastirma"
+        "algi"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Daniel Wegner ve arkadaşlarının 1987'de yayımlanan deneyinde katılımcılardan beş dakika boyunca beyaz bir ayıyı düşünmemeleri istendi; yine de ayı akıllarına dakikada bir kereden fazla geldi. Sonra ayıyı düşünmeleri serbest bırakılınca, önce bastırmaya çalışanlar onu baştan beri düşünenlerden daha sık düşündü. Bu geri tepme etkisi sonraki çalışmalarda her zaman aynı güçte çıkmadı.",
+      "baslik_kalibi": "kissa",
+      "kaynak_metin": "Zhuangzi'nin Güz Selleri bölümündeki benzetmeye göre kuyudaki kurbağaya denizden söz edemezsin, çünkü o yalnızca kuyusunu bilir. Yazın böceğine de buzu anlatamazsın, çünkü o yalnızca kendi mevsimini tanır.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

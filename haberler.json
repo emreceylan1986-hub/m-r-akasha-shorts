@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-28T17:10:55.492778+00:00",
+  "uretim_zamani": "2026-12-28T19:10:58.877899+00:00",
   "haberler": [
     {
-      "baslik": "Kuyudaki kurbağanın öyküsü: denizi hiç görmeyen denize inanır mı?",
-      "url": "https://tr.wikipedia.org/wiki/Zhuangzi",
+      "baslik": "İlim, kendin bilmektir (Yunus Emre)",
+      "url": "https://tr.wikipedia.org/wiki/Yunus_Emre",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "chuang-kuyu-kurbagasi",
-      "dusunur": "chuang-tzu",
-      "dusunur_adi": "Chuang Tzu",
-      "gelenek": "dogu",
+      "anahtar": "yunus-ilim",
+      "dusunur": "yunus-emre",
+      "dusunur_adi": "Yunus Emre",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "algi"
+        "kendini-bilme"
       ],
-      "baslik_kalibi": "kissa",
-      "kaynak_metin": "Zhuangzi'nin Güz Selleri bölümündeki benzetmeye göre kuyudaki kurbağaya denizden söz edemezsin, çünkü o yalnızca kuyusunu bilir. Yazın böceğine de buzu anlatamazsın, çünkü o yalnızca kendi mevsimini tanır.",
+      "baslik_kalibi": "sonda",
+      "kaynak_metin": "Yunus Emre'nin dizeleri: İlim ilim bilmektir, ilim kendin bilmektir. Sen kendini bilmezsin, ya nice okumaktır.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

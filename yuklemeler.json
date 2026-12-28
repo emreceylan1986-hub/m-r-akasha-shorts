@@ -19460,5 +19460,47 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Calming Royalty Free Piano - The Last Leaf” — Matthew C. Wright · https://www.jamendo.com/track/2344687 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-28T19:19:39",
+    "video_id": "_sKcvIo1Myg",
+    "title": "İlim, kendin bilmektir (Yunus Emre)",
+    "tags": [
+      "yunus emre",
+      "tasavvuf",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261228_191100.mp4",
+    "boyut_mb": 16.13,
+    "watch_url": "https://youtu.be/_sKcvIo1Myg",
+    "studio_url": "https://studio.youtube.com/video/_sKcvIo1Myg/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "sonda",
+    "istenen_kalip": "sonda",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Yunus Emre'nin dizeleri: İlim ilim bilmektir, ilim kendin bilmektir. Sen kendini bilmezsin, ya nice okumaktır.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 31.704,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Piano Waltz - Song of Seasons” — Matthew C. Wright · https://www.jamendo.com/track/2337265 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

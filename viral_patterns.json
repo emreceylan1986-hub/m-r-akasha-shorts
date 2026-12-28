@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-28T17:23:09Z",
+  "uretim": "2026-12-28T19:19:43Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 391,
-    "ortalama_izlenme": 138.45780051150896,
+    "ortalama_izlenme": 138.462915601023,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.28205128205128,
-    "ortalama_baslik_uzunluk": 62.2,
+    "video_sayisi": 196,
+    "ortalama_izlenme": 27.23469387755102,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -351,19 +351,19 @@
         15
       ],
       [
+        "yunus",
+        14
+      ],
+      [
+        "emre",
+        14
+      ],
+      [
         "gücü",
         13
       ],
       [
         "çakrası",
-        13
-      ],
-      [
-        "yunus",
-        13
-      ],
-      [
-        "emre",
         13
       ],
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        195
       ],
       [
         "farkındalık",
-        176
+        177
       ],
       [
         "felsefe",
-        173
+        174
       ],
       [
         "ruhsalgelişim",
-        169
+        170
       ],
       [
         "spiritüellik",
-        168
+        169
       ],
       [
         "türkçe",
-        115
+        116
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        56
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        45
+        46
       ],
       [
         "sufi",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ],
       [
-        "bireyleşme",
+        "mucizelerkursu",
         16
       ]
     ],
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 133,
-      "medyan_izlenme": 86.0
+      "adet": 132,
+      "medyan_izlenme": 87.0
     },
     "seslenme": {
       "adet": 22,
@@ -509,8 +509,8 @@
   },
   "dusunur_istatistik": {
     "lao-tzu": {
-      "adet": 33,
-      "medyan_izlenme": 75.0
+      "adet": 32,
+      "medyan_izlenme": 79.5
     },
     "jung": {
       "adet": 23,
@@ -661,8 +661,8 @@
       "medyan_izlenme": 95.0
     }
   },
-  "genel_medyan_izlenme": 85.0,
-  "istatistik_video_sayisi": 193,
+  "genel_medyan_izlenme": 85.5,
+  "istatistik_video_sayisi": 192,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

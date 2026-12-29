@@ -1,23 +1,28 @@
 {
-  "uretim_zamani": "2026-12-29T17:10:58.348497+00:00",
+  "uretim_zamani": "2026-12-29T18:11:03.044267+00:00",
   "haberler": [
     {
-      "baslik": "Adler'e göre yetersizlik duygusu bir kusur değil, bir başlangıç noktasıdır",
-      "url": "https://tr.wikipedia.org/wiki/Alfred_Adler",
+      "baslik": "Lao Tzu'nun üç hazinesi: sende hangisi eksik?",
+      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "adler-asagilik",
-      "dusunur": "adler",
-      "dusunur_adi": "Alfred Adler",
-      "gelenek": "psikoloji",
+      "anahtar": "tao-uc-hazine",
+      "dusunur": "lao-tzu",
+      "dusunur_adi": "Lao Tzu",
+      "gelenek": "dogu",
       "temalar": [
-        "yetersizlik"
+        "alcakgonulluluk"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Alfred Adler'e göre aşağılık duygusu her insanda vardır ve kişiyi gelişmeye iten bir güç olabilir. Sorun, bu duygunun kişiyi felç eden bir komplekse dönüşmesidir.",
-      "atif": null,
+      "baslik_kalibi": "liste",
+      "kaynak_metin": "Tao Te Ching'in 67. bölümü: Üç hazinem var, onları sıkı tutar korurum: birincisi şefkat, ikincisi tutumluluk, üçüncüsü dünyada öne geçmeye cüret etmemek.",
+      "atif": {
+        "eser": "Tao Te Ching",
+        "birim": "bölüm",
+        "no": 67,
+        "ana_imge": "üç hazine: şefkat, tutumluluk, öne geçmeye cüret etmemek"
+      },
       "url_dogrulandi": true,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."

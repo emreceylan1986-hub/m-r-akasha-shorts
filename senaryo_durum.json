@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
   "yukleme_sayisi": 720,
-  "guncelleme": "2026-12-29T17:17:17Z",
+  "guncelleme": "2026-12-29T18:17:00Z",
   "son_acilislar": [
-    "İçindeki o sıkıntıdan neden kaçıyorsun?",
     "Haklılığını korumak sevgiyi öldürür.",
     "Gözlerin ekrandan bir an kaymıyor.",
     "Her şeyi mükemmel yapmaya çalışıyorsun.",
@@ -23,10 +22,10 @@
     "Yıllardır okuyorsun ama hala huzursuzsun.",
     "Otobüste herkes sana bakıyor sanıyorsun.",
     "Evindeki eşyalar ruhunu sıkıştırıyor.",
-    "Herkesin başardığı yerde duraksıyorsun."
+    "Herkesin başardığı yerde duraksıyorsun.",
+    "Neden hep bir şeylerin peşindesin?"
   ],
   "son_kapanislar": [
-    "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
     "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
     "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
     "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
@@ -45,6 +44,7 @@
     "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
     "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
     "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
-    "Eksik gördüğün o yanınla barışıp adımı atacak mısın?"
+    "Eksik gördüğün o yanınla barışıp adımı atacak mısın?",
+    "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir."
   ]
 }

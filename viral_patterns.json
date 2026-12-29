@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-29T17:22:27Z",
+  "uretim": "2026-12-29T18:24:08Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 395,
-    "ortalama_izlenme": 137.95443037974684,
+    "ortalama_izlenme": 137.95696202531644,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -315,7 +315,7 @@
   },
   "dip": {
     "video_sayisi": 194,
-    "ortalama_izlenme": 27.443298969072163,
+    "ortalama_izlenme": 27.448453608247423,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 132,
-      "medyan_izlenme": 89.0
+      "adet": 133,
+      "medyan_izlenme": 88.0
     },
     "duz": {
       "adet": 21,
@@ -564,6 +564,10 @@
       "adet": 2,
       "medyan_izlenme": 103.0
     },
+    "patanjali": {
+      "adet": 2,
+      "medyan_izlenme": 71.0
+    },
     "gibran": {
       "adet": 2,
       "medyan_izlenme": 524.0
@@ -620,10 +624,6 @@
       "adet": 1,
       "medyan_izlenme": 176.0
     },
-    "patanjali": {
-      "adet": 1,
-      "medyan_izlenme": 71.0
-    },
     "musonius": {
       "adet": 1,
       "medyan_izlenme": 77.0
@@ -665,8 +665,8 @@
       "medyan_izlenme": 188.0
     }
   },
-  "genel_medyan_izlenme": 89.0,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 88.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

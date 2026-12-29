@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-29T21:18:29+00:00",
+  "uretim": "2026-12-29T22:15:32+00:00",
   "video_analizi": {
     "pn4-p4FIWXU": {
       "veri_nokta": 100,
@@ -248,37 +248,6 @@
           "saniye_yaklasik": 7.3
         }
       ]
-    },
-    "X9BHR85KhtM": {
-      "veri_nokta": 100,
-      "ilk_5sn_watch": 5.111,
-      "son_5sn_watch": 4.167,
-      "top_3_drop": [
-        {
-          "ratio_baslangic": 0.24,
-          "ratio_son": 0.25,
-          "watch_baslangic": 4.778,
-          "watch_son": 4.667,
-          "drop": 0.111,
-          "saniye_yaklasik": 8.8
-        },
-        {
-          "ratio_baslangic": 0.26,
-          "ratio_son": 0.27,
-          "watch_baslangic": 4.611,
-          "watch_son": 4.5,
-          "drop": 0.111,
-          "saniye_yaklasik": 9.5
-        },
-        {
-          "ratio_baslangic": 0.02,
-          "ratio_son": 0.03,
-          "watch_baslangic": 5.167,
-          "watch_son": 5.111,
-          "drop": 0.056,
-          "saniye_yaklasik": 1.1
-        }
-      ]
     }
   },
   "ortalama_drop_noktalari": {
@@ -293,19 +262,19 @@
       ],
       [
         0,
-        3
-      ],
-      [
-        8,
-        3
+        2
       ],
       [
         2,
         1
+      ],
+      [
+        8,
+        1
       ]
     ],
-    "toplam_video": 9
+    "toplam_video": 8
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (11 video), 6-8. sn (9 video), 0-2. sn (3 video), 8-10. sn (3 video), 2-4. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (11 video), 6-8. sn (9 video), 0-2. sn (2 video), 2-4. sn (1 video), 8-10. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

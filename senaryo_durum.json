@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 721,
-  "guncelleme": "2026-12-29T21:11:50Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 722,
+  "guncelleme": "2026-12-29T22:11:51Z",
   "son_acilislar": [
-    "Kahveni yudumlarken bir an durdun.",
     "Yabancının gözyaşı neden canını yakar?",
     "Her duyduğuna hemen inanıyorsun.",
     "Yine birini memnun etmeye çalışıyorsun.",
@@ -23,10 +22,10 @@
     "Neden hep bir şeylerin peşindesin?",
     "Dünyayı olduğu gibi göremiyorsun.",
     "Kahve kupan elinden düşüp kırıldı.",
-    "Geçmişe dönmek için can atıyorsun."
+    "Geçmişe dönmek için can atıyorsun.",
+    "O çok istediğin arabayı aldın."
   ],
   "son_kapanislar": [
-    "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
     "Derdi duyan kalp canlıdır.",
     "Ezberlerinle yaşamaya devam mı edeceksin, yoksa kendi deneyimine mi güveneceksin?",
     "Bugün sadece nefes al ve hiçbir koşula sığınmadan sadece var ol.",
@@ -45,6 +44,7 @@
     "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir.",
     "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?",
     "O anın içinde kalıp öfkenin yerine huzuru seçmeyi dene.",
-    "Akışın getirdiği yeni halini kucaklamak için kanala abone ol."
+    "Akışın getirdiği yeni halini kucaklamak için kanala abone ol.",
+    "Şimdi adımlarını yavaşlatıp o bandı durduracak mısın?"
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-29T21:11:06.282733+00:00",
+  "uretim_zamani": "2026-12-29T22:11:02.201214+00:00",
   "haberler": [
     {
-      "baslik": "Herakleitos'a göre aynı nehre iki kez girilmez",
-      "url": "https://tr.wikipedia.org/wiki/Heraklitos",
+      "baslik": "İstediğin her şeye kavuşunca mutluluğun neden eski yerine döner?",
+      "url": "https://tr.wikipedia.org/wiki/Hedonik_uyum",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "herakleitos-nehir",
-      "dusunur": "herakleitos",
-      "dusunur_adi": "Herakleitos",
-      "gelenek": "bati",
+      "anahtar": "brickman-hedonik",
+      "dusunur": "brickman",
+      "dusunur_adi": "Brickman ve Campbell",
+      "gelenek": "psikoloji",
       "temalar": [
-        "degisim"
+        "aliskanlik"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Herakleitos'a atfedilen söz: Aynı nehre iki kez girilmez; çünkü üzerine hep başka sular akar.",
+      "baslik_kalibi": "olunca",
+      "kaynak_metin": "Brickman ve Campbell 1971'de 'hedonik koşu bandı' benzetmesini ortaya attı: İnsan, iyi ya da kötü büyük olaylardan sonra zamanla alıştığı mutluluk düzeyine geri dönme eğilimindedir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

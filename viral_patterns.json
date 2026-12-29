@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-29T21:18:28Z",
+  "uretim": "2026-12-29T22:15:32Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 396,
-    "ortalama_izlenme": 137.7651515151515,
+    "ortalama_izlenme": 137.76767676767676,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.34020618556701,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.2,
     "ortalama_baslik_uzunluk": 62.2,
     "top_kelimeler": [
       [
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 134,
-      "medyan_izlenme": 87.0
+      "adet": 133,
+      "medyan_izlenme": 88.0
     },
     "seslenme": {
       "adet": 22,
@@ -572,10 +572,6 @@
       "adet": 2,
       "medyan_izlenme": 71.0
     },
-    "x-ismail-ankaravi": {
-      "adet": 1,
-      "medyan_izlenme": 65.0
-    },
     "x-ibn-haldun-ve-mukaddime": {
       "adet": 1,
       "medyan_izlenme": 2.0
@@ -665,8 +661,8 @@
       "medyan_izlenme": 188.0
     }
   },
-  "genel_medyan_izlenme": 89.0,
-  "istatistik_video_sayisi": 194,
+  "genel_medyan_izlenme": 90.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

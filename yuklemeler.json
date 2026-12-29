@@ -19673,5 +19673,47 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-29T22:15:28",
+    "video_id": "3uZjrB_c6QM",
+    "title": "İstediğin her şeye kavuşunca mutluluğun neden eski yerine döner?",
+    "tags": [
+      "brickman ve campbell",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261229_221103.mp4",
+    "boyut_mb": 16.1,
+    "watch_url": "https://youtu.be/3uZjrB_c6QM",
+    "studio_url": "https://studio.youtube.com/video/3uZjrB_c6QM/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 5,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "olunca",
+    "istenen_kalip": "olunca",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Brickman ve Campbell 1971'de 'hedonik koşu bandı' benzetmesini ortaya attı: İnsan, iyi ya da kötü büyük olaylardan sonra zamanla alıştığı mutluluk düzeyine geri dönme eğilimindedir.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 29.4,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Slow Royalty Free Piano - How Long Must I Wait” — Matthew C. Wright · https://www.jamendo.com/track/2340345 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

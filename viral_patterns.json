@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-29T19:19:10Z",
+  "uretim": "2026-12-29T20:17:38Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 133,
-      "medyan_izlenme": 88.0
+      "adet": 134,
+      "medyan_izlenme": 87.0
     },
     "seslenme": {
       "adet": 21,
@@ -548,6 +548,10 @@
       "adet": 3,
       "medyan_izlenme": 51.0
     },
+    "gibran": {
+      "adet": 3,
+      "medyan_izlenme": 65.0
+    },
     "epiktetos": {
       "adet": 2,
       "medyan_izlenme": 85.5
@@ -567,10 +571,6 @@
     "patanjali": {
       "adet": 2,
       "medyan_izlenme": 71.0
-    },
-    "gibran": {
-      "adet": 2,
-      "medyan_izlenme": 524.0
     },
     "x-ismail-ankaravi": {
       "adet": 1,
@@ -650,7 +650,7 @@
     },
     "neff": {
       "adet": 1,
-      "medyan_izlenme": 272.0
+      "medyan_izlenme": 273.0
     },
     "pascal": {
       "adet": 1,
@@ -665,8 +665,8 @@
       "medyan_izlenme": 188.0
     }
   },
-  "genel_medyan_izlenme": 89.0,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 88.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

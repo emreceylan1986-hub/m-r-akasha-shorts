@@ -1,95 +1,157 @@
 {
-  "uretim": "2026-12-29T19:19:10+00:00",
+  "uretim": "2026-12-29T20:17:39+00:00",
   "video_analizi": {
-    "cxIptDsaV4o": {
+    "pn4-p4FIWXU": {
       "veri_nokta": 100,
-      "ilk_5sn_watch": 1.133,
-      "son_5sn_watch": 0.2,
+      "ilk_5sn_watch": 1,
+      "son_5sn_watch": 0.083,
       "top_3_drop": [
         {
-          "ratio_baslangic": 0.25,
-          "ratio_son": 0.26,
-          "watch_baslangic": 0.6,
-          "watch_son": 0.467,
-          "drop": 0.133,
-          "saniye_yaklasik": 9.1
+          "ratio_baslangic": 0.13,
+          "ratio_son": 0.14,
+          "watch_baslangic": 1,
+          "watch_son": 0.833,
+          "drop": 0.167,
+          "saniye_yaklasik": 4.9
         },
         {
           "ratio_baslangic": 0.03,
           "ratio_son": 0.04,
-          "watch_baslangic": 1.2,
-          "watch_son": 1.133,
-          "drop": 0.067,
+          "watch_baslangic": 1.083,
+          "watch_son": 1,
+          "drop": 0.083,
+          "saniye_yaklasik": 1.4
+        },
+        {
+          "ratio_baslangic": 0.14,
+          "ratio_son": 0.15,
+          "watch_baslangic": 0.833,
+          "watch_son": 0.75,
+          "drop": 0.083,
+          "saniye_yaklasik": 5.2
+        }
+      ]
+    },
+    "DWAJBXNP6RM": {
+      "veri_nokta": 100,
+      "ilk_5sn_watch": 1,
+      "son_5sn_watch": 0.125,
+      "top_3_drop": [
+        {
+          "ratio_baslangic": 0.13,
+          "ratio_son": 0.14,
+          "watch_baslangic": 1.062,
+          "watch_son": 0.812,
+          "drop": 0.25,
+          "saniye_yaklasik": 4.9
+        },
+        {
+          "ratio_baslangic": 0.14,
+          "ratio_son": 0.15,
+          "watch_baslangic": 0.812,
+          "watch_son": 0.625,
+          "drop": 0.188,
+          "saniye_yaklasik": 5.2
+        },
+        {
+          "ratio_baslangic": 0.16,
+          "ratio_son": 0.17,
+          "watch_baslangic": 0.625,
+          "watch_son": 0.438,
+          "drop": 0.188,
+          "saniye_yaklasik": 6.0
+        }
+      ]
+    },
+    "cxIptDsaV4o": {
+      "veri_nokta": 100,
+      "ilk_5sn_watch": 1.177,
+      "son_5sn_watch": 0.235,
+      "top_3_drop": [
+        {
+          "ratio_baslangic": 0.2,
+          "ratio_son": 0.21,
+          "watch_baslangic": 0.882,
+          "watch_son": 0.765,
+          "drop": 0.118,
+          "saniye_yaklasik": 7.3
+        },
+        {
+          "ratio_baslangic": 0.03,
+          "ratio_son": 0.04,
+          "watch_baslangic": 1.235,
+          "watch_son": 1.177,
+          "drop": 0.059,
           "saniye_yaklasik": 1.4
         },
         {
           "ratio_baslangic": 0.05,
           "ratio_son": 0.06,
-          "watch_baslangic": 1.133,
-          "watch_son": 1.067,
-          "drop": 0.067,
+          "watch_baslangic": 1.177,
+          "watch_son": 1.118,
+          "drop": 0.059,
           "saniye_yaklasik": 2.1
         }
       ]
     },
     "nklw4AXfzm4": {
       "veri_nokta": 100,
-      "ilk_5sn_watch": 1,
-      "son_5sn_watch": 0.111,
+      "ilk_5sn_watch": 1.048,
+      "son_5sn_watch": 0.143,
       "top_3_drop": [
         {
           "ratio_baslangic": 0.18,
           "ratio_son": 0.19,
-          "watch_baslangic": 0.778,
-          "watch_son": 0.611,
-          "drop": 0.167,
+          "watch_baslangic": 0.809,
+          "watch_son": 0.667,
+          "drop": 0.143,
           "saniye_yaklasik": 6.7
         },
         {
           "ratio_baslangic": 0.15,
           "ratio_son": 0.16,
-          "watch_baslangic": 0.944,
-          "watch_son": 0.833,
-          "drop": 0.111,
+          "watch_baslangic": 1,
+          "watch_son": 0.905,
+          "drop": 0.095,
           "saniye_yaklasik": 5.6
         },
         {
-          "ratio_baslangic": 0.28,
-          "ratio_son": 0.29,
-          "watch_baslangic": 0.556,
-          "watch_son": 0.444,
-          "drop": 0.111,
-          "saniye_yaklasik": 10.1
+          "ratio_baslangic": 0.16,
+          "ratio_son": 0.17,
+          "watch_baslangic": 0.905,
+          "watch_son": 0.809,
+          "drop": 0.095,
+          "saniye_yaklasik": 6.0
         }
       ]
     },
     "--ZRg66_NXY": {
       "veri_nokta": 100,
-      "ilk_5sn_watch": 1.327,
-      "son_5sn_watch": 0.346,
+      "ilk_5sn_watch": 1.315,
+      "son_5sn_watch": 0.333,
       "top_3_drop": [
         {
           "ratio_baslangic": 0.14,
           "ratio_son": 0.15,
-          "watch_baslangic": 1.269,
-          "watch_son": 1.115,
-          "drop": 0.154,
+          "watch_baslangic": 1.259,
+          "watch_son": 1.111,
+          "drop": 0.148,
           "saniye_yaklasik": 5.2
         },
         {
           "ratio_baslangic": 0.15,
           "ratio_son": 0.16,
-          "watch_baslangic": 1.115,
-          "watch_son": 1.038,
-          "drop": 0.077,
+          "watch_baslangic": 1.111,
+          "watch_son": 1.037,
+          "drop": 0.074,
           "saniye_yaklasik": 5.6
         },
         {
           "ratio_baslangic": 0.2,
           "ratio_son": 0.21,
-          "watch_baslangic": 0.942,
-          "watch_son": 0.885,
-          "drop": 0.058,
+          "watch_baslangic": 0.944,
+          "watch_son": 0.889,
+          "drop": 0.055,
           "saniye_yaklasik": 7.3
         }
       ]
@@ -127,31 +189,31 @@
     },
     "rxI5skGI3fY": {
       "veri_nokta": 100,
-      "ilk_5sn_watch": 1.095,
-      "son_5sn_watch": 0.143,
+      "ilk_5sn_watch": 1.093,
+      "son_5sn_watch": 0.139,
       "top_3_drop": [
         {
           "ratio_baslangic": 0.15,
           "ratio_son": 0.16,
-          "watch_baslangic": 0.809,
-          "watch_son": 0.667,
-          "drop": 0.143,
+          "watch_baslangic": 0.814,
+          "watch_son": 0.674,
+          "drop": 0.14,
           "saniye_yaklasik": 5.6
         },
         {
           "ratio_baslangic": 0.11,
           "ratio_son": 0.12,
-          "watch_baslangic": 1.071,
-          "watch_son": 0.976,
-          "drop": 0.095,
+          "watch_baslangic": 1.07,
+          "watch_son": 0.977,
+          "drop": 0.093,
           "saniye_yaklasik": 4.2
         },
         {
           "ratio_baslangic": 0.13,
           "ratio_son": 0.14,
-          "watch_baslangic": 0.952,
-          "watch_son": 0.857,
-          "drop": 0.095,
+          "watch_baslangic": 0.953,
+          "watch_son": 0.86,
+          "drop": 0.093,
           "saniye_yaklasik": 4.9
         }
       ]
@@ -223,27 +285,27 @@
     "en_sik_kayb_saniyeleri": [
       [
         4,
-        7
+        11
       ],
       [
         6,
-        6
-      ],
-      [
-        8,
-        4
+        9
       ],
       [
         0,
-        2
+        3
+      ],
+      [
+        8,
+        3
       ],
       [
         2,
         1
       ]
     ],
-    "toplam_video": 7
+    "toplam_video": 9
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (7 video), 6-8. sn (6 video), 8-10. sn (4 video), 0-2. sn (2 video), 2-4. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 4-6. sn (11 video), 6-8. sn (9 video), 0-2. sn (3 video), 8-10. sn (3 video), 2-4. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-29T19:11:07.522991+00:00",
+  "uretim_zamani": "2026-12-29T20:11:13.634397+00:00",
   "haberler": [
     {
-      "baslik": "Gazâlî'ye göre kalp bir aynadır; paslanınca hiçbir şeyi göstermez",
-      "url": "https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE",
+      "baslik": "Aynı olaya başka bir gözle bakmak elinde mi?",
+      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gazali-ayna",
-      "dusunur": "gazali",
-      "dusunur_adi": "Gazâlî",
-      "gelenek": "tasavvuf",
+      "anahtar": "acim-huzur",
+      "dusunur": "acim",
+      "dusunur_adi": "Mucizeler Kursu",
+      "gelenek": "modern",
       "temalar": [
-        "kalp-aynasi"
+        "bakis"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Gazâlî, İhyâ'da kalbi bir aynaya benzetir: Ayna paslanınca görüntü vermez. Kalbin cilası, onu karartan şeylerden arınmaktır; ayna temizlenince hakikat onda kendiliğinden görünür.",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

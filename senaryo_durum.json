@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 720,
-  "guncelleme": "2026-12-29T19:11:44Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 721,
+  "guncelleme": "2026-12-29T20:12:22Z",
   "son_acilislar": [
-    "Gözlerin ekrandan bir an kaymıyor.",
     "Her şeyi mükemmel yapmaya çalışıyorsun.",
     "Kahveni yudumlarken bir an durdun.",
     "Yabancının gözyaşı neden canını yakar?",
@@ -23,10 +22,10 @@
     "Evindeki eşyalar ruhunu sıkıştırıyor.",
     "Herkesin başardığı yerde duraksıyorsun.",
     "Neden hep bir şeylerin peşindesin?",
-    "Dünyayı olduğu gibi göremiyorsun."
+    "Dünyayı olduğu gibi göremiyorsun.",
+    "Kahve kupan elinden düşüp kırıldı."
   ],
   "son_kapanislar": [
-    "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
     "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
     "Derdi duyan kalp canlıdır.",
@@ -45,6 +44,7 @@
     "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
     "Eksik gördüğün o yanınla barışıp adımı atacak mısın?",
     "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir.",
-    "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?"
+    "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?",
+    "O anın içinde kalıp öfkenin yerine huzuru seçmeyi dene."
   ]
 }

@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 719,
-  "guncelleme": "2026-12-29T00:53:26Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 720,
+  "guncelleme": "2026-12-29T17:17:17Z",
   "son_acilislar": [
-    "O masa yine sana bakıyor.",
     "İçindeki o sıkıntıdan neden kaçıyorsun?",
     "Haklılığını korumak sevgiyi öldürür.",
     "Gözlerin ekrandan bir an kaymıyor.",
@@ -23,10 +22,10 @@
     "Neden dünyan bu kadar dar?",
     "Yıllardır okuyorsun ama hala huzursuzsun.",
     "Otobüste herkes sana bakıyor sanıyorsun.",
-    "Evindeki eşyalar ruhunu sıkıştırıyor."
+    "Evindeki eşyalar ruhunu sıkıştırıyor.",
+    "Herkesin başardığı yerde duraksıyorsun."
   ],
   "son_kapanislar": [
-    "Zor olanı henüz kolayken yapmayı seçecek misin, yoksa o yükün altında ezilmeyi mi?",
     "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
     "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
     "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
@@ -45,6 +44,7 @@
     "Sınırların, zihninin kapandığı yerde başlar.",
     "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
     "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
-    "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol."
+    "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
+    "Eksik gördüğün o yanınla barışıp adımı atacak mısın?"
   ]
 }

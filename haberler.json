@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-29T00:52:09.389786+00:00",
+  "uretim_zamani": "2026-12-29T17:10:58.348497+00:00",
   "haberler": [
     {
-      "baslik": "Thoreau'ya göre hayatındaki şeylerin kaçı gerçekten gerekli?",
-      "url": "https://tr.wikipedia.org/wiki/Henry_David_Thoreau",
+      "baslik": "Adler'e göre yetersizlik duygusu bir kusur değil, bir başlangıç noktasıdır",
+      "url": "https://tr.wikipedia.org/wiki/Alfred_Adler",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "thoreau-sadelik",
-      "dusunur": "thoreau",
-      "dusunur_adi": "Thoreau",
-      "gelenek": "bati",
+      "anahtar": "adler-asagilik",
+      "dusunur": "adler",
+      "dusunur_adi": "Alfred Adler",
+      "gelenek": "psikoloji",
       "temalar": [
-        "sadelik"
+        "yetersizlik"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Thoreau Walden'da insanların çoğunun sessiz bir umutsuzluk içinde yaşadığını yazar ve çareyi sadelikte görür: işlerini ikiye üçe indir, yüze bine değil; sadeleş.",
+      "kaynak_metin": "Alfred Adler'e göre aşağılık duygusu her insanda vardır ve kişiyi gelişmeye iten bir güç olabilir. Sorun, bu duygunun kişiyi felç eden bir komplekse dönüşmesidir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

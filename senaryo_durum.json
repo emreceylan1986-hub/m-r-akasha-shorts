@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
   "yukleme_sayisi": 720,
-  "guncelleme": "2026-12-29T18:17:00Z",
+  "guncelleme": "2026-12-29T19:11:44Z",
   "son_acilislar": [
-    "Haklılığını korumak sevgiyi öldürür.",
     "Gözlerin ekrandan bir an kaymıyor.",
     "Her şeyi mükemmel yapmaya çalışıyorsun.",
     "Kahveni yudumlarken bir an durdun.",
@@ -23,10 +22,10 @@
     "Otobüste herkes sana bakıyor sanıyorsun.",
     "Evindeki eşyalar ruhunu sıkıştırıyor.",
     "Herkesin başardığı yerde duraksıyorsun.",
-    "Neden hep bir şeylerin peşindesin?"
+    "Neden hep bir şeylerin peşindesin?",
+    "Dünyayı olduğu gibi göremiyorsun."
   ],
   "son_kapanislar": [
-    "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
     "Bu akşam parmaklarının altındaki akışa kendini serbestçe bırak.",
     "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
@@ -45,6 +44,7 @@
     "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
     "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
     "Eksik gördüğün o yanınla barışıp adımı atacak mısın?",
-    "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir."
+    "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir.",
+    "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?"
   ]
 }

@@ -1,28 +1,23 @@
 {
-  "uretim_zamani": "2026-12-29T18:11:03.044267+00:00",
+  "uretim_zamani": "2026-12-29T19:11:07.522991+00:00",
   "haberler": [
     {
-      "baslik": "Lao Tzu'nun üç hazinesi: sende hangisi eksik?",
-      "url": "https://tr.wikipedia.org/wiki/Tao_Te_Ching",
+      "baslik": "Gazâlî'ye göre kalp bir aynadır; paslanınca hiçbir şeyi göstermez",
+      "url": "https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "tao-uc-hazine",
-      "dusunur": "lao-tzu",
-      "dusunur_adi": "Lao Tzu",
-      "gelenek": "dogu",
+      "anahtar": "gazali-ayna",
+      "dusunur": "gazali",
+      "dusunur_adi": "Gazâlî",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "alcakgonulluluk"
+        "kalp-aynasi"
       ],
-      "baslik_kalibi": "liste",
-      "kaynak_metin": "Tao Te Ching'in 67. bölümü: Üç hazinem var, onları sıkı tutar korurum: birincisi şefkat, ikincisi tutumluluk, üçüncüsü dünyada öne geçmeye cüret etmemek.",
-      "atif": {
-        "eser": "Tao Te Ching",
-        "birim": "bölüm",
-        "no": 67,
-        "ana_imge": "üç hazine: şefkat, tutumluluk, öne geçmeye cüret etmemek"
-      },
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Gazâlî, İhyâ'da kalbi bir aynaya benzetir: Ayna paslanınca görüntü vermez. Kalbin cilası, onu karartan şeylerden arınmaktır; ayna temizlenince hakikat onda kendiliğinden görünür.",
+      "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."

@@ -19630,5 +19630,48 @@
       "iskelet": "yanlis-inanc"
     },
     "muzik_atfi": "🎵 Müzik: “Pursuit of Life” — Matthew C. Wright · https://www.jamendo.com/track/2337191 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-29T21:18:25",
+    "video_id": "5qkF_ey9Wqs",
+    "title": "Herakleitos'a göre aynı nehre iki kez girilmez",
+    "tags": [
+      "herakleitos",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261229_211107.mp4",
+    "boyut_mb": 26.33,
+    "watch_url": "https://youtu.be/5qkF_ey9Wqs",
+    "studio_url": "https://studio.youtube.com/video/5qkF_ey9Wqs/edit",
+    "denetim_notu": "Pre-publish QC: hook skor 4/10 — Generic person looking out a window with unrelated Turkish text; fails to visually connect to Heraclitus or philosophy instantly.",
+    "denetim_karari": "UYGUN",
+    "hook_skor": 4,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Herakleitos'a atfedilen söz: Aynı nehre iki kez girilmez; çünkü üzerine hep başka sular akar.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 28.632,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

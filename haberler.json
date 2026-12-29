@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-29T20:11:13.634397+00:00",
+  "uretim_zamani": "2026-12-29T21:11:06.282733+00:00",
   "haberler": [
     {
-      "baslik": "Aynı olaya başka bir gözle bakmak elinde mi?",
-      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "baslik": "Herakleitos'a göre aynı nehre iki kez girilmez",
+      "url": "https://tr.wikipedia.org/wiki/Heraklitos",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "acim-huzur",
-      "dusunur": "acim",
-      "dusunur_adi": "Mucizeler Kursu",
-      "gelenek": "modern",
+      "anahtar": "herakleitos-nehir",
+      "dusunur": "herakleitos",
+      "dusunur_adi": "Herakleitos",
+      "gelenek": "bati",
       "temalar": [
-        "bakis"
+        "degisim"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Herakleitos'a atfedilen söz: Aynı nehre iki kez girilmez; çünkü üzerine hep başka sular akar.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

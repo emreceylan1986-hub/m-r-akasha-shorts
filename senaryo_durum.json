@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
   "yukleme_sayisi": 721,
-  "guncelleme": "2026-12-29T20:12:22Z",
+  "guncelleme": "2026-12-29T21:11:50Z",
   "son_acilislar": [
-    "Her şeyi mükemmel yapmaya çalışıyorsun.",
     "Kahveni yudumlarken bir an durdun.",
     "Yabancının gözyaşı neden canını yakar?",
     "Her duyduğuna hemen inanıyorsun.",
@@ -23,10 +22,10 @@
     "Herkesin başardığı yerde duraksıyorsun.",
     "Neden hep bir şeylerin peşindesin?",
     "Dünyayı olduğu gibi göremiyorsun.",
-    "Kahve kupan elinden düşüp kırıldı."
+    "Kahve kupan elinden düşüp kırıldı.",
+    "Geçmişe dönmek için can atıyorsun."
   ],
   "son_kapanislar": [
-    "Kendine şefkatle yaklaşmak için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Gün biterken bu anı tekrar yaşamaya hazır mısın?",
     "Derdi duyan kalp canlıdır.",
     "Ezberlerinle yaşamaya devam mı edeceksin, yoksa kendi deneyimine mi güveneceksin?",
@@ -45,6 +44,7 @@
     "Eksik gördüğün o yanınla barışıp adımı atacak mısın?",
     "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir.",
     "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?",
-    "O anın içinde kalıp öfkenin yerine huzuru seçmeyi dene."
+    "O anın içinde kalıp öfkenin yerine huzuru seçmeyi dene.",
+    "Akışın getirdiği yeni halini kucaklamak için kanala abone ol."
   ]
 }

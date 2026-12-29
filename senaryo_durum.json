@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
-  "yukleme_sayisi": 718,
-  "guncelleme": "2026-12-28T20:13:06Z",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
+  "yukleme_sayisi": 719,
+  "guncelleme": "2026-12-29T00:53:26Z",
   "son_acilislar": [
-    "On güzel sözü hemen unuttun.",
     "O masa yine sana bakıyor.",
     "İçindeki o sıkıntıdan neden kaçıyorsun?",
     "Haklılığını korumak sevgiyi öldürür.",
@@ -23,10 +22,10 @@
     "Aklından bir şeyi atmaya çalışıyorsun.",
     "Neden dünyan bu kadar dar?",
     "Yıllardır okuyorsun ama hala huzursuzsun.",
-    "Otobüste herkes sana bakıyor sanıyorsun."
+    "Otobüste herkes sana bakıyor sanıyorsun.",
+    "Evindeki eşyalar ruhunu sıkıştırıyor."
   ],
   "son_kapanislar": [
-    "Bu döngüyü fark etmek için Aydınlanmanın Doruk Noktası kanalını takip et.",
     "Zor olanı henüz kolayken yapmayı seçecek misin, yoksa o yükün altında ezilmeyi mi?",
     "Kapıyı kapatmak yerine ev sahibi ol ve o konuğu içeri buyur et.",
     "Kırgınlıkları beslemeye devam mı edeceksin, yoksa serbest bırakıp hafifleyecek misin?",
@@ -45,6 +44,7 @@
     "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?",
     "Sınırların, zihninin kapandığı yerde başlar.",
     "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
-    "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak."
+    "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
+    "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol."
   ]
 }

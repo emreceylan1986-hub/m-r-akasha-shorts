@@ -1,24 +1,24 @@
 {
-  "uretim_zamani": "2026-12-28T20:11:11.175812+00:00",
+  "uretim_zamani": "2026-12-29T00:52:09.389786+00:00",
   "haberler": [
     {
-      "baslik": "Herkesin sana baktığını düşünüyorsun; peki gerçekten bakan kaç kişi?",
-      "url": "",
+      "baslik": "Thoreau'ya göre hayatındaki şeylerin kaçı gerçekten gerekli?",
+      "url": "https://tr.wikipedia.org/wiki/Henry_David_Thoreau",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "gilovich-spot",
-      "dusunur": "gilovich",
-      "dusunur_adi": "Thomas Gilovich",
-      "gelenek": "psikoloji",
+      "anahtar": "thoreau-sadelik",
+      "dusunur": "thoreau",
+      "dusunur_adi": "Thoreau",
+      "gelenek": "bati",
       "temalar": [
-        "bakislar"
+        "sadelik"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Thomas Gilovich ve arkadaşlarının 2000'de yayımlanan deneyleri şunu gösterdi: İnsanlar, başkalarının kendilerini ne kadar fark ettiğini sürekli olduğundan fazla tahmin ediyor. Buna spot ışığı etkisi denir.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Thoreau Walden'da insanların çoğunun sessiz bir umutsuzluk içinde yaşadığını yazar ve çareyi sadelikte görür: işlerini ikiye üçe indir, yüze bine değil; sadeleş.",
       "atif": null,
-      "url_dogrulandi": false,
+      "url_dogrulandi": true,
       "secim_seviyesi": 0,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."
     }

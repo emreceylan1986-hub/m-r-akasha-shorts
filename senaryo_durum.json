@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 725,
-  "guncelleme": "2026-12-30T21:11:52Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 726,
+  "guncelleme": "2026-12-30T22:12:29Z",
   "son_acilislar": [
-    "Zihnindeki aynı soru dönüp duruyor.",
     "Neden zihnin hiç susmuyor?",
     "Sıkıntıdan kaçarak huzur bulamazsın.",
     "Eski bir fotoğraf çıkıverdi karşına.",
@@ -23,10 +22,10 @@
     "Sana yapılan haksızlığa hâlâ öfkeli misin?",
     "İçindeki o sönmeyen sancı ne?",
     "Market rafında saatlerce duruyorsun.",
-    "Biri sana yaklaşınca geri çekiliyorsun."
+    "Biri sana yaklaşınca geri çekiliyorsun.",
+    "Bütün dünya üzerine yıkılıyor gibi."
   ],
   "son_kapanislar": [
-    "Düşünceyi değiştiremiyorsan, onunla sessizce savaşmayı ne zaman bırakacaksın?",
     "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
     "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?",
     "Şimdi o eski fotoğrafa kızmadan bakmayı dene.",
@@ -45,6 +44,7 @@
     "Zihnindeki o savaşı bitirmenin tek yolu silahı yere bırakmaktır.",
     "Bu çağrıyı susturacak mısın, yoksa sesine kulak mı vereceksin?",
     "Şimdi sadece önündeki tek bir adıma odaklan.",
-    "Korkusuzca bağ kurabilmek için kanala abone ol."
+    "Korkusuzca bağ kurabilmek için kanala abone ol.",
+    "Göğsündeki o sönmeyen ateşi hissetmeye hazır mısın?"
   ]
 }

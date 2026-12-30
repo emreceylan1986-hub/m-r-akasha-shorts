@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-30T22:17:31Z",
+  "uretim": "2026-12-30T22:48:45Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 399,
-    "ortalama_izlenme": 137.45363408521303,
+    "video_sayisi": 400,
+    "ortalama_izlenme": 137.4875,
     "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        399
+        400
       ],
       [
         "felsefe",
-        362
+        363
       ],
       [
         "farkındalık",
-        359
+        360
       ],
       [
         "spiritüellik",
-        321
+        322
       ],
       [
         "ruhsalgelişim",
-        314
+        315
       ],
       [
         "türkçe",
-        225
+        226
       ],
       [
         "içselyolculuk",
-        171
+        172
       ],
       [
         "içsel yolculuk",
@@ -278,7 +278,7 @@
       ],
       [
         "psikoloji",
-        81
+        82
       ],
       [
         "carljung",
@@ -314,8 +314,8 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.08205128205128,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.45876288659794,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        169
-      ],
-      [
-        "spiritüellik",
         168
       ],
       [
+        "spiritüellik",
+        167
+      ],
+      [
         "türkçe",
-        115
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        56
+        55
       ],
       [
         "zihin",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "psikoloji",
-        17
+        "mucizelerkursu",
+        16
       ],
       [
-        "mucizelerkursu",
+        "bireyleşme",
         16
       ]
     ],
@@ -488,7 +488,7 @@
     },
     "soru": {
       "adet": 4,
-      "medyan_izlenme": 159.5
+      "medyan_izlenme": 159.0
     },
     "olunca": {
       "adet": 4,
@@ -496,7 +496,7 @@
     },
     "sonda": {
       "adet": 4,
-      "medyan_izlenme": 115.5
+      "medyan_izlenme": 116.0
     },
     "kissa": {
       "adet": 3,
@@ -614,7 +614,7 @@
     },
     "leibniz": {
       "adet": 1,
-      "medyan_izlenme": 138.0
+      "medyan_izlenme": 136.0
     },
     "hallac": {
       "adet": 1,

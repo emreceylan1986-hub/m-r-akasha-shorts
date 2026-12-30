@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
   "yukleme_sayisi": 726,
-  "guncelleme": "2026-12-30T22:12:29Z",
+  "guncelleme": "2026-12-30T22:42:36Z",
   "son_acilislar": [
-    "Neden zihnin hiç susmuyor?",
     "Sıkıntıdan kaçarak huzur bulamazsın.",
     "Eski bir fotoğraf çıkıverdi karşına.",
     "Şehir değiştirmek içindeki yükü hafifletmedi.",
@@ -23,10 +22,10 @@
     "İçindeki o sönmeyen sancı ne?",
     "Market rafında saatlerce duruyorsun.",
     "Biri sana yaklaşınca geri çekiliyorsun.",
-    "Bütün dünya üzerine yıkılıyor gibi."
+    "Bütün dünya üzerine yıkılıyor gibi.",
+    "Neden aynı acıyı defalarca yaşıyorsun?"
   ],
   "son_kapanislar": [
-    "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
     "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?",
     "Şimdi o eski fotoğrafa kızmadan bakmayı dene.",
     "Bu kaçışı bitirmek için Aydınlanmanın Doruk Noktası'na abone ol.",
@@ -45,6 +44,7 @@
     "Bu çağrıyı susturacak mısın, yoksa sesine kulak mı vereceksin?",
     "Şimdi sadece önündeki tek bir adıma odaklan.",
     "Korkusuzca bağ kurabilmek için kanala abone ol.",
-    "Göğsündeki o sönmeyen ateşi hissetmeye hazır mısın?"
+    "Göğsündeki o sönmeyen ateşi hissetmeye hazır mısın?",
+    "Canını acıtan şey yaşadığın olayın kendisi değildir."
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-30T22:11:26.306706+00:00",
+  "uretim_zamani": "2026-12-30T22:41:03.256946+00:00",
   "haberler": [
     {
-      "baslik": "Kışın ortasında bile içinde yenilmez bir yaz taşıyorsun",
-      "url": "https://tr.wikipedia.org/wiki/Albert_Camus",
+      "baslik": "Budizm'deki iki ok: canını asıl yakan hangisi?",
+      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "camus-yenilmez-yaz",
-      "dusunur": "camus",
-      "dusunur_adi": "Albert Camus",
-      "gelenek": "bati",
+      "anahtar": "buda-iki-ok",
+      "dusunur": "buda",
+      "dusunur_adi": "Buda",
+      "gelenek": "dogu",
       "temalar": [
-        "cesaret"
+        "aci-pisme"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Albert Camus Tipasa'ya Dönüş denemesinde, kışın ortasında içinde yenilmez bir yaz olduğunu sonunda öğrendiğini yazar.",
+      "baslik_kalibi": "liste",
+      "kaynak_metin": "Sallatha Sutta'da (Ok Söylevi) Buda şunu anlatır: Acı veren bir duyguyla karşılaşıp dövünen kişi, bir okla vurulduktan sonra ikinci bir okla daha vurulmuş gibidir. Birinci ok bedenin acısıdır; ikincisini zihin ekler.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

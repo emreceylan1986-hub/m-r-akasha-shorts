@@ -19843,5 +19843,48 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-30T22:48:43",
+    "video_id": "ambRoNvKsPM",
+    "title": "Budizm'deki iki ok: canını asıl yakan hangisi?",
+    "tags": [
+      "buda",
+      "doğu felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "private",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261230_224104.mp4",
+    "boyut_mb": 25.23,
+    "watch_url": "https://youtu.be/ambRoNvKsPM",
+    "studio_url": "https://studio.youtube.com/video/ambRoNvKsPM/edit",
+    "denetim_notu": "Pre-publish QC: hook skor 3/10 — No Buddha or Buddhism elements shown, text overlay obscures a generic, static close-up face.",
+    "denetim_karari": "UYGUN",
+    "hook_skor": 3,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "liste",
+    "istenen_kalip": "liste",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Sallatha Sutta'da (Ok Söylevi) Buda şunu anlatır: Acı veren bir duyguyla karşılaşıp dövünen kişi, bir okla vurulduktan sonra ikinci bir okla daha vurulmuş gibidir. Birinci ok bedenin acısıdır; ikincis",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 1,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 41.784,
+      "iskelet": "soru-cevap-dongu"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

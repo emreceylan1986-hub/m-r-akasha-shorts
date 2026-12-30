@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-30T19:10:53.704838+00:00",
+  "uretim_zamani": "2026-12-30T20:11:19.224041+00:00",
   "haberler": [
     {
-      "baslik": "Mesnevi'nin ilk öyküsü: ney neden inler?",
-      "url": "https://tr.wikipedia.org/wiki/Mesnevi",
+      "baslik": "Seçeneğin çoğaldıkça kaygın neden artıyor?",
+      "url": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "mevlana-ney",
-      "dusunur": "mevlana",
-      "dusunur_adi": "Mevlânâ",
-      "gelenek": "tasavvuf",
+      "anahtar": "kierkegaard-kaygi",
+      "dusunur": "kierkegaard",
+      "dusunur_adi": "Kierkegaard",
+      "gelenek": "bati",
       "temalar": [
-        "ozlem"
+        "korku"
       ],
-      "baslik_kalibi": "kissa",
-      "kaynak_metin": "Mesnevi şu dizelerle açılır: Dinle, bu ney nasıl şikâyet ediyor, ayrılıkları nasıl anlatıyor. Ney, kesilip koparıldığı kamışlığa duyduğu özlemi dile getirir.",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Kierkegaard Kaygı Kavramı'nda kaygıyı baş dönmesine benzetir: açılan uçuruma bakan kişinin başı döner; bunun nedeni uçurum kadar onun kendi gözüdür, çünkü aşağı bakmasa başı dönmezdi. Bu yüzden ona göre kaygı özgürlüğün baş dönmesidir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

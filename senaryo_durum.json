@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 724,
-  "guncelleme": "2026-12-30T19:12:41Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 725,
+  "guncelleme": "2026-12-30T20:14:59Z",
   "son_acilislar": [
-    "Yine birini memnun etmeye çalışıyorsun.",
     "İçinde sürekli bir savaş var.",
     "Zihnindeki aynı soru dönüp duruyor.",
     "Neden zihnin hiç susmuyor?",
@@ -23,10 +22,10 @@
     "Geçmişe dönmek için can atıyorsun.",
     "O çok istediğin arabayı aldın.",
     "Sana yapılan haksızlığa hâlâ öfkeli misin?",
-    "İçindeki o sönmeyen sancı ne?"
+    "İçindeki o sönmeyen sancı ne?",
+    "Market rafında saatlerce duruyorsun."
   ],
   "son_kapanislar": [
-    "Bugün sadece nefes al ve hiçbir koşula sığınmadan sadece var ol.",
     "Özgürleşmek için Aydınlanmanın Doruk Noktası kanalına abone ol.",
     "Düşünceyi değiştiremiyorsan, onunla sessizce savaşmayı ne zaman bırakacaksın?",
     "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
@@ -45,6 +44,7 @@
     "Akışın getirdiği yeni halini kucaklamak için kanala abone ol.",
     "Şimdi adımlarını yavaşlatıp o bandı durduracak mısın?",
     "Zihnindeki o savaşı bitirmenin tek yolu silahı yere bırakmaktır.",
-    "Bu çağrıyı susturacak mısın, yoksa sesine kulak mı vereceksin?"
+    "Bu çağrıyı susturacak mısın, yoksa sesine kulak mı vereceksin?",
+    "Şimdi sadece önündeki tek bir adıma odaklan."
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-30T19:19:26Z",
+  "uretim": "2026-12-30T20:19:39Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,9 +158,9 @@
     ]
   },
   "orta": {
-    "video_sayisi": 398,
-    "ortalama_izlenme": 137.61557788944722,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 399,
+    "ortalama_izlenme": 137.42606516290726,
+    "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
         "jung",
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        398
+        399
       ],
       [
         "felsefe",
-        361
+        362
       ],
       [
         "farkındalık",
-        358
+        359
       ],
       [
         "spiritüellik",
-        320
+        321
       ],
       [
         "ruhsalgelişim",
-        313
+        314
       ],
       [
         "türkçe",
-        224
+        225
       ],
       [
         "içselyolculuk",
-        170
+        171
       ],
       [
         "içsel yolculuk",
@@ -278,7 +278,7 @@
       ],
       [
         "psikoloji",
-        80
+        81
       ],
       [
         "carljung",
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.08205128205128,
-    "ortalama_baslik_uzunluk": 61.9,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.216494845360824,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        169
-      ],
-      [
-        "spiritüellik",
         168
       ],
       [
+        "spiritüellik",
+        167
+      ],
+      [
         "türkçe",
-        115
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        56
+        55
       ],
       [
         "zihin",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "psikoloji",
-        17
+        "mucizelerkursu",
+        16
       ],
       [
-        "mucizelerkursu",
+        "bireyleşme",
         16
       ]
     ],
@@ -486,21 +486,21 @@
       "adet": 5,
       "medyan_izlenme": 44.0
     },
+    "soru": {
+      "adet": 4,
+      "medyan_izlenme": 159.5
+    },
     "olunca": {
       "adet": 4,
       "medyan_izlenme": 113.5
     },
-    "soru": {
-      "adet": 3,
-      "medyan_izlenme": 219.0
+    "sonda": {
+      "adet": 4,
+      "medyan_izlenme": 115.5
     },
     "kissa": {
       "adet": 3,
       "medyan_izlenme": 87.0
-    },
-    "sonda": {
-      "adet": 3,
-      "medyan_izlenme": 127.0
     },
     "liste": {
       "adet": 1,
@@ -529,8 +529,8 @@
       "medyan_izlenme": 65.5
     },
     "yunus-emre": {
-      "adet": 8,
-      "medyan_izlenme": 53.0
+      "adet": 9,
+      "medyan_izlenme": 54.0
     },
     "ibn-arabi": {
       "adet": 6,
@@ -665,8 +665,8 @@
       "medyan_izlenme": 100.0
     }
   },
-  "genel_medyan_izlenme": 90.0,
-  "istatistik_video_sayisi": 193,
+  "genel_medyan_izlenme": 91.0,
+  "istatistik_video_sayisi": 195,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

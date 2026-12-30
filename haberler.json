@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-29T22:11:02.201214+00:00",
+  "uretim_zamani": "2026-12-30T17:10:50.948878+00:00",
   "haberler": [
     {
-      "baslik": "İstediğin her şeye kavuşunca mutluluğun neden eski yerine döner?",
-      "url": "https://tr.wikipedia.org/wiki/Hedonik_uyum",
+      "baslik": "Dhammapada'ya göre nefret nefretle dinmez",
+      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "brickman-hedonik",
-      "dusunur": "brickman",
-      "dusunur_adi": "Brickman ve Campbell",
-      "gelenek": "psikoloji",
+      "anahtar": "buda-nefret",
+      "dusunur": "buda",
+      "dusunur_adi": "Buda",
+      "gelenek": "dogu",
       "temalar": [
-        "aliskanlik"
+        "affetme"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Brickman ve Campbell 1971'de 'hedonik koşu bandı' benzetmesini ortaya attı: İnsan, iyi ya da kötü büyük olaylardan sonra zamanla alıştığı mutluluk düzeyine geri dönme eğilimindedir.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Dhammapada'nın beşinci dizesi: Bu dünyada nefret asla nefretle dinmez; nefret ancak nefretsizlikle diner. Bu, kadim bir yasadır.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

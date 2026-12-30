@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-29T22:15:32Z",
+  "uretim": "2026-12-30T17:17:04Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.6363636363636,
+    "ortalama_izlenme": 884.7272727272727,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 396,
-    "ortalama_izlenme": 137.76767676767676,
+    "video_sayisi": 398,
+    "ortalama_izlenme": 137.6180904522613,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -246,47 +246,47 @@
     "top_tagler": [
       [
         "shorts",
-        396
+        398
       ],
       [
         "felsefe",
-        359
+        361
       ],
       [
         "farkındalık",
-        356
+        358
       ],
       [
         "spiritüellik",
-        318
+        320
       ],
       [
         "ruhsalgelişim",
-        311
+        313
       ],
       [
         "türkçe",
-        222
+        224
       ],
       [
         "içselyolculuk",
-        168
+        170
       ],
       [
         "içsel yolculuk",
         123
       ],
       [
+        "psikoloji",
+        80
+      ],
+      [
         "carljung",
         78
       ],
       [
-        "psikoloji",
-        78
-      ],
-      [
         "tasavvuf",
-        77
+        78
       ],
       [
         "bireyleşme",
@@ -308,15 +308,15 @@
     "ornek_basliklar": [
       "Demeter'in Yası: Ruhun Kışı ve İçsel Dönüşüm",
       "carl jung felsefesinde rüyada tekrarlanan sokak ve ruhun düğümü",
-      "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri",
       "Carl Jung ve eşzamanlılık: Hayatındaki rastlantıların gizli dili",
+      "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri",
       "Bedeninde hissettiğin o ağrı zihninde sakladığın söylenmemiş sözlerdir"
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.2,
-    "ortalama_baslik_uzunluk": 62.2,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.211340206185568,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -488,7 +488,7 @@
     },
     "olunca": {
       "adet": 4,
-      "medyan_izlenme": 113.0
+      "medyan_izlenme": 113.5
     },
     "soru": {
       "adet": 3,
@@ -496,7 +496,7 @@
     },
     "sonda": {
       "adet": 3,
-      "medyan_izlenme": 126.0
+      "medyan_izlenme": 127.0
     },
     "kissa": {
       "adet": 2,
@@ -529,8 +529,8 @@
       "medyan_izlenme": 65.5
     },
     "yunus-emre": {
-      "adet": 9,
-      "medyan_izlenme": 54.0
+      "adet": 8,
+      "medyan_izlenme": 53.0
     },
     "ibn-arabi": {
       "adet": 6,
@@ -634,7 +634,7 @@
     },
     "haci-bektas": {
       "adet": 1,
-      "medyan_izlenme": 121.0
+      "medyan_izlenme": 125.0
     },
     "festinger": {
       "adet": 1,
@@ -642,7 +642,7 @@
     },
     "dostoyevski": {
       "adet": 1,
-      "medyan_izlenme": 126.0
+      "medyan_izlenme": 127.0
     },
     "neff": {
       "adet": 1,
@@ -658,7 +658,11 @@
     },
     "rogers": {
       "adet": 1,
-      "medyan_izlenme": 188.0
+      "medyan_izlenme": 190.0
+    },
+    "wegner": {
+      "adet": 1,
+      "medyan_izlenme": 100.0
     }
   },
   "genel_medyan_izlenme": 90.0,

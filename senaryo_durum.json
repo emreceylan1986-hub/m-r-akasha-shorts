@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 722,
-  "guncelleme": "2026-12-29T22:11:51Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 723,
+  "guncelleme": "2026-12-30T17:11:29Z",
   "son_acilislar": [
-    "Yabancının gözyaşı neden canını yakar?",
     "Her duyduğuna hemen inanıyorsun.",
     "Yine birini memnun etmeye çalışıyorsun.",
     "İçinde sürekli bir savaş var.",
@@ -23,10 +22,10 @@
     "Dünyayı olduğu gibi göremiyorsun.",
     "Kahve kupan elinden düşüp kırıldı.",
     "Geçmişe dönmek için can atıyorsun.",
-    "O çok istediğin arabayı aldın."
+    "O çok istediğin arabayı aldın.",
+    "Sana yapılan haksızlığa hâlâ öfkeli misin?"
   ],
   "son_kapanislar": [
-    "Derdi duyan kalp canlıdır.",
     "Ezberlerinle yaşamaya devam mı edeceksin, yoksa kendi deneyimine mi güveneceksin?",
     "Bugün sadece nefes al ve hiçbir koşula sığınmadan sadece var ol.",
     "Özgürleşmek için Aydınlanmanın Doruk Noktası kanalına abone ol.",
@@ -45,6 +44,7 @@
     "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?",
     "O anın içinde kalıp öfkenin yerine huzuru seçmeyi dene.",
     "Akışın getirdiği yeni halini kucaklamak için kanala abone ol.",
-    "Şimdi adımlarını yavaşlatıp o bandı durduracak mısın?"
+    "Şimdi adımlarını yavaşlatıp o bandı durduracak mısın?",
+    "Zihnindeki o savaşı bitirmenin tek yolu silahı yere bırakmaktır."
   ]
 }

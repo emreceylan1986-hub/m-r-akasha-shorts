@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-30T17:17:04Z",
+  "uretim": "2026-12-30T19:19:26Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 398,
-    "ortalama_izlenme": 137.6180904522613,
+    "ortalama_izlenme": 137.61557788944722,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.211340206185568,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.08205128205128,
+    "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        194
       ],
       [
         "farkındalık",
-        175
+        176
       ],
       [
         "felsefe",
-        172
+        173
       ],
       [
         "ruhsalgelişim",
-        168
+        169
       ],
       [
         "spiritüellik",
-        167
+        168
       ],
       [
         "türkçe",
-        114
+        115
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        56
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        45
+        46
       ],
       [
         "sufi",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ],
       [
-        "bireyleşme",
+        "mucizelerkursu",
         16
       ]
     ],
@@ -479,8 +479,8 @@
       "medyan_izlenme": 102.5
     },
     "duz": {
-      "adet": 20,
-      "medyan_izlenme": 80.5
+      "adet": 19,
+      "medyan_izlenme": 84.0
     },
     "tanim": {
       "adet": 5,
@@ -494,13 +494,13 @@
       "adet": 3,
       "medyan_izlenme": 219.0
     },
+    "kissa": {
+      "adet": 3,
+      "medyan_izlenme": 87.0
+    },
     "sonda": {
       "adet": 3,
       "medyan_izlenme": 127.0
-    },
-    "kissa": {
-      "adet": 2,
-      "medyan_izlenme": 96.0
     },
     "liste": {
       "adet": 1,
@@ -509,8 +509,8 @@
   },
   "dusunur_istatistik": {
     "lao-tzu": {
-      "adet": 32,
-      "medyan_izlenme": 79.5
+      "adet": 31,
+      "medyan_izlenme": 84.0
     },
     "jung": {
       "adet": 23,
@@ -534,7 +534,7 @@
     },
     "ibn-arabi": {
       "adet": 6,
-      "medyan_izlenme": 102.0
+      "medyan_izlenme": 102.5
     },
     "suhreverdi": {
       "adet": 5,

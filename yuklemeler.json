@@ -19758,5 +19758,48 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Dreamy Royalty Free Piano - Was It Worth It” — Matthew C. Wright · https://www.jamendo.com/track/2340346 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-30T19:19:22",
+    "video_id": "yDxHMr4szoA",
+    "title": "Mesnevi'nin ilk öyküsü: ney neden inler?",
+    "tags": [
+      "mevlânâ",
+      "tasavvuf",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261230_191054.mp4",
+    "boyut_mb": 23.21,
+    "watch_url": "https://youtu.be/yDxHMr4szoA",
+    "studio_url": "https://studio.youtube.com/video/yDxHMr4szoA/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "kissa",
+    "istenen_kalip": "kissa",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Mesnevi şu dizelerle açılır: Dinle, bu ney nasıl şikâyet ediyor, ayrılıkları nasıl anlatıyor. Ney, kesilip koparıldığı kamışlığa duyduğu özlemi dile getirir.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 32.712,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

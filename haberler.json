@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-30T17:10:50.948878+00:00",
+  "uretim_zamani": "2026-12-30T19:10:53.704838+00:00",
   "haberler": [
     {
-      "baslik": "Dhammapada'ya göre nefret nefretle dinmez",
-      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+      "baslik": "Mesnevi'nin ilk öyküsü: ney neden inler?",
+      "url": "https://tr.wikipedia.org/wiki/Mesnevi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "buda-nefret",
-      "dusunur": "buda",
-      "dusunur_adi": "Buda",
-      "gelenek": "dogu",
+      "anahtar": "mevlana-ney",
+      "dusunur": "mevlana",
+      "dusunur_adi": "Mevlânâ",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "affetme"
+        "ozlem"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Dhammapada'nın beşinci dizesi: Bu dünyada nefret asla nefretle dinmez; nefret ancak nefretsizlikle diner. Bu, kadim bir yasadır.",
+      "baslik_kalibi": "kissa",
+      "kaynak_metin": "Mesnevi şu dizelerle açılır: Dinle, bu ney nasıl şikâyet ediyor, ayrılıkları nasıl anlatıyor. Ney, kesilip koparıldığı kamışlığa duyduğu özlemi dile getirir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

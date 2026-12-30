@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
   "yukleme_sayisi": 725,
-  "guncelleme": "2026-12-30T20:14:59Z",
+  "guncelleme": "2026-12-30T21:11:52Z",
   "son_acilislar": [
-    "İçinde sürekli bir savaş var.",
     "Zihnindeki aynı soru dönüp duruyor.",
     "Neden zihnin hiç susmuyor?",
     "Sıkıntıdan kaçarak huzur bulamazsın.",
@@ -23,10 +22,10 @@
     "O çok istediğin arabayı aldın.",
     "Sana yapılan haksızlığa hâlâ öfkeli misin?",
     "İçindeki o sönmeyen sancı ne?",
-    "Market rafında saatlerce duruyorsun."
+    "Market rafında saatlerce duruyorsun.",
+    "Biri sana yaklaşınca geri çekiliyorsun."
   ],
   "son_kapanislar": [
-    "Özgürleşmek için Aydınlanmanın Doruk Noktası kanalına abone ol.",
     "Düşünceyi değiştiremiyorsan, onunla sessizce savaşmayı ne zaman bırakacaksın?",
     "Dinginlik, çabayı sonuçtan özgürleştirdiğinde başlar.",
     "Acıdan kaçmaya devam mı edeceksin, yoksa onun sunduğu dönüşümü kabul mu edeceksin?",
@@ -45,6 +44,7 @@
     "Şimdi adımlarını yavaşlatıp o bandı durduracak mısın?",
     "Zihnindeki o savaşı bitirmenin tek yolu silahı yere bırakmaktır.",
     "Bu çağrıyı susturacak mısın, yoksa sesine kulak mı vereceksin?",
-    "Şimdi sadece önündeki tek bir adıma odaklan."
+    "Şimdi sadece önündeki tek bir adıma odaklan.",
+    "Korkusuzca bağ kurabilmek için kanala abone ol."
   ]
 }

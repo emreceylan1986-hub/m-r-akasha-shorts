@@ -19801,5 +19801,47 @@
       "iskelet": "yanlis-inanc"
     },
     "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-30T21:15:50",
+    "video_id": "kDc-8rxgD8I",
+    "title": "John Bowlby'ye göre yakınlık sana neden bazen tehdit gibi geliyor?",
+    "tags": [
+      "john bowlby",
+      "psikoloji",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261230_211104.mp4",
+    "boyut_mb": 11.38,
+    "watch_url": "https://youtu.be/kDc-8rxgD8I",
+    "studio_url": "https://studio.youtube.com/video/kDc-8rxgD8I/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 6,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "John Bowlby'nin bağlanma kuramına göre çocuğun bakım verenle kurduğu ilk bağ, sonraki ilişkilerinin örneği olur. Mary Ainsworth 'Yabancı Durum' deneyiyle güvenli, kaygılı ve kaçıngan bağlanma örüntüle",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 24.72,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

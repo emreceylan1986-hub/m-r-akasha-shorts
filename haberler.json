@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-30T20:11:19.224041+00:00",
+  "uretim_zamani": "2026-12-30T21:11:03.521946+00:00",
   "haberler": [
     {
-      "baslik": "Seçeneğin çoğaldıkça kaygın neden artıyor?",
-      "url": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
+      "baslik": "John Bowlby'ye göre yakınlık sana neden bazen tehdit gibi geliyor?",
+      "url": "https://tr.wikipedia.org/wiki/Ba%C4%9Flanma_teorisi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "kierkegaard-kaygi",
-      "dusunur": "kierkegaard",
-      "dusunur_adi": "Kierkegaard",
-      "gelenek": "bati",
+      "anahtar": "bowlby-baglanma",
+      "dusunur": "bowlby",
+      "dusunur_adi": "John Bowlby",
+      "gelenek": "psikoloji",
       "temalar": [
-        "korku"
+        "baglanma"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Kierkegaard Kaygı Kavramı'nda kaygıyı baş dönmesine benzetir: açılan uçuruma bakan kişinin başı döner; bunun nedeni uçurum kadar onun kendi gözüdür, çünkü aşağı bakmasa başı dönmezdi. Bu yüzden ona göre kaygı özgürlüğün baş dönmesidir.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "John Bowlby'nin bağlanma kuramına göre çocuğun bakım verenle kurduğu ilk bağ, sonraki ilişkilerinin örneği olur. Mary Ainsworth 'Yabancı Durum' deneyiyle güvenli, kaygılı ve kaçıngan bağlanma örüntülerini tanımladı.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

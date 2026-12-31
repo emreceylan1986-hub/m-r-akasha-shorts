@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-31T19:18:05Z",
+  "uretim": "2026-12-31T20:23:44Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 401,
-    "ortalama_izlenme": 137.72319201995012,
+    "video_sayisi": 402,
+    "ortalama_izlenme": 137.5099502487562,
     "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        401
+        402
       ],
       [
         "felsefe",
-        364
+        365
       ],
       [
         "farkındalık",
-        361
+        362
       ],
       [
         "spiritüellik",
-        323
+        324
       ],
       [
         "ruhsalgelişim",
-        316
+        317
       ],
       [
         "türkçe",
-        227
+        228
       ],
       [
         "içselyolculuk",
-        173
+        174
       ],
       [
         "içsel yolculuk",
@@ -278,11 +278,11 @@
       ],
       [
         "psikoloji",
-        83
+        84
       ],
       [
         "tasavvuf",
-        79
+        80
       ],
       [
         "carljung",
@@ -315,7 +315,7 @@
   },
   "dip": {
     "video_sayisi": 195,
-    "ortalama_izlenme": 27.2,
+    "ortalama_izlenme": 27.097435897435897,
     "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        193
       ],
       [
         "farkındalık",
-        176
+        175
       ],
       [
         "felsefe",
-        173
+        172
       ],
       [
         "ruhsalgelişim",
-        169
-      ],
-      [
-        "spiritüellik",
         168
       ],
       [
+        "spiritüellik",
+        167
+      ],
+      [
         "türkçe",
-        115
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        56
+        55
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "psikoloji",
-        17
+        "mucizelerkursu",
+        16
       ],
       [
-        "mucizelerkursu",
+        "bireyleşme",
         16
       ]
     ],
@@ -509,8 +509,8 @@
   },
   "dusunur_istatistik": {
     "lao-tzu": {
-      "adet": 30,
-      "medyan_izlenme": 90.5
+      "adet": 29,
+      "medyan_izlenme": 97.0
     },
     "jung": {
       "adet": 23,
@@ -541,8 +541,8 @@
       "medyan_izlenme": 112.0
     },
     "gazali": {
-      "adet": 4,
-      "medyan_izlenme": 868.0
+      "adet": 5,
+      "medyan_izlenme": 719.0
     },
     "marcus-aurelius": {
       "adet": 3,
@@ -562,7 +562,7 @@
     },
     "x-ibn-ataullah-el-iskenderi": {
       "adet": 2,
-      "medyan_izlenme": 103.0
+      "medyan_izlenme": 104.0
     },
     "patanjali": {
       "adet": 2,

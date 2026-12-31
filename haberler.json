@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-31T19:13:15.704549+00:00",
+  "uretim_zamani": "2026-12-31T20:13:03.407931+00:00",
   "haberler": [
     {
-      "baslik": "Zihnin bitirdiğini unutur, yarım bıraktığını saklar",
-      "url": "https://tr.wikipedia.org/wiki/Zeigarnik_etkisi",
+      "baslik": "Aynı olaya başka bir gözle bakmak elinde mi?",
+      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "zeigarnik-yarim-is",
-      "dusunur": "zeigarnik",
-      "dusunur_adi": "Bluma Zeigarnik",
-      "gelenek": "psikoloji",
+      "anahtar": "acim-huzur",
+      "dusunur": "acim",
+      "dusunur_adi": "Mucizeler Kursu",
+      "gelenek": "modern",
       "temalar": [
-        "bitmemis-is"
+        "bakis"
       ],
-      "baslik_kalibi": "seslenme",
-      "kaynak_metin": "Psikolog Bluma Zeigarnik 1927'de yayımladığı çalışmada, yarıda kesilen işlerin tamamlanmış işlerden daha iyi hatırlandığını bildirdi; bu bulguya Zeigarnik etkisi denir. Ancak sonraki çalışmalar bu hafıza üstünlüğünü tutarlı biçimde tekrarlayamadı; 2025'te yayımlanan bir meta-analiz yarım işlerin daha iyi hatırlandığına dair genel bir etki bulmadı. Daha sağlam görünen bulgu, insanların yarıda kalan işe geri dönme eğilimidir.",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

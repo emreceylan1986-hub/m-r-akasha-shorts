@@ -19970,5 +19970,46 @@
       "iskelet": "mini-sahne"
     },
     "muzik_atfi": "🎵 Müzik: “Waiting in the Cold” — Matthew C. Wright · https://www.jamendo.com/track/2337197 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-31T20:23:40",
+    "video_id": "hEBXnhTpp0M",
+    "title": "Aynı olaya başka bir gözle bakmak elinde mi?",
+    "tags": [
+      "mucizeler kursu",
+      "felsefe",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261231_201304.mp4",
+    "boyut_mb": 16.85,
+    "watch_url": "https://youtu.be/hEBXnhTpp0M",
+    "studio_url": "https://studio.youtube.com/video/hEBXnhTpp0M/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "soru",
+    "istenen_kalip": "soru",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim.",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 33.912,
+      "iskelet": "cesur-iddia"
+    },
+    "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

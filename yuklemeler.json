@@ -20011,5 +20011,47 @@
       "iskelet": "cesur-iddia"
     },
     "muzik_atfi": "🎵 Müzik: “Chakra Balance (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037709 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-31T21:22:40",
+    "video_id": "dzf0VJ_inQ4",
+    "title": "Feridüddin Attâr'a göre yıllardır aradığın şey, arayanın kendisi olabilir mi?",
+    "tags": [
+      "feridüddin attâr",
+      "tasavvuf",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261231_211318.mp4",
+    "boyut_mb": 21.92,
+    "watch_url": "https://youtu.be/dzf0VJ_inQ4",
+    "studio_url": "https://studio.youtube.com/video/dzf0VJ_inQ4/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "gore",
+    "istenen_kalip": "gore",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Feridüddin Attâr'ın Mantıku't-Tayr'ında kuşlar, padişahları Simurg'u bulmak için yedi vadiyi aşar. Yolun sonuna yalnızca otuz kuş varır ve aradıkları Simurg'un kendileri olduğunu görür. Farsçada 'si m",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 30.432,
+      "iskelet": "his-ad-neden"
+    },
+    "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

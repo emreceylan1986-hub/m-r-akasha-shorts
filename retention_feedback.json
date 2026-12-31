@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-31T20:23:45+00:00",
+  "uretim": "2026-12-31T21:22:44+00:00",
   "video_analizi": {
     "_Qw8Ndca6p8": {
       "veri_nokta": 100,
@@ -248,55 +248,24 @@
           "saniye_yaklasik": 7.3
         }
       ]
-    },
-    "gzmUq2-X7-k": {
-      "veri_nokta": 100,
-      "ilk_5sn_watch": 1.108,
-      "son_5sn_watch": 0.162,
-      "top_3_drop": [
-        {
-          "ratio_baslangic": 0.25,
-          "ratio_son": 0.26,
-          "watch_baslangic": 0.595,
-          "watch_son": 0.486,
-          "drop": 0.108,
-          "saniye_yaklasik": 9.1
-        },
-        {
-          "ratio_baslangic": 0.15,
-          "ratio_son": 0.16,
-          "watch_baslangic": 1.108,
-          "watch_son": 1.027,
-          "drop": 0.081,
-          "saniye_yaklasik": 5.6
-        },
-        {
-          "ratio_baslangic": 0.21,
-          "ratio_son": 0.22,
-          "watch_baslangic": 0.811,
-          "watch_son": 0.73,
-          "drop": 0.081,
-          "saniye_yaklasik": 7.7
-        }
-      ]
     }
   },
   "ortalama_drop_noktalari": {
     "en_sik_kayb_saniyeleri": [
       [
         6,
-        11
+        10
       ],
       [
         4,
-        11
-      ],
-      [
-        8,
-        2
+        10
       ],
       [
         16,
+        1
+      ],
+      [
+        8,
         1
       ],
       [
@@ -304,8 +273,8 @@
         1
       ]
     ],
-    "toplam_video": 9
+    "toplam_video": 8
   },
   "veri_var": true,
-  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 6-8. sn (11 video), 4-6. sn (11 video), 8-10. sn (2 video), 16-18. sn (1 video), 10-12. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
+  "seslendirici_feedback": "KANALIN KENDİ İZLENME VERİSİ — izleyicinin en çok ayrıldığı anlar: 6-8. sn (10 video), 4-6. sn (10 video), 16-18. sn (1 video), 8-10. sn (1 video), 10-12. sn (1 video).\n→ Bu saniyelerde ve hemen öncesinde yeni bir soru aç ya da somut bir imge ver; cümleyi kısalt. Uydurma sayı, istatistik, yıl ya da 'araştırmalara göre' EKLEME.\n"
 }

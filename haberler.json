@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-31T20:13:03.407931+00:00",
+  "uretim_zamani": "2026-12-31T21:13:17.554051+00:00",
   "haberler": [
     {
-      "baslik": "Aynı olaya başka bir gözle bakmak elinde mi?",
-      "url": "https://tr.wikipedia.org/wiki/Mucizeler_Kursu",
+      "baslik": "Feridüddin Attâr'a göre yıllardır aradığın şey, arayanın kendisi olabilir mi?",
+      "url": "https://tr.wikipedia.org/wiki/Fer%C3%AEd%C3%BCddin_Att%C3%A2r",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "acim-huzur",
-      "dusunur": "acim",
-      "dusunur_adi": "Mucizeler Kursu",
-      "gelenek": "modern",
+      "anahtar": "attar-simurg",
+      "dusunur": "attar",
+      "dusunur_adi": "Feridüddin Attâr",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "bakis"
+        "arayis"
       ],
-      "baslik_kalibi": "soru",
-      "kaynak_metin": "Mucizeler Kursu'nun çalışma kitabındaki alıştırmalardan birinin fikri şudur: Bunun yerine huzuru görebilirim.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Feridüddin Attâr'ın Mantıku't-Tayr'ında kuşlar, padişahları Simurg'u bulmak için yedi vadiyi aşar. Yolun sonuna yalnızca otuz kuş varır ve aradıkları Simurg'un kendileri olduğunu görür. Farsçada 'si murg' otuz kuş demektir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

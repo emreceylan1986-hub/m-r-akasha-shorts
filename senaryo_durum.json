@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 4,
-  "son_iskelet_adi": "cesur-iddia",
-  "yukleme_sayisi": 729,
-  "guncelleme": "2026-12-31T20:15:00Z",
+  "son_iskelet": 0,
+  "son_iskelet_adi": "his-ad-neden",
+  "yukleme_sayisi": 730,
+  "guncelleme": "2026-12-31T21:15:42Z",
   "son_acilislar": [
-    "Aklından bir şeyi atmaya çalışıyorsun.",
     "Neden dünyan bu kadar dar?",
     "Yıllardır okuyorsun ama hala huzursuzsun.",
     "Otobüste herkes sana bakıyor sanıyorsun.",
@@ -23,10 +22,10 @@
     "Neden aynı acıyı defalarca yaşıyorsun?",
     "Herkesi kendi kalıbınla ölçüyorsun.",
     "Masanda yarım bir kitap duruyor.",
-    "Gözlerinin arkasındaki o baskıyı hissettin."
+    "Gözlerinin arkasındaki o baskıyı hissettin.",
+    "Yıllardır hep dışarıda arıyorsun."
   ],
   "son_kapanislar": [
-    "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?",
     "Sınırların, zihninin kapandığı yerde başlar.",
     "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
     "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
@@ -45,6 +44,7 @@
     "Canını acıtan şey yaşadığın olayın kendisi değildir.",
     "İnsanları şekline göre yargılayacak mısın, yoksa kalplerini mi göreceksin?",
     "Zihnini özgürleştirmek için bugün o tek eksik adımı at.",
-    "Özgürce nefes alabilmek için kanala abone ol."
+    "Özgürce nefes alabilmek için kanala abone ol.",
+    "Aynadaki yüz sana kimi hatırlatıyor?"
   ]
 }

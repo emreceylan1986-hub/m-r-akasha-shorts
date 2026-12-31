@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-31T17:17:50Z",
+  "uretim": "2026-12-31T19:18:05Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -159,7 +159,7 @@
   },
   "orta": {
     "video_sayisi": 401,
-    "ortalama_izlenme": 137.71072319201994,
+    "ortalama_izlenme": 137.72319201995012,
     "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.237113402061855,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.2,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -340,7 +340,7 @@
       ],
       [
         "zihnin",
-        19
+        20
       ],
       [
         "carl",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        192
+        194
       ],
       [
         "farkındalık",
-        174
+        176
       ],
       [
         "felsefe",
-        171
+        173
       ],
       [
         "ruhsalgelişim",
-        167
+        169
       ],
       [
         "spiritüellik",
-        166
+        168
       ],
       [
         "türkçe",
-        113
+        115
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        56
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        45
+        46
       ],
       [
         "sufi",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ],
       [
-        "bireyleşme",
+        "mucizelerkursu",
         16
       ]
     ],
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 132,
-      "medyan_izlenme": 89.0
+      "adet": 131,
+      "medyan_izlenme": 90.0
     },
     "seslenme": {
       "adet": 22,
@@ -509,8 +509,8 @@
   },
   "dusunur_istatistik": {
     "lao-tzu": {
-      "adet": 31,
-      "medyan_izlenme": 84.0
+      "adet": 30,
+      "medyan_izlenme": 90.5
     },
     "jung": {
       "adet": 23,
@@ -665,8 +665,8 @@
       "medyan_izlenme": 57.0
     }
   },
-  "genel_medyan_izlenme": 93.0,
-  "istatistik_video_sayisi": 194,
+  "genel_medyan_izlenme": 95.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

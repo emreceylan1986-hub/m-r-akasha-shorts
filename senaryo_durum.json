@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 2,
-  "son_iskelet_adi": "yanlis-inanc",
-  "yukleme_sayisi": 727,
-  "guncelleme": "2026-12-31T17:13:39Z",
+  "son_iskelet": 3,
+  "son_iskelet_adi": "mini-sahne",
+  "yukleme_sayisi": 728,
+  "guncelleme": "2026-12-31T19:13:58Z",
   "son_acilislar": [
-    "Eski bir fotoğraf çıkıverdi karşına.",
     "Şehir değiştirmek içindeki yükü hafifletmedi.",
     "Aklından bir şeyi atmaya çalışıyorsun.",
     "Neden dünyan bu kadar dar?",
@@ -23,10 +22,10 @@
     "Biri sana yaklaşınca geri çekiliyorsun.",
     "Bütün dünya üzerine yıkılıyor gibi.",
     "Neden aynı acıyı defalarca yaşıyorsun?",
-    "Herkesi kendi kalıbınla ölçüyorsun."
+    "Herkesi kendi kalıbınla ölçüyorsun.",
+    "Masanda yarım bir kitap duruyor."
   ],
   "son_kapanislar": [
-    "Şimdi o eski fotoğrafa kızmadan bakmayı dene.",
     "Bu kaçışı bitirmek için Aydınlanmanın Doruk Noktası'na abone ol.",
     "Zihnindeki o düşünceyle savaşmayı bıraktığında ne hissediyorsun?",
     "Sınırların, zihninin kapandığı yerde başlar.",
@@ -45,6 +44,7 @@
     "Korkusuzca bağ kurabilmek için kanala abone ol.",
     "Göğsündeki o sönmeyen ateşi hissetmeye hazır mısın?",
     "Canını acıtan şey yaşadığın olayın kendisi değildir.",
-    "İnsanları şekline göre yargılayacak mısın, yoksa kalplerini mi göreceksin?"
+    "İnsanları şekline göre yargılayacak mısın, yoksa kalplerini mi göreceksin?",
+    "Zihnini özgürleştirmek için bugün o tek eksik adımı at."
   ]
 }

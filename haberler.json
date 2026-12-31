@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-30T22:41:03.256946+00:00",
+  "uretim_zamani": "2026-12-31T17:13:02.637995+00:00",
   "haberler": [
     {
-      "baslik": "Budizm'deki iki ok: canını asıl yakan hangisi?",
-      "url": "https://tr.wikipedia.org/wiki/Gotama_Buda",
+      "baslik": "Başkasının samimiyetini kendi kalıbınla mı ölçüyorsun?",
+      "url": "https://tr.wikipedia.org/wiki/Mesnevi",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "buda-iki-ok",
-      "dusunur": "buda",
-      "dusunur_adi": "Buda",
-      "gelenek": "dogu",
+      "anahtar": "mevlana-musa-coban",
+      "dusunur": "mevlana",
+      "dusunur_adi": "Mevlânâ",
+      "gelenek": "tasavvuf",
       "temalar": [
-        "aci-pisme"
+        "yargi"
       ],
-      "baslik_kalibi": "liste",
-      "kaynak_metin": "Sallatha Sutta'da (Ok Söylevi) Buda şunu anlatır: Acı veren bir duyguyla karşılaşıp dövünen kişi, bir okla vurulduktan sonra ikinci bir okla daha vurulmuş gibidir. Birinci ok bedenin acısıdır; ikincisini zihin ekler.",
+      "baslik_kalibi": "soru",
+      "kaynak_metin": "Mesnevi'de Musa, Tanrı'ya kendi sade diliyle seslenen bir çobanı bu sözlerin uygunsuz olduğu gerekçesiyle azarlar. Çoban üzülüp çöle gider. Ardından Musa'ya, kulların gönlünü ayırmak için değil birleştirmek için gönderildiği bildirilir; Musa çobanı arayıp bulur ve gönlünü alır.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

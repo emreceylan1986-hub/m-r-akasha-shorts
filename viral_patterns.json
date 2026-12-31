@@ -1,9 +1,9 @@
 {
-  "uretim": "2026-12-30T22:48:45Z",
+  "uretim": "2026-12-31T17:17:50Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.8181818181819,
+    "ortalama_izlenme": 884.8409090909091,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 400,
-    "ortalama_izlenme": 137.4875,
+    "video_sayisi": 401,
+    "ortalama_izlenme": 137.71072319201994,
     "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        400
+        401
       ],
       [
         "felsefe",
-        363
+        364
       ],
       [
         "farkındalık",
-        360
+        361
       ],
       [
         "spiritüellik",
-        322
+        323
       ],
       [
         "ruhsalgelişim",
-        315
+        316
       ],
       [
         "türkçe",
-        226
+        227
       ],
       [
         "içselyolculuk",
-        172
+        173
       ],
       [
         "içsel yolculuk",
@@ -278,14 +278,14 @@
       ],
       [
         "psikoloji",
-        82
-      ],
-      [
-        "carljung",
-        78
+        83
       ],
       [
         "tasavvuf",
+        79
+      ],
+      [
+        "carljung",
         78
       ],
       [
@@ -315,8 +315,8 @@
   },
   "dip": {
     "video_sayisi": 194,
-    "ortalama_izlenme": 27.45876288659794,
-    "ortalama_baslik_uzunluk": 62.0,
+    "ortalama_izlenme": 27.237113402061855,
+    "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        192
       ],
       [
         "farkındalık",
-        175
+        174
       ],
       [
         "felsefe",
-        172
+        171
       ],
       [
         "ruhsalgelişim",
-        168
-      ],
-      [
-        "spiritüellik",
         167
       ],
       [
+        "spiritüellik",
+        166
+      ],
+      [
         "türkçe",
-        114
+        113
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        54
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -488,7 +488,7 @@
     },
     "soru": {
       "adet": 4,
-      "medyan_izlenme": 159.0
+      "medyan_izlenme": 159.5
     },
     "olunca": {
       "adet": 4,
@@ -566,11 +566,7 @@
     },
     "patanjali": {
       "adet": 2,
-      "medyan_izlenme": 71.5
-    },
-    "x-ibn-haldun-ve-mukaddime": {
-      "adet": 1,
-      "medyan_izlenme": 2.0
+      "medyan_izlenme": 72.5
     },
     "kuseyri": {
       "adet": 1,
@@ -614,11 +610,11 @@
     },
     "leibniz": {
       "adet": 1,
-      "medyan_izlenme": 136.0
+      "medyan_izlenme": 138.0
     },
     "hallac": {
       "adet": 1,
-      "medyan_izlenme": 176.0
+      "medyan_izlenme": 177.0
     },
     "musonius": {
       "adet": 1,
@@ -663,6 +659,10 @@
     "wegner": {
       "adet": 1,
       "medyan_izlenme": 101.0
+    },
+    "thoreau": {
+      "adet": 1,
+      "medyan_izlenme": 57.0
     }
   },
   "genel_medyan_izlenme": 93.0,

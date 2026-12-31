@@ -19886,5 +19886,47 @@
       "iskelet": "soru-cevap-dongu"
     },
     "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2026-12-31T17:17:46",
+    "video_id": "63IGuX0rESQ",
+    "title": "Başkasının samimiyetini kendi kalıbınla mı ölçüyorsun?",
+    "tags": [
+      "mevlânâ",
+      "tasavvuf",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20261231_171303.mp4",
+    "boyut_mb": 25.06,
+    "watch_url": "https://youtu.be/63IGuX0rESQ",
+    "studio_url": "https://studio.youtube.com/video/63IGuX0rESQ/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": null,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "soru",
+    "istenen_kalip": "soru",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Mesnevi'de Musa, Tanrı'ya kendi sade diliyle seslenen bir çobanı bu sözlerin uygunsuz olduğu gerekçesiyle azarlar. Çoban üzülüp çöle gider. Ardından Musa'ya, kulların gönlünü ayırmak için değil birleş",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 2,
+      "kapi_tutmadi": [],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 31.104,
+      "iskelet": "yanlis-inanc"
+    },
+    "muzik_atfi": "🎵 Müzik: “Blissful Sky” — AudioSphere · https://www.jamendo.com/track/1705713 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

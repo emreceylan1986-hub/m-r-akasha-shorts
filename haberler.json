@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2027-01-01T21:10:56.953785+00:00",
+  "uretim_zamani": "2027-01-01T22:11:24.873326+00:00",
   "haberler": [
     {
-      "baslik": "Simone Weil'e göre dikkat, cömertliğin en saf biçimidir",
-      "url": "https://tr.wikipedia.org/wiki/Simone_Weil",
+      "baslik": "Winnicott'a göre yalnız kalabilmeyi kimin yanında öğrendin?",
+      "url": "https://tr.wikipedia.org/wiki/Donald_Winnicott",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "weil-dikkat",
-      "dusunur": "weil",
-      "dusunur_adi": "Simone Weil",
-      "gelenek": "bati",
+      "anahtar": "winnicott-yalniz-kalabilmek",
+      "dusunur": "winnicott",
+      "dusunur_adi": "Winnicott",
+      "gelenek": "psikoloji",
       "temalar": [
-        "dikkat"
+        "yalnizlik"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Filozof Simone Weil bir mektubunda şöyle yazar: Dikkat, cömertliğin en nadir ve en saf biçimidir.",
+      "kaynak_metin": "Donald Winnicott yalnız kalabilme yetisi üzerine yazısında bir paradoks anlatır: çocuk yalnız kalabilmeyi ilk kez güvendiği birinin yanındayken öğrenir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

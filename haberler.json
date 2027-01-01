@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2027-01-01T19:10:55.669735+00:00",
+  "uretim_zamani": "2027-01-01T20:10:45.400788+00:00",
   "haberler": [
     {
-      "baslik": "Konfüçyüs'e göre sevmediğin insan sana ne öğretiyor olabilir?",
-      "url": "https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs",
+      "baslik": "Şimdi soruları yaşa (Rilke)",
+      "url": "https://tr.wikipedia.org/wiki/Rainer_Maria_Rilke",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "konfucyus-uc-kisi",
-      "dusunur": "konfucyus",
-      "dusunur_adi": "Konfüçyüs",
-      "gelenek": "dogu",
+      "anahtar": "rilke-sorular",
+      "dusunur": "rilke",
+      "dusunur_adi": "Rilke",
+      "gelenek": "bati",
       "temalar": [
-        "ornek-alma"
+        "sabir"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Konuşmalar'da (Lunyu) Konfüçyüs şöyle der: Üç kişi birlikte yürürken aralarında mutlaka bana öğretmen olacak biri vardır. İyi yanlarını seçip izlerim; iyi olmayan yanlarına bakıp kendimi düzeltirim.",
+      "baslik_kalibi": "sonda",
+      "kaynak_metin": "Rilke 'Genç Bir Şaire Mektuplar'da şöyle öğütler: Kalbinde çözülmemiş ne varsa hepsine karşı sabırlı ol ve soruların kendisini sevmeye çalış. Şimdi soruları yaşa; belki bir gün, farkına varmadan, cevabın içinde yaşıyor olursun.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

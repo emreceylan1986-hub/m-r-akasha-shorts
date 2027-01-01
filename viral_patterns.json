@@ -1,9 +1,9 @@
 {
-  "uretim": "2027-01-01T19:16:53Z",
+  "uretim": "2027-01-01T20:14:59Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
-    "ortalama_izlenme": 884.8409090909091,
+    "ortalama_izlenme": 884.8636363636364,
     "ortalama_baslik_uzunluk": 63.7,
     "top_kelimeler": [
       [
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 193,
-    "ortalama_izlenme": 27.39378238341969,
-    "ortalama_baslik_uzunluk": 62.1,
+    "video_sayisi": 194,
+    "ortalama_izlenme": 27.25257731958763,
+    "ortalama_baslik_uzunluk": 62.0,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        192
+        193
       ],
       [
         "farkındalık",
-        174
+        175
       ],
       [
         "felsefe",
-        171
+        172
       ],
       [
         "ruhsalgelişim",
-        167
+        168
       ],
       [
         "spiritüellik",
-        166
+        167
       ],
       [
         "türkçe",
-        113
+        114
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        54
+        55
       ],
       [
         "zihin",
@@ -471,8 +471,8 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 131,
-      "medyan_izlenme": 88.0
+      "adet": 130,
+      "medyan_izlenme": 87.0
     },
     "seslenme": {
       "adet": 22,
@@ -488,19 +488,19 @@
     },
     "olunca": {
       "adet": 5,
-      "medyan_izlenme": 112.0
+      "medyan_izlenme": 110.0
     },
     "soru": {
       "adet": 4,
       "medyan_izlenme": 159.5
     },
+    "kissa": {
+      "adet": 4,
+      "medyan_izlenme": 78.0
+    },
     "sonda": {
       "adet": 4,
       "medyan_izlenme": 116.5
-    },
-    "kissa": {
-      "adet": 3,
-      "medyan_izlenme": 88.0
     },
     "liste": {
       "adet": 1,
@@ -513,8 +513,8 @@
       "medyan_izlenme": 97.0
     },
     "jung": {
-      "adet": 23,
-      "medyan_izlenme": 118.0
+      "adet": 22,
+      "medyan_izlenme": 122.0
     },
     "acim": {
       "adet": 21,
@@ -525,8 +525,8 @@
       "medyan_izlenme": 153.5
     },
     "mevlana": {
-      "adet": 16,
-      "medyan_izlenme": 65.5
+      "adet": 17,
+      "medyan_izlenme": 64.0
     },
     "yunus-emre": {
       "adet": 9,
@@ -669,7 +669,7 @@
       "medyan_izlenme": 59.0
     }
   },
-  "genel_medyan_izlenme": 93.0,
+  "genel_medyan_izlenme": 90.5,
   "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [

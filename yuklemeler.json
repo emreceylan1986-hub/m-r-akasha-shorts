@@ -20053,5 +20053,50 @@
       "iskelet": "his-ad-neden"
     },
     "muzik_atfi": "🎵 Müzik: “Guided Relaxation (Meditation ambient)” — Moonwalk · https://www.jamendo.com/track/2037708 · Lisans: http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "zaman": "2027-01-01T20:14:54",
+    "video_id": "IIBbgusKGYY",
+    "title": "Şimdi soruları yaşa (Rilke)",
+    "tags": [
+      "rilke",
+      "batı felsefesi",
+      "spiritüellik",
+      "farkındalık",
+      "içselyolculuk",
+      "ruhsalgelişim",
+      "felsefe",
+      "psikoloji",
+      "shorts",
+      "türkçe"
+    ],
+    "gizlilik": "public",
+    "made_for_kids": "no",
+    "kategori": "people",
+    "kaynak_dosya": "shorts_20270101_201046.mp4",
+    "boyut_mb": 17.15,
+    "watch_url": "https://youtu.be/IIBbgusKGYY",
+    "studio_url": "https://studio.youtube.com/video/IIBbgusKGYY/edit",
+    "denetim_notu": null,
+    "denetim_karari": "UYGUN",
+    "hook_skor": 7,
+    "baslik_kaynagi": "haberci",
+    "baslik_kalibi": "sonda",
+    "istenen_kalip": "sonda",
+    "hook_model": "gemini-3.5-flash",
+    "metadata_yolu": "havuz-deterministik",
+    "aciklama_ilk_satir": "Rilke 'Genç Bir Şaire Mektuplar'da şöyle öğütler: Kalbinde çözülmemiş ne varsa hepsine karşı sabırlı ol ve soruların kendisini sevmeye çalış. Şimdi soruları yaşa; belki bir gün, farkına varmadan, ceva",
+    "senaryo": {
+      "model": "gemini-3.5-flash",
+      "senaryo_cagrisi": 3,
+      "kapi_tutmadi": [
+        "uzunluk"
+      ],
+      "metin_denetimi": "DENETLENMEDI",
+      "ses_yedege_dustu": false,
+      "sure_sn": 27.744,
+      "iskelet": "mini-sahne"
+    },
+    "muzik_atfi": "🎵 Müzik: “Scenic Background Piano - Waiting for E” — Matthew C. Wright · https://www.jamendo.com/track/2337262 · Lisans: http://creativecommons.org/licenses/by/3.0/"
   }
 ]

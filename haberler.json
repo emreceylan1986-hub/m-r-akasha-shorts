@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2027-01-01T22:11:24.873326+00:00",
+  "uretim_zamani": "2027-01-01T22:33:43.695621+00:00",
   "haberler": [
     {
-      "baslik": "Winnicott'a göre yalnız kalabilmeyi kimin yanında öğrendin?",
-      "url": "https://tr.wikipedia.org/wiki/Donald_Winnicott",
+      "baslik": "İki keşiş öyküsü: 'Ben onu orada bıraktım, sen hâlâ taşıyor musun?'",
+      "url": "https://tr.wikipedia.org/wiki/Zen",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "winnicott-yalniz-kalabilmek",
-      "dusunur": "winnicott",
-      "dusunur_adi": "Winnicott",
-      "gelenek": "psikoloji",
+      "anahtar": "zen-iki-kesis",
+      "dusunur": "zen",
+      "dusunur_adi": "Zen",
+      "gelenek": "dogu",
       "temalar": [
-        "yalnizlik"
+        "birakma"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Donald Winnicott yalnız kalabilme yetisi üzerine yazısında bir paradoks anlatır: çocuk yalnız kalabilmeyi ilk kez güvendiği birinin yanındayken öğrenir.",
+      "baslik_kalibi": "kissa",
+      "kaynak_metin": "Zen öyküsü: İki keşiş çamurlu yolda, karşıya geçemeyen genç bir kadına rastlar. Büyük olan onu kucaklayıp karşıya geçirir. Saatler sonra genç keşiş dayanamaz, bunu sorgular. Cevap: Ben onu orada bıraktım; sen hâlâ taşıyor musun?",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

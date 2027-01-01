@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 733,
-  "guncelleme": "2027-01-01T22:15:20Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 734,
+  "guncelleme": "2027-01-01T22:37:12Z",
   "son_acilislar": [
-    "Neden hep bir şeylerin peşindesin?",
     "Dünyayı olduğu gibi göremiyorsun.",
     "Kahve kupan elinden düşüp kırıldı.",
     "Geçmişe dönmek için can atıyorsun.",
@@ -23,10 +22,10 @@
     "Kötü insanlardan kaçmak seni korumaz.",
     "Bulanık bir cevabın peşindesin.",
     "Biri konuşurken zihnin başka yerde.",
-    "Sessiz bir odada bile huzursuzsun."
+    "Sessiz bir odada bile huzursuzsun.",
+    "Zihninde hâlâ dünkü tartışma var."
   ],
   "son_kapanislar": [
-    "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir.",
     "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?",
     "O anın içinde kalıp öfkenin yerine huzuru seçmeyi dene.",
     "Akışın getirdiği yeni halini kucaklamak için kanala abone ol.",
@@ -45,6 +44,7 @@
     "O insanı değiştirmeye mi çalışacaksın, yoksa aynadaki kendini mi düzelteceksin?",
     "Belki de arayışın kendisi zaten aradığın şeydir.",
     "İçindeki o sakin dinleyiciyi hatırlamak için kanala abone ol.",
-    "Tek başınayken kendi varlığını hissedebiliyor musun?"
+    "Tek başınayken kendi varlığını hissedebiliyor musun?",
+    "Bırakmayı seçmediğin her an, bugünün nehrini çamura bularsın."
   ]
 }

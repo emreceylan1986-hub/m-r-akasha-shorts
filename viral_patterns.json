@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-31T21:22:43Z",
+  "uretim": "2027-01-01T17:16:19Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -158,8 +158,8 @@
     ]
   },
   "orta": {
-    "video_sayisi": 403,
-    "ortalama_izlenme": 137.4317617866005,
+    "video_sayisi": 405,
+    "ortalama_izlenme": 138.50864197530865,
     "ortalama_baslik_uzunluk": 61.8,
     "top_kelimeler": [
       [
@@ -246,31 +246,31 @@
     "top_tagler": [
       [
         "shorts",
-        403
+        405
       ],
       [
         "felsefe",
-        366
+        368
       ],
       [
         "farkındalık",
-        363
+        365
       ],
       [
         "spiritüellik",
-        325
+        327
       ],
       [
         "ruhsalgelişim",
-        318
+        320
       ],
       [
         "türkçe",
-        229
+        231
       ],
       [
         "içselyolculuk",
-        175
+        177
       ],
       [
         "içsel yolculuk",
@@ -278,11 +278,11 @@
       ],
       [
         "psikoloji",
-        85
+        87
       ],
       [
         "tasavvuf",
-        80
+        81
       ],
       [
         "carljung",
@@ -306,16 +306,16 @@
       ]
     ],
     "ornek_basliklar": [
+      "Zihnin bitirdiğini unutur, yarım bıraktığını saklar",
       "Demeter'in Yası: Ruhun Kışı ve İçsel Dönüşüm",
       "carl jung felsefesinde rüyada tekrarlanan sokak ve ruhun düğümü",
       "Carl Jung ve eşzamanlılık: Hayatındaki rastlantıların gizli dili",
-      "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri",
-      "Bedeninde hissettiğin o ağrı zihninde sakladığın söylenmemiş sözlerdir"
+      "carl jung felsefesinde bedensel agrilar ve ruhun gizli yukleri"
     ]
   },
   "dip": {
-    "video_sayisi": 195,
-    "ortalama_izlenme": 27.102564102564102,
+    "video_sayisi": 193,
+    "ortalama_izlenme": 27.39378238341969,
     "ortalama_baslik_uzunluk": 62.1,
     "top_kelimeler": [
       [
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        194
+        192
       ],
       [
         "farkındalık",
-        176
+        174
       ],
       [
         "felsefe",
-        173
+        171
       ],
       [
         "ruhsalgelişim",
-        169
+        167
       ],
       [
         "spiritüellik",
-        168
+        166
       ],
       [
         "türkçe",
-        115
+        113
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        56
+        54
       ],
       [
         "zihin",
@@ -438,7 +438,7 @@
       ],
       [
         "tasavvuf",
-        46
+        45
       ],
       [
         "sufi",
@@ -450,14 +450,14 @@
       ],
       [
         "mucizeler kursu",
-        24
-      ],
-      [
-        "psikoloji",
-        17
+        23
       ],
       [
         "mucizelerkursu",
+        16
+      ],
+      [
+        "bireyleşme",
         16
       ]
     ],
@@ -486,17 +486,17 @@
       "adet": 5,
       "medyan_izlenme": 44.0
     },
+    "olunca": {
+      "adet": 5,
+      "medyan_izlenme": 112.0
+    },
     "soru": {
       "adet": 4,
       "medyan_izlenme": 159.5
     },
-    "olunca": {
-      "adet": 4,
-      "medyan_izlenme": 113.5
-    },
     "sonda": {
       "adet": 4,
-      "medyan_izlenme": 116.0
+      "medyan_izlenme": 116.5
     },
     "kissa": {
       "adet": 3,
@@ -665,8 +665,8 @@
       "medyan_izlenme": 57.0
     }
   },
-  "genel_medyan_izlenme": 93.0,
-  "istatistik_video_sayisi": 192,
+  "genel_medyan_izlenme": 95.0,
+  "istatistik_video_sayisi": 193,
   "viral_ozel_kelimeler": [
     [
       "ruhsal",

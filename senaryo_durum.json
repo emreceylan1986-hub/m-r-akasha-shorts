@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 0,
-  "son_iskelet_adi": "his-ad-neden",
-  "yukleme_sayisi": 730,
-  "guncelleme": "2026-12-31T21:15:42Z",
+  "son_iskelet": 1,
+  "son_iskelet_adi": "soru-cevap-dongu",
+  "yukleme_sayisi": 731,
+  "guncelleme": "2027-01-01T17:11:21Z",
   "son_acilislar": [
-    "Neden dünyan bu kadar dar?",
     "Yıllardır okuyorsun ama hala huzursuzsun.",
     "Otobüste herkes sana bakıyor sanıyorsun.",
     "Evindeki eşyalar ruhunu sıkıştırıyor.",
@@ -23,10 +22,10 @@
     "Herkesi kendi kalıbınla ölçüyorsun.",
     "Masanda yarım bir kitap duruyor.",
     "Gözlerinin arkasındaki o baskıyı hissettin.",
-    "Yıllardır hep dışarıda arıyorsun."
+    "Yıllardır hep dışarıda arıyorsun.",
+    "Şu an neyi arzuluyorsun?"
   ],
   "son_kapanislar": [
-    "Sınırların, zihninin kapandığı yerde başlar.",
     "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
     "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
     "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
@@ -45,6 +44,7 @@
     "İnsanları şekline göre yargılayacak mısın, yoksa kalplerini mi göreceksin?",
     "Zihnini özgürleştirmek için bugün o tek eksik adımı at.",
     "Özgürce nefes alabilmek için kanala abone ol.",
-    "Aynadaki yüz sana kimi hatırlatıyor?"
+    "Aynadaki yüz sana kimi hatırlatıyor?",
+    "İsteklerin sana ait değil, sadece onlar vasıtasıyla hareket ediyorsun."
   ]
 }

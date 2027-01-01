@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2026-12-31T21:13:17.554051+00:00",
+  "uretim_zamani": "2027-01-01T17:10:52.429609+00:00",
   "haberler": [
     {
-      "baslik": "Feridüddin Attâr'a göre yıllardır aradığın şey, arayanın kendisi olabilir mi?",
-      "url": "https://tr.wikipedia.org/wiki/Fer%C3%AEd%C3%BCddin_Att%C3%A2r",
+      "baslik": "Schopenhauer'a göre istediğin şeyi gerçekten sen mi seçtin?",
+      "url": "https://tr.wikipedia.org/wiki/Arthur_Schopenhauer",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "attar-simurg",
-      "dusunur": "attar",
-      "dusunur_adi": "Feridüddin Attâr",
-      "gelenek": "tasavvuf",
+      "anahtar": "schopenhauer-istemek",
+      "dusunur": "schopenhauer",
+      "dusunur_adi": "Schopenhauer",
+      "gelenek": "bati",
       "temalar": [
-        "arayis"
+        "ozgurluk"
       ],
       "baslik_kalibi": "gore",
-      "kaynak_metin": "Feridüddin Attâr'ın Mantıku't-Tayr'ında kuşlar, padişahları Simurg'u bulmak için yedi vadiyi aşar. Yolun sonuna yalnızca otuz kuş varır ve aradıkları Simurg'un kendileri olduğunu görür. Farsçada 'si murg' otuz kuş demektir.",
+      "kaynak_metin": "Schopenhauer İrade Özgürlüğü Üzerine adlı denemesinde, insanın istediğini yapabileceğini ama neyi isteyeceğini isteyemeyeceğini öne sürer.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

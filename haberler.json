@@ -1,26 +1,25 @@
 {
-  "uretim_zamani": "2027-01-01T18:10:55.236293+00:00",
+  "uretim_zamani": "2027-01-01T19:10:55.669735+00:00",
   "haberler": [
     {
-      "baslik": "Dağıldığını hissettiğinde merkezini nasıl bulursun?",
-      "url": "https://tr.wikipedia.org/wiki/Carl_Gustav_Jung",
+      "baslik": "Konfüçyüs'e göre sevmediğin insan sana ne öğretiyor olabilir?",
+      "url": "https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "jung-mandala",
-      "dusunur": "jung",
-      "dusunur_adi": "Carl Jung",
-      "gelenek": "psikoloji",
+      "anahtar": "konfucyus-uc-kisi",
+      "dusunur": "konfucyus",
+      "dusunur_adi": "Konfüçyüs",
+      "gelenek": "dogu",
       "temalar": [
-        "merkez"
+        "ornek-alma"
       ],
-      "baslik_kalibi": "olunca",
-      "kaynak_metin": "Jung, bir dönem her sabah defterine dairesel resimler çizdi; sonradan bunları mandala olarak adlandırdı ve ruhsal bütünlüğün simgesi saydı. Ona göre mandala, dağınıklık ve kriz anlarında zihnin merkezini yeniden bulma çabasını yansıtır. Kaostan Düzene: Mandala'nın İyileştirici Gücü: Mandalalar, ruhsal kriz anlarında kendiliğinden ortaya çıkan koruyucu sembollerdir. Onlar, parçalanmış psişenin kendini iyileştirme ve yeniden bütünlüğe kavuşturma çabasının bir ifadesidir. Neden Daire Çizmek Ruhuna İyi Gelir?: Mandala, yani büyülü daire, ruhun bütünlüğünü ve merkezini simgeler. Kaotik ve parçalanmış hissettiğimizde, bir mandala çizmek içsel dünyamızı yeniden düzenlememize ve merkezimizi bulmamıza yardımcı olur.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Konuşmalar'da (Lunyu) Konfüçyüs şöyle der: Üç kişi birlikte yürürken aralarında mutlaka bana öğretmen olacak biri vardır. İyi yanlarını seçip izlerim; iyi olmayan yanlarına bakıp kendimi düzeltirim.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,
-      "kaynak_metin_kb": true,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."
     }
   ]

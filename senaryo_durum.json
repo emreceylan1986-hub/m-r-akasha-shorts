@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 1,
-  "son_iskelet_adi": "soru-cevap-dongu",
+  "son_iskelet": 2,
+  "son_iskelet_adi": "yanlis-inanc",
   "yukleme_sayisi": 731,
-  "guncelleme": "2027-01-01T17:11:21Z",
+  "guncelleme": "2027-01-01T19:13:48Z",
   "son_acilislar": [
-    "Yıllardır okuyorsun ama hala huzursuzsun.",
     "Otobüste herkes sana bakıyor sanıyorsun.",
     "Evindeki eşyalar ruhunu sıkıştırıyor.",
     "Herkesin başardığı yerde duraksıyorsun.",
@@ -23,10 +22,10 @@
     "Masanda yarım bir kitap duruyor.",
     "Gözlerinin arkasındaki o baskıyı hissettin.",
     "Yıllardır hep dışarıda arıyorsun.",
-    "Şu an neyi arzuluyorsun?"
+    "Şu an neyi arzuluyorsun?",
+    "Kötü insanlardan kaçmak seni korumaz."
   ],
   "son_kapanislar": [
-    "Kendi hakikatini keşfetmek mi, yoksa başkalarının fikirlerini taşımak mı?",
     "Üzerindeki o hayali bakışları şimdi yavaşça yere bırak.",
     "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
     "Eksik gördüğün o yanınla barışıp adımı atacak mısın?",
@@ -45,6 +44,7 @@
     "Zihnini özgürleştirmek için bugün o tek eksik adımı at.",
     "Özgürce nefes alabilmek için kanala abone ol.",
     "Aynadaki yüz sana kimi hatırlatıyor?",
-    "İsteklerin sana ait değil, sadece onlar vasıtasıyla hareket ediyorsun."
+    "İsteklerin sana ait değil, sadece onlar vasıtasıyla hareket ediyorsun.",
+    "O insanı değiştirmeye mi çalışacaksın, yoksa aynadaki kendini mi düzelteceksin?"
   ]
 }

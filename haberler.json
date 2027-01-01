@@ -1,25 +1,26 @@
 {
-  "uretim_zamani": "2027-01-01T17:10:52.429609+00:00",
+  "uretim_zamani": "2027-01-01T18:10:55.236293+00:00",
   "haberler": [
     {
-      "baslik": "Schopenhauer'a göre istediğin şeyi gerçekten sen mi seçtin?",
-      "url": "https://tr.wikipedia.org/wiki/Arthur_Schopenhauer",
+      "baslik": "Dağıldığını hissettiğinde merkezini nasıl bulursun?",
+      "url": "https://tr.wikipedia.org/wiki/Carl_Gustav_Jung",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "schopenhauer-istemek",
-      "dusunur": "schopenhauer",
-      "dusunur_adi": "Schopenhauer",
-      "gelenek": "bati",
+      "anahtar": "jung-mandala",
+      "dusunur": "jung",
+      "dusunur_adi": "Carl Jung",
+      "gelenek": "psikoloji",
       "temalar": [
-        "ozgurluk"
+        "merkez"
       ],
-      "baslik_kalibi": "gore",
-      "kaynak_metin": "Schopenhauer İrade Özgürlüğü Üzerine adlı denemesinde, insanın istediğini yapabileceğini ama neyi isteyeceğini isteyemeyeceğini öne sürer.",
+      "baslik_kalibi": "olunca",
+      "kaynak_metin": "Jung, bir dönem her sabah defterine dairesel resimler çizdi; sonradan bunları mandala olarak adlandırdı ve ruhsal bütünlüğün simgesi saydı. Ona göre mandala, dağınıklık ve kriz anlarında zihnin merkezini yeniden bulma çabasını yansıtır. Kaostan Düzene: Mandala'nın İyileştirici Gücü: Mandalalar, ruhsal kriz anlarında kendiliğinden ortaya çıkan koruyucu sembollerdir. Onlar, parçalanmış psişenin kendini iyileştirme ve yeniden bütünlüğe kavuşturma çabasının bir ifadesidir. Neden Daire Çizmek Ruhuna İyi Gelir?: Mandala, yani büyülü daire, ruhun bütünlüğünü ve merkezini simgeler. Kaotik ve parçalanmış hissettiğimizde, bir mandala çizmek içsel dünyamızı yeniden düzenlememize ve merkezimizi bulmamıza yardımcı olur.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,
+      "kaynak_metin_kb": true,
       "atif_kurali": "Yıl, eser adı, ders/bölüm numarası ve alıntı YALNIZ 'kaynak_metin' alanında geçiyorsa kullanılabilir; orada yoksa yazılmaz, fikir atıfsız anlatılır."
     }
   ]

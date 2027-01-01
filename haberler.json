@@ -1,22 +1,22 @@
 {
-  "uretim_zamani": "2027-01-01T20:10:45.400788+00:00",
+  "uretim_zamani": "2027-01-01T21:10:56.953785+00:00",
   "haberler": [
     {
-      "baslik": "Şimdi soruları yaşa (Rilke)",
-      "url": "https://tr.wikipedia.org/wiki/Rainer_Maria_Rilke",
+      "baslik": "Simone Weil'e göre dikkat, cömertliğin en saf biçimidir",
+      "url": "https://tr.wikipedia.org/wiki/Simone_Weil",
       "kaynak": "konu-havuzu",
       "skor": 1000,
       "yas_saat": 0,
       "yorum_sayisi": 0,
-      "anahtar": "rilke-sorular",
-      "dusunur": "rilke",
-      "dusunur_adi": "Rilke",
+      "anahtar": "weil-dikkat",
+      "dusunur": "weil",
+      "dusunur_adi": "Simone Weil",
       "gelenek": "bati",
       "temalar": [
-        "sabir"
+        "dikkat"
       ],
-      "baslik_kalibi": "sonda",
-      "kaynak_metin": "Rilke 'Genç Bir Şaire Mektuplar'da şöyle öğütler: Kalbinde çözülmemiş ne varsa hepsine karşı sabırlı ol ve soruların kendisini sevmeye çalış. Şimdi soruları yaşa; belki bir gün, farkına varmadan, cevabın içinde yaşıyor olursun.",
+      "baslik_kalibi": "gore",
+      "kaynak_metin": "Filozof Simone Weil bir mektubunda şöyle yazar: Dikkat, cömertliğin en nadir ve en saf biçimidir.",
       "atif": null,
       "url_dogrulandi": true,
       "secim_seviyesi": 0,

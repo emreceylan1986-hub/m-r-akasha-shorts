@@ -1,10 +1,9 @@
 {
-  "son_iskelet": 3,
-  "son_iskelet_adi": "mini-sahne",
-  "yukleme_sayisi": 731,
-  "guncelleme": "2027-01-01T20:11:54Z",
+  "son_iskelet": 4,
+  "son_iskelet_adi": "cesur-iddia",
+  "yukleme_sayisi": 732,
+  "guncelleme": "2027-01-01T21:21:33Z",
   "son_acilislar": [
-    "Evindeki eşyalar ruhunu sıkıştırıyor.",
     "Herkesin başardığı yerde duraksıyorsun.",
     "Neden hep bir şeylerin peşindesin?",
     "Dünyayı olduğu gibi göremiyorsun.",
@@ -23,10 +22,10 @@
     "Yıllardır hep dışarıda arıyorsun.",
     "Şu an neyi arzuluyorsun?",
     "Kötü insanlardan kaçmak seni korumaz.",
-    "Bulanık bir cevabın peşindesin."
+    "Bulanık bir cevabın peşindesin.",
+    "Biri konuşurken zihnin başka yerde."
   ],
   "son_kapanislar": [
-    "Sadeliğin bu derinliğini keşfetmek için Aydınlanmanın Doruk Noktası'na abone ol.",
     "Eksik gördüğün o yanınla barışıp adımı atacak mısın?",
     "Asıl güç, sahneden çekildiğinde bile kendin kalabilmektir.",
     "Şimdi o pası kazımaya başlayacak mısın, yoksa karanlığa bakmaya devam mı edeceksin?",
@@ -45,6 +44,7 @@
     "Aynadaki yüz sana kimi hatırlatıyor?",
     "İsteklerin sana ait değil, sadece onlar vasıtasıyla hareket ediyorsun.",
     "O insanı değiştirmeye mi çalışacaksın, yoksa aynadaki kendini mi düzelteceksin?",
-    "Belki de arayışın kendisi zaten aradığın şeydir."
+    "Belki de arayışın kendisi zaten aradığın şeydir.",
+    "İçindeki o sakin dinleyiciyi hatırlamak için kanala abone ol."
   ]
 }

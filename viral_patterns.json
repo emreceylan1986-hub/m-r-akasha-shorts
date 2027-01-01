@@ -1,5 +1,5 @@
 {
-  "uretim": "2027-01-01T20:14:59Z",
+  "uretim": "2027-01-01T21:33:05Z",
   "esik_izlenme": 500,
   "viral": {
     "video_sayisi": 44,
@@ -314,9 +314,9 @@
     ]
   },
   "dip": {
-    "video_sayisi": 194,
-    "ortalama_izlenme": 27.25257731958763,
-    "ortalama_baslik_uzunluk": 62.0,
+    "video_sayisi": 195,
+    "ortalama_izlenme": 27.112820512820512,
+    "ortalama_baslik_uzunluk": 61.9,
     "top_kelimeler": [
       [
         "mucizeler",
@@ -402,27 +402,27 @@
     "top_tagler": [
       [
         "shorts",
-        193
+        194
       ],
       [
         "farkındalık",
-        175
+        176
       ],
       [
         "felsefe",
-        172
+        173
       ],
       [
         "ruhsalgelişim",
-        168
+        169
       ],
       [
         "spiritüellik",
-        167
+        168
       ],
       [
         "türkçe",
-        114
+        115
       ],
       [
         "içsel yolculuk",
@@ -430,7 +430,7 @@
       ],
       [
         "içselyolculuk",
-        55
+        56
       ],
       [
         "zihin",
@@ -453,11 +453,11 @@
         23
       ],
       [
-        "mucizelerkursu",
-        16
+        "psikoloji",
+        17
       ],
       [
-        "bireyleşme",
+        "mucizelerkursu",
         16
       ]
     ],
@@ -471,16 +471,16 @@
   },
   "kalip_istatistik": {
     "gore": {
-      "adet": 130,
-      "medyan_izlenme": 87.0
+      "adet": 131,
+      "medyan_izlenme": 88.0
     },
     "seslenme": {
       "adet": 22,
       "medyan_izlenme": 102.5
     },
     "duz": {
-      "adet": 19,
-      "medyan_izlenme": 84.0
+      "adet": 18,
+      "medyan_izlenme": 92.0
     },
     "tanim": {
       "adet": 5,
@@ -517,8 +517,8 @@
       "medyan_izlenme": 122.0
     },
     "acim": {
-      "adet": 21,
-      "medyan_izlenme": 50.0
+      "adet": 20,
+      "medyan_izlenme": 48.0
     },
     "cakra": {
       "adet": 18,
@@ -667,9 +667,13 @@
     "buda": {
       "adet": 1,
       "medyan_izlenme": 59.0
+    },
+    "bowlby": {
+      "adet": 1,
+      "medyan_izlenme": 300.0
     }
   },
-  "genel_medyan_izlenme": 90.5,
+  "genel_medyan_izlenme": 93.0,
   "istatistik_video_sayisi": 194,
   "viral_ozel_kelimeler": [
     [
